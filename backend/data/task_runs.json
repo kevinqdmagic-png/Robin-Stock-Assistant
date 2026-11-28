@@ -13738,6 +13738,42 @@
       "analysis_completed": false,
       "eligible_for_integrated_research": false,
       "research_coverage": "historical_universe_partial"
+    },
+    {
+      "id": "weekly-review-20261123-20261127-v1-receipt",
+      "run_id": "weekly-review-20261123-20261127-v1",
+      "task_id": "weekly_review",
+      "date": "2026-11-27",
+      "trigger": "scheduled",
+      "started_at": "2026-11-29T03:05:44+08:00",
+      "completed_at": "2026-11-29T03:05:44+08:00",
+      "recorded_at": "2026-11-29T03:05:44+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "双源5219只OHLCV一致；周内盘中成熟158条，短周期反弹未消除T+5/T+10尾部；六模块日交付仍未完整。",
+      "report_ids": [
+        "weekly-review-20261123-20261127-v1"
+      ],
+      "recommendation_ids": []
+    },
+    {
+      "id": "learning-delivery-recovery-20261022-20261129-v1-receipt",
+      "run_id": "learning-delivery-recovery-20261022-20261129-v1",
+      "task_id": "learning_review",
+      "date": "2026-10-22",
+      "trigger": "manual_backfill",
+      "started_at": "2026-11-29T03:05:44+08:00",
+      "completed_at": "2026-11-29T03:05:44+08:00",
+      "recorded_at": "2026-11-29T03:05:44+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "补齐不可变快照独立正文与回执：16个去重事件/7日，T+1/T+2各50%正变化但均值均负，T+10仅3只。",
+      "report_ids": [
+        "learning-delivery-recovery-20261022-20261129-v1"
+      ],
+      "recommendation_ids": []
     }
   ]
 }
