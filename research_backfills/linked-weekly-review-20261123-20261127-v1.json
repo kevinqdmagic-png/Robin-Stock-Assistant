@@ -1,0 +1,112 @@
+{
+  "research": [
+    {
+      "track": "market_review",
+      "recommendation_ids": [],
+      "formal_candidate_count": 0,
+      "verified_fill_count": 0,
+      "actual_trade_win_rate_pct": null,
+      "actual_net_return_pct": null,
+      "model_weights_updated": false,
+      "buy_order_allowed": false,
+      "published_at": "2026-11-29T03:05:44+08:00",
+      "recorded_at": "2026-11-29T03:05:44+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "id": "weekly-review-20261123-20261127-v1",
+      "date": "2026-11-27",
+      "market_date": "2026-11-27",
+      "task_id": "weekly_review",
+      "run_id": "weekly-review-20261123-20261127-v1",
+      "title": "周总结｜11月23日至27日双源核验、短期反弹与长尾反例",
+      "summary": "双源5219只OHLCV一致；周内盘中成熟158条，短周期反弹未消除T+5/T+10尾部；六模块日交付仍未完整。",
+      "body": "研究交易日：2026-11-27｜发布时间：北京时间 2026-11-29 03:05（UTC+8）\n\n统计区间：2026-11-23至2026-11-27。本报告是周日`weekly_review`独立周总结；不产生休市日荐股、盘中信号或最终双标，也不替代每日完整研究。范围仅沪深、排除北交所。**本周报推荐/观察标的0只，正式买点0只。** 报价到未来收盘只称价格观察；没有订单、成交、费用、滑点与限价可成交证据，真实胜率和净收益保持N/A。\n\n### 新增来源与交付证据\n\n- 最新交易日11月27日BaoStock主档检查5,225只、验证5,219只、缺失6只，覆盖99.8852%；独立新浪盘后档案也验证5,219只。共同股票的日期、开高低收和成交量5,219/5,219逐项一致，成交额3,276只精确一致，最大差0.50元；未复权、成交量单位股。两套免费源互相核验，不再沿用单源结论。\n- 本周BaoStock全量档案显示市场从11月23日均值+2.791%、11月25日-3.554%，切换到11月27日+7.181%；11月27日5,025涨、181跌、13平。这是结果日收盘环境，不是历史信号时点可知条件。\n- 六模块完整交付门禁仍未达标：11月23日与27日各仅1/6 completed，24日至26日均0/6。11月27日仅`low_position`完整；市场、量价、龙虎榜、独立打板仍partial，综合仍waiting。跨日恢复清单分页核对共106项；周报发布不会解除这些欠项。\n\n### 本周成熟价格观察：上涨比例与变化幅度分开\n\n按`target_date`落入本周统计，相同ID去重；09:50共80条、14:40共78条。不同版本的信号日和筛选深度不完全一致，不能把并排描述当成因果检验。\n\n|时段/版本|周期|N/信号日|正价格比例|均值|中位|平均正/非正幅度|最差/最好|\n|---|---:|---:|---:|---:|---:|---|---|\n|09:50 low-chase v2|T+1|8/4|62.500%|+0.906%|+5.511%|+8.945% / -12.491%|-17.719% / +12.323%|\n|09:50 control v1|T+1|10/5|40.000%|+0.556%|-4.477%|+12.573% / -7.455%|-12.352% / +23.601%|\n|09:50 relative v2|T+1|2/1|0.000%|-6.301%|-6.301%|— / -6.301%|-7.445% / -5.157%|\n|09:50 low-chase v2|T+2|8/4|37.500%|-2.634%|-3.808%|+7.165% / -8.513%|-16.230% / +15.161%|\n|09:50 control v1|T+2|10/5|50.000%|-0.170%|+0.348%|+8.978% / -9.318%|-13.583% / +19.869%|\n|09:50 relative v2|T+2|2/1|100.000%|+0.318%|+0.318%|+0.318% / —|+0.217% / +0.418%|\n|09:50 low-chase v2|T+5|8/4|37.500%|-3.749%|-2.257%|+7.030% / -10.217%|-23.020% / +10.551%|\n|09:50 control v1|T+5|10/5|50.000%|-2.136%|+1.341%|+9.790% / -14.062%|-33.831% / +19.577%|\n|09:50 relative v2|T+5|2/1|0.000%|-13.591%|-13.591%|— / -13.591%|-15.746% / -11.435%|\n|09:50 control v1|T+10|10/5|10.000%|-17.271%|-23.150%|+28.413% / -22.347%|-36.332% / +28.413%|\n|09:50 relative v2|T+10|10/5|0.000%|-16.973%|-16.275%|— / -16.973%|-35.951% / -8.110%|\n|14:40 low-chase v2|T+1|10/5|60.000%|+1.102%|+0.518%|+4.304% / -3.702%|-6.616% / +11.369%|\n|14:40 control v1|T+1|9/5|55.556%|+4.176%|+2.100%|+10.339% / -3.527%|-5.351% / +22.698%|\n|14:40 low-chase v2|T+2|10/5|30.000%|-1.274%|-2.859%|+4.341% / -3.680%|-5.935% / +6.443%|\n|14:40 control v1|T+2|9/5|33.333%|-3.257%|-4.201%|+3.313% / -6.542%|-11.371% / +4.438%|\n|14:40 low-chase v2|T+5|10/5|30.000%|-7.173%|-11.669%|+5.877% / -12.766%|-20.778% / +8.949%|\n|14:40 control v1|T+5|10/5|40.000%|+0.717%|-1.111%|+20.601% / -12.540%|-34.050% / +31.865%|\n|14:40 control v1|T+10|10/5|10.000%|-17.310%|-19.979%|+23.500% / -21.844%|-37.341% / +23.500%|\n|14:40 relative v2|T+10|10/5|10.000%|-7.503%|-10.640%|+38.000% / -12.559%|-34.777% / +38.000%|\n\n本周09:50 low-chase T+1的正比例62.5%、均值+0.906%，但3个非正样本平均-12.491%、最差-17.719%，而control非正样本平均-7.455%；较高上涨比例没有消除尾部。09:50 T+2/T+5的control均值分别-0.170%/-2.136%，仍好于low-chase的-2.634%/-3.749%。T+10 relative 10条全部为负、均值-16.973%。\n\n14:40 low-chase T+1正比例60.0%、均值+1.102%，但control均值+4.176%；T+2 low-chase均值-1.274%好于control -3.257%，正比例却略低。T+5 low-chase均值-7.173%，明显弱于control +0.717%。T+10 relative均值-7.503%看似好于control -17.310%，但中位仍-10.640%，且唯一正样本+38.000%强烈抬高均值；仅5个信号日，不支持晋级。所有组的路径MAE样本仍为0。\n\n### 累计结果与本周新增判断\n\n- 跨模块去重样本从11月20日至27日没有新增：仍为17个证券-实际基准日事件/8个基准日。T+1正比例47.06%、均值-0.804%；T+2正比例52.94%但均值-1.633%；T+5正比例29.41%、均值-7.055%；T+10正比例17.65%、均值-10.286%。36事件/20日的研究门槛未满足。\n- 累计09:50 low-chase的T+1/T+2/T+5均值为-2.830%/-5.341%/-4.191%，只有T+5好于control -9.743%；relative T+5/T+10分别-11.559%/-17.682%。早盘新版本没有稳定跨周期优势。\n- 累计14:40 relative的T+2正比例58.333%，但均值-0.014%；T+1均值+0.435%略低于control +0.465%。T+10 low-chase仅4条/2日，不能以均值+0.314%称优势。\n- 本周最可靠的新证据是“上涨比例和平均变化可背离”以及T+5/T+10尾部仍大；被削弱的是“低追高版本会稳定改善短线和长线风险”。应停止用单周正均值、单一上涨比例或极端赢家宣称可盈利。\n\n### 下周前推检验清单\n\n1. 同时段、同日期继续冻结影子与control；至少36个成熟事件、20个独立日期后，才比较正比例、均值、中位、平均盈亏和最差尾部。\n2. 尾盘relative T+2预注册为风险假设：正比例不比匹配control低超过10个百分点，同时平均负幅度和最差跌幅更小；连续前推不满足即停止。\n3. 早盘low-chase T+1重点检验平均负幅度是否持续大于control；若连续两周更差，停止“防追高降低尾部”的表述。\n4. 从未来信号开始补齐分钟路径、涨跌停、停牌、无成交和T+1不可退出证据；此前路径MAE、真实胜率与净收益为空。\n5. 所有版本继续`shadow_only`，保留旧对照，不自动调权、不改正式门槛、不下单。\n\n本周新增的是双源OHLCV核验、158条周内成熟观察及失败反例，不是保证获利结论。周报材料供后续综合读取，但不替代缺失的每日上游研究。\n",
+      "sources": [
+        "backend/data/weekly_review_evidence/2026-11-27.json",
+        "backend/data/baostock/2026-11-27.json",
+        "backend/data/sina_daily_full/2026-11-27.json",
+        "https://robin-stock-api-production.up.railway.app/api/strategy-lab",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-performance?slot=early_pair",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-performance?slot=late_pair",
+        "https://robin-stock-api-production.up.railway.app/api/operations/recovery?since=2026-11-02"
+      ],
+      "eligible_for_integrated_research": false,
+      "report_type": "weekly_research",
+      "provenance": "weekly_review_from_immutable_archives_and_production_forward_results",
+      "research_rule_version": "weekly_dual_objective_review_v1",
+      "market_data_cutoff_at": "2026-11-27T15:00:00+08:00",
+      "statistics_period_start": "2026-11-23",
+      "statistics_period_end": "2026-11-27"
+    },
+    {
+      "track": "market_review",
+      "recommendation_ids": [],
+      "formal_candidate_count": 0,
+      "verified_fill_count": 0,
+      "actual_trade_win_rate_pct": null,
+      "actual_net_return_pct": null,
+      "model_weights_updated": false,
+      "buy_order_allowed": false,
+      "published_at": "2026-11-29T03:05:44+08:00",
+      "recorded_at": "2026-11-29T03:05:44+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "id": "learning-delivery-recovery-20261022-20261129-v1",
+      "date": "2026-10-22",
+      "market_date": "2026-10-22",
+      "task_id": "learning_review",
+      "run_id": "learning-delivery-recovery-20261022-20261129-v1",
+      "title": "2026-10-22学习补做｜50%上涨比例与负均值反例",
+      "summary": "补齐不可变快照独立正文与回执：16个去重事件/7日，T+1/T+2各50%正变化但均值均负，T+10仅3只。",
+      "body": "研究交易日：2026-10-22｜发布时间：北京时间 2026-11-29 03:05（UTC+8）\n\n本次实际补齐历史`learning_review`独立正文与回执，仅使用不可变快照`forward-learning-2026-10-22`（原记录时间2026-10-22 20:12，北京时间）。不重建盘中名单，不用后来的行情改写当时成熟状态；本补档`eligible_for_integrated_research=false`，不产生推荐，也不进入当前综合。\n\n原快照31条：observed 21、ineligible_retrospective 9、pending 1；按证券+实际价格基准日去重为16个事件/7个基准日，排除5条跨任务或修正版重叠。\n\n|周期|N/独立基准日|正价格比例|均值|中位|MAE≤-5%比例|\n|---|---:|---:|---:|---:|---:|\n|T+1|16/7|50.00%|-0.706%|-0.590%|43.75%|\n|T+2|16/7|50.00%|-1.979%|-1.409%|56.25%|\n|T+5|13/5|23.08%|-8.176%|-8.648%|84.62%|\n|T+10|3/1|0.00%|-19.050%|-26.146%|100.00%|\n\nT+1/T+2虽各有50%正价格变化，均值和中位数均为负；T+5/T+10的正比例与幅度明显恶化。T+10只有3只/1个基准日，不作策略排序。基准是信号日未复权收盘代理，不是订单成交；没有费用、滑点、限价可成交或T+1退出证据，真实胜率与净收益为空。\n\n历史规则提案仅登记、不自动实施：继续按证券+实际基准日去重；上涨比例与均值/中位、平均盈亏和尾部并列；按日期隔离前推；达到36个成熟事件、20个独立日期并补齐成交证据后再评估。本补档不改规则、不调权、不下单。\n",
+      "sources": [
+        "backend/data/learning.json#forward-learning-2026-10-22",
+        "backend/data/weekly_review_evidence/2026-11-27.json"
+      ],
+      "eligible_for_integrated_research": false,
+      "report_type": "historical_learning_delivery_recovery",
+      "provenance": "manual_historical_learning_backfill_from_immutable_snapshot",
+      "research_rule_version": "forward_learning_v1_historical_snapshot_only",
+      "market_data_cutoff_at": "2026-10-22T20:12:49.922410+08:00",
+      "sample_count": 31
+    }
+  ],
+  "task_runs": [
+    {
+      "id": "weekly-review-20261123-20261127-v1-receipt",
+      "run_id": "weekly-review-20261123-20261127-v1",
+      "task_id": "weekly_review",
+      "date": "2026-11-27",
+      "trigger": "scheduled",
+      "started_at": "2026-11-29T03:05:44+08:00",
+      "completed_at": "2026-11-29T03:05:44+08:00",
+      "recorded_at": "2026-11-29T03:05:44+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "双源5219只OHLCV一致；周内盘中成熟158条，短周期反弹未消除T+5/T+10尾部；六模块日交付仍未完整。",
+      "report_ids": [
+        "weekly-review-20261123-20261127-v1"
+      ],
+      "recommendation_ids": []
+    },
+    {
+      "id": "learning-delivery-recovery-20261022-20261129-v1-receipt",
+      "run_id": "learning-delivery-recovery-20261022-20261129-v1",
+      "task_id": "learning_review",
+      "date": "2026-10-22",
+      "trigger": "manual_backfill",
+      "started_at": "2026-11-29T03:05:44+08:00",
+      "completed_at": "2026-11-29T03:05:44+08:00",
+      "recorded_at": "2026-11-29T03:05:44+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "补齐不可变快照独立正文与回执：16个去重事件/7日，T+1/T+2各50%正变化但均值均负，T+10仅3只。",
+      "report_ids": [
+        "learning-delivery-recovery-20261022-20261129-v1"
+      ],
+      "recommendation_ids": []
+    }
+  ]
+}
