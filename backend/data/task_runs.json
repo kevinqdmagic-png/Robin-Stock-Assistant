@@ -13793,6 +13793,70 @@
       "analysis_completed": false,
       "eligible_for_integrated_research": false,
       "reason_code": "not_a_verified_trading_session"
+    },
+    {
+      "completed_at": "2026-11-30T18:37:14+08:00",
+      "date": "2026-11-30",
+      "id": "low-position-20261130-close-v1-scheduled-run",
+      "recorded_at": "2026-11-30T18:37:14+08:00",
+      "report_ids": [
+        "low-position-20261130-close-v1"
+      ],
+      "run_id": "low-position-20261130-close-v1-scheduled",
+      "started_at": "2026-11-30T18:37:14+08:00",
+      "status": "completed",
+      "summary": "沪深5221/5225；120广池、28深池、52条旧样本、5条新增。",
+      "task_id": "low_position",
+      "trigger": "scheduled",
+      "analysis_completed": true
+    },
+    {
+      "completed_at": "2026-11-30T18:37:14+08:00",
+      "date": "2026-11-30",
+      "id": "dragon-tiger-20261130-close-v1-scheduled-run",
+      "recorded_at": "2026-11-30T18:37:14+08:00",
+      "report_ids": [
+        "dragon-tiger-20261130-close-v1"
+      ],
+      "run_id": "dragon-tiger-20261130-close-v1-scheduled",
+      "started_at": "2026-11-30T18:37:14+08:00",
+      "status": "partial",
+      "summary": "沪深79事件；SZSE 37/37明细；SSE主板/科创板状态单列。",
+      "task_id": "dragon_tiger",
+      "trigger": "scheduled",
+      "analysis_completed": false
+    },
+    {
+      "completed_at": "2026-11-30T18:37:14+08:00",
+      "date": "2026-11-26",
+      "id": "low-dragon-20261126-followup-20261130-v1-scheduled-run",
+      "recorded_at": "2026-11-30T18:37:14+08:00",
+      "report_ids": [
+        "low-dragon-20261126-followup-20261130-v1"
+      ],
+      "run_id": "low-dragon-20261126-followup-20261130-v1-scheduled",
+      "started_at": "2026-11-30T18:37:14+08:00",
+      "status": "completed",
+      "summary": "70/70条取得日线，仅价格观察。",
+      "task_id": "dragon_tiger",
+      "trigger": "scheduled",
+      "analysis_completed": true
+    },
+    {
+      "completed_at": "2026-11-30T18:37:14+08:00",
+      "date": "2026-11-30",
+      "id": "low-dragon-20261130-execution-summary-v1-scheduled-run",
+      "recorded_at": "2026-11-30T18:37:14+08:00",
+      "report_ids": [
+        "low-dragon-20261130-execution-summary-v1"
+      ],
+      "run_id": "low-dragon-20261130-execution-summary-v1-scheduled",
+      "started_at": "2026-11-30T18:37:14+08:00",
+      "status": "partial",
+      "summary": "低位completed；龙虎榜partial。",
+      "task_id": "market_review",
+      "trigger": "scheduled",
+      "analysis_completed": false
     }
   ]
 }
