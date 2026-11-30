@@ -13925,6 +13925,25 @@
         "learning-delivery-recovery-20261026-20261201-v1"
       ],
       "recommendation_ids": []
+    },
+    {
+      "id": "late_pair-20261201-gh-46498146968",
+      "run_id": "github-actions-46498146968",
+      "task_id": "late_pair",
+      "date": "2026-12-01",
+      "trigger": "scheduled",
+      "started_at": "2026-12-01T03:42:50.324771+08:00",
+      "recorded_at": "2026-12-01T03:42:50.530913+08:00",
+      "status": "waiting",
+      "summary": "GitHub调度检查：非已核验的交易时段，未运行选股；实际检查北京时间 03:42:50。",
+      "report_ids": [],
+      "recommendation_ids": [],
+      "sources": [
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/46498146968"
+      ],
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "reason_code": "not_a_verified_trading_session"
     }
   ]
 }
