@@ -14229,6 +14229,38 @@
       "analysis_completed": false,
       "eligible_for_integrated_research": false,
       "research_coverage": "historical_universe_partial"
+    },
+    {
+      "analysis_completed": true,
+      "completed_at": "2026-12-01T18:27:03+08:00",
+      "date": "2026-12-01",
+      "id": "volume-price-20261201-close-v1-scheduled-run",
+      "recorded_at": "2026-12-01T18:27:03+08:00",
+      "report_ids": [
+        "volume-price-20261201-close-v1"
+      ],
+      "run_id": "volume-price-20261201-close-v1-scheduled",
+      "started_at": "2026-12-01T18:27:03+08:00",
+      "status": "completed",
+      "summary": "沪深5216/5225；120广池、28深池逐股验证。",
+      "task_id": "volume_price",
+      "trigger": "scheduled"
+    },
+    {
+      "analysis_completed": true,
+      "completed_at": "2026-12-01T18:27:03+08:00",
+      "date": "2026-11-30",
+      "id": "volume-price-20261130-followup-20261201-v1-scheduled-run",
+      "recorded_at": "2026-12-01T18:27:03+08:00",
+      "report_ids": [
+        "volume-price-20261130-followup-20261201-v1"
+      ],
+      "run_id": "volume-price-20261130-followup-20261201-v1-scheduled",
+      "started_at": "2026-12-01T18:27:03+08:00",
+      "status": "completed",
+      "summary": "26/28条价格观察；成交胜率和净收益留空。",
+      "task_id": "volume_price",
+      "trigger": "scheduled"
     }
   ]
 }
