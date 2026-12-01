@@ -14340,6 +14340,42 @@
       "analysis_completed": false,
       "eligible_for_integrated_research": false,
       "reason_code": "not_a_verified_trading_session"
+    },
+    {
+      "id": "learning-review-20261201-full-v1-receipt",
+      "run_id": "learning-review-20261201-full-v1",
+      "task_id": "learning_review",
+      "date": "2026-12-01",
+      "trigger": "scheduled",
+      "started_at": "2026-12-02T03:12:37+08:00",
+      "completed_at": "2026-12-02T03:12:37+08:00",
+      "recorded_at": "2026-12-02T03:12:37+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "summary": "新增forward-learning-2026-12-01与32条弱市成熟观察；早盘T+1防追高优于对照但尾盘未复现，无成交、不调权。",
+      "report_ids": [
+        "learning-review-20261201-full-v1"
+      ],
+      "recommendation_ids": []
+    },
+    {
+      "id": "learning-delivery-recovery-20261027-20261202-v1-receipt",
+      "run_id": "learning-delivery-recovery-20261027-20261202-v1",
+      "task_id": "learning_review",
+      "date": "2026-10-27",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-02T03:12:37+08:00",
+      "completed_at": "2026-12-02T03:12:37+08:00",
+      "recorded_at": "2026-12-02T03:12:37+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "补证不可变快照：17条原缺源保留，3个去重事件/3日；T+2正变化66.67%但均值-0.770%，不可验证优势。",
+      "report_ids": [
+        "learning-delivery-recovery-20261027-20261202-v1"
+      ],
+      "recommendation_ids": []
     }
   ]
 }
