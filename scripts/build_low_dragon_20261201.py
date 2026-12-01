@@ -301,7 +301,8 @@ reports=[
 ]
 summary_status="completed" if low_status==dt_status=="completed" else "partial"
 summary_body=header+f"\n\n- low_position：{low_status}，报告 `low-position-20261201-close-v1`。\n- dragon_tiger：{dt_status}，报告 `dragon-tiger-20261201-close-v1`。\n- 联合仅执行编排，不替代两份正文；eligible_for_integrated_research=false。\n"
-reports.append(report("low-dragon-20261201-execution-summary-v1",T,"low_dragon","execution_summary",summary_status,"12月1日低位+龙虎榜联合执行摘要",f"低位{low_status}；龙虎榜{dt_status}。",summary_body,False))
+reports.append(report("low-dragon-20261201-execution-summary-v1",T,"market_review","execution_summary",summary_status,"12月1日低位+龙虎榜联合执行摘要",f"低位{low_status}；龙虎榜{dt_status}。",summary_body,False))
+reports[-1]["task_id"]="low_dragon"
 
 runs=[]
 for r in reports:
