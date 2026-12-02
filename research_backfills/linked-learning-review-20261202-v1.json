@@ -1,4 +1,5 @@
 {
+  "bundle_revision": 1,
   "research": [
     {
       "task_id": "learning_review",
@@ -117,3 +118,4 @@
     }
   ]
 }
+
