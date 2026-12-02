@@ -14744,6 +14744,54 @@
       "summary": "低位completed；龙虎榜partial。",
       "task_id": "low_dragon",
       "trigger": "scheduled"
+    },
+    {
+      "id": "low-position-20261202-close-v2-scheduled-run",
+      "run_id": "low-position-20261202-close-v2-scheduled",
+      "task_id": "low_position",
+      "date": "2026-12-02",
+      "trigger": "scheduled",
+      "started_at": "2026-12-02T18:49:38.688+08:00",
+      "recorded_at": "2026-12-02T18:49:38.688+08:00",
+      "completed_at": "2026-12-02T18:49:38.688+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "summary": "沪深5217/5225；120广池、28深池、57条旧样本、5条新增。；v2追加规范 sources 字段，v1不可变保留。",
+      "report_ids": [
+        "low-position-20261202-close-v2"
+      ]
+    },
+    {
+      "id": "dragon-tiger-20261202-close-v2-scheduled-run",
+      "run_id": "dragon-tiger-20261202-close-v2-scheduled",
+      "task_id": "dragon_tiger",
+      "date": "2026-12-02",
+      "trigger": "scheduled",
+      "started_at": "2026-12-02T18:49:38.688+08:00",
+      "recorded_at": "2026-12-02T18:49:38.688+08:00",
+      "completed_at": "2026-12-02T18:49:38.688+08:00",
+      "status": "partial",
+      "analysis_completed": false,
+      "summary": "沪深77事件；SZSE 45/45明细；SSE主板与科创板端点HTTP 503。；v2追加规范 sources 字段，v1不可变保留。",
+      "report_ids": [
+        "dragon-tiger-20261202-close-v2"
+      ]
+    },
+    {
+      "id": "low-dragon-20261202-execution-summary-v2-scheduled-run",
+      "run_id": "low-dragon-20261202-execution-summary-v2-scheduled",
+      "task_id": "low_dragon",
+      "date": "2026-12-02",
+      "trigger": "scheduled",
+      "started_at": "2026-12-02T18:49:38.688+08:00",
+      "recorded_at": "2026-12-02T18:49:38.688+08:00",
+      "completed_at": "2026-12-02T18:49:38.688+08:00",
+      "status": "partial",
+      "analysis_completed": false,
+      "summary": "低位completed；龙虎榜partial。；v2追加规范 sources 字段，v1不可变保留。",
+      "report_ids": [
+        "low-dragon-20261202-execution-summary-v2"
+      ]
     }
   ]
 }
