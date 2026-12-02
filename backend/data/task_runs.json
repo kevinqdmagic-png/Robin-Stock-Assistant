@@ -14792,6 +14792,38 @@
       "report_ids": [
         "low-dragon-20261202-execution-summary-v2"
       ]
+    },
+    {
+      "analysis_completed": true,
+      "completed_at": "2026-12-02T18:58:43+08:00",
+      "date": "2026-12-02",
+      "id": "volume-price-20261202-close-v1-scheduled-run",
+      "recorded_at": "2026-12-02T18:58:43+08:00",
+      "report_ids": [
+        "volume-price-20261202-close-v1"
+      ],
+      "run_id": "volume-price-20261202-close-v1-scheduled",
+      "started_at": "2026-12-02T18:58:43+08:00",
+      "status": "completed",
+      "summary": "沪深5217/5225；120广池、28深池逐股验证。",
+      "task_id": "volume_price",
+      "trigger": "scheduled"
+    },
+    {
+      "analysis_completed": true,
+      "completed_at": "2026-12-02T18:58:43+08:00",
+      "date": "2026-12-01",
+      "id": "volume-price-20261201-followup-20261202-v1-scheduled-run",
+      "recorded_at": "2026-12-02T18:58:43+08:00",
+      "report_ids": [
+        "volume-price-20261201-followup-20261202-v1"
+      ],
+      "run_id": "volume-price-20261201-followup-20261202-v1-scheduled",
+      "started_at": "2026-12-02T18:58:43+08:00",
+      "status": "completed",
+      "summary": "28/28条价格观察；成交胜率和净收益留空。",
+      "task_id": "volume_price",
+      "trigger": "scheduled"
     }
   ]
 }
