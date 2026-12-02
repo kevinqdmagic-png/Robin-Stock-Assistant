@@ -14824,6 +14824,42 @@
       "summary": "28/28条价格观察；成交胜率和净收益留空。",
       "task_id": "volume_price",
       "trigger": "scheduled"
+    },
+    {
+      "id": "learning-review-20261202-full-v1-receipt",
+      "run_id": "learning-review-20261202-full-v1",
+      "task_id": "learning_review",
+      "date": "2026-12-02",
+      "trigger": "scheduled",
+      "started_at": "2026-12-03T03:10:00+08:00",
+      "completed_at": "2026-12-03T03:10:00+08:00",
+      "recorded_at": "2026-12-03T03:10:00+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "summary": "全样本17事件/8日仍呈T+2反弹、T+5/T+10显著负均值；新增29条成熟盘中观察、缺3条，无成交不调权。",
+      "report_ids": [
+        "learning-review-20261202-full-v1"
+      ],
+      "recommendation_ids": []
+    },
+    {
+      "id": "learning-evidence-recovery-20261029-20261203-v1-receipt",
+      "run_id": "learning-evidence-recovery-20261029-20261203-v1",
+      "task_id": "learning_review",
+      "date": "2026-10-29",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-03T03:10:00+08:00",
+      "completed_at": "2026-12-03T03:10:00+08:00",
+      "recorded_at": "2026-12-03T03:10:00+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "不可变快照31条中17条observed、5条缺源；T+1均值+0.354%，T+5/T+10均值-6.652%/-9.814%，不验证策略。",
+      "report_ids": [
+        "learning-evidence-recovery-20261029-20261203-v1"
+      ],
+      "recommendation_ids": []
     }
   ]
 }
