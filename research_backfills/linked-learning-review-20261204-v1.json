@@ -1,0 +1,117 @@
+{
+  "research": [
+    {
+      "task_id": "learning_review",
+      "track": "market_review",
+      "recommendation_ids": [],
+      "formal_candidate_count": 0,
+      "verified_fill_count": 0,
+      "actual_trade_win_rate_pct": null,
+      "actual_net_return_pct": null,
+      "model_weights_updated": false,
+      "buy_order_allowed": false,
+      "published_at": "2026-12-05T03:18:00+08:00",
+      "recorded_at": "2026-12-05T03:18:00+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "provenance": "manual_daily_learning_review_from_repository_archives_and_production_outcomes",
+      "research_rule_version": "forward_learning_v1+dual_objective_intraday_v2",
+      "verified_fill_evidence": false,
+      "id": "learning-review-20261204-full-v1",
+      "date": "2026-12-04",
+      "market_date": "2026-12-04",
+      "run_id": "learning-review-20261204-full-v1",
+      "title": "2026-12-04学习复核｜同日主账缺失、成熟样本左尾与四只待验观察",
+      "summary": "BaoStock 5220/5226；全样本17事件/8日；新增31条成熟盘中观察；同日学习主账缺失已明示，无成交不调权。",
+      "body": "研究交易日：2026-12-04｜发布时间：北京时间 2026-12-05 03:18（UTC+8）\n\n本轮完成最新已收盘沪深交易日T=2026-12-04的`learning_review`，下一观察日D=2026-12-07；仅沪深、排除北交所。**本模块正式买点0只、最终综合双标尚未完成。** 学习材料交最终编排读取，不替代市场、龙虎榜、打板或综合研究。\n\n### 12月4日原时点冻结观察（仅影子，T+1尚未成熟）\n\n## **凯龙高科（300912）**\n待学习观察｜09:50原报价15.86元（2026-12-04 09:50:12，北京时间）；`signal_validated=false`、`buy_order_allowed=false`。T+1最早观察日为12月7日；缺真实成交、排队与盘中路径证据，不构成买点。放弃条件：原冻结日线/报价来源无法复核或后续样本显示成本后不利。\n\n## **博思软件（300525）**\n待学习观察｜09:50原报价7.84元（2026-12-04 09:50:12，北京时间）；仅`intraday_low_chase_shadow_v2`影子记录。T+1最早观察日为12月7日；无成交证据，正式资格为空。\n\n## **信隆健康（002105）**\n待学习观察｜14:40原报价4.91元（2026-12-04 14:40:15，北京时间）；仅部分股票池相对优选，非全市场正式筛选。T+1最早观察日为12月7日；若冻结记录、成交能力或风险条件不完整则放弃。\n\n## **豪威集团（603501）**\n待学习观察｜14:40原报价85.32元（2026-12-04 14:40:13，北京时间）；`signal_validated=false`、`buy_order_allowed=false`。T+1最早观察日为12月7日；不把后续收盘变化当可成交净收益。\n\n### 数据来源、覆盖与故障分层\n\n- BaoStock未复权日线单连接检查5226只、验证5220只、缺6只，覆盖99.8852%；OHLC单位元、成交量股、成交额元。上涨449、下跌4750、平21，均值-3.944%、中位-4.234%，成交额约2.023万亿元。\n- 本轮重跑腾讯日线至少9个代码连续3.5秒超时，已停止循环请求；未把单源超时推断为全系统或额度失败。独立同日BaoStock归档足以验证全市场收盘结构，但`forward-learning-2026-12-04`不可变快照未由定时工作流生成；最新快照仍为`forward-learning-2026-12-03`。因此不伪造新快照，当前报告把“快照缺失”明确留档。\n- 生产API可读，但发布前仍运行旧构建，`/api/daily-results?date=2026-12-04`中learning_review=missing；HTTP 200不等于学习交付完成。\n\n### 全样本T+1/T+2/T+5/T+10（最新不可变快照）\n\n31条原记录按证券+实际价格基准日去重17事件/8日，排除5条跨任务重叠。因所有这些旧信号在12月3日已成熟，12月4日快照缺失不会改变其数值，但会阻断“已生成同日主账”的声明。\n\n|周期|N/独立基准日|正价格变化比例|平均变化|中位变化|MAE≤-5%比例|\n|---|---:|---:|---:|---:|---:|\n|T+1|17/8|47.06%|-0.804%|-1.362%|41.18%|\n|T+2|17/8|52.94%|-1.633%|+0.627%|58.82%|\n|T+5|17/8|29.41%|-7.055%|-8.545%|88.24%|\n|T+10|17/8|17.65%|-10.286%|-7.219%|94.12%|\n\nT+2正变化比例52.94%、中位+0.627%，但均值-1.633%；T+5/T+10均值-7.055%/-10.286%，MAE≤-5%为88.24%/94.12%。上涨比例和收益幅度排序冲突，不能用过半上涨掩盖左尾。无订单与成交证据，真实胜率、净收益均为空。\n\n### 12月4日新成熟盘中价格观察\n\n按原冻结证券+信号日去重后，本日成熟31条；各周期来自不同信号日，不拼成单一交易路径。路径MAE样本仍为0，极端收盘变化不能冒充MAE。\n\n|时段|周期|版本|N|正变化比例|均值|中位|平均盈利|平均亏损|极端亏损|\n|---|---:|---|---:|---:|---:|---:|---:|---:|---:|\n|09:50|T+1|防追高v2|2|0.00%|-8.811%|-8.811%|—|-8.811%|-9.015%|\n|09:50|T+1|旧动量对照|2|0.00%|-13.100%|-13.100%|—|-13.100%|-15.181%|\n|09:50|T+2|防追高v2|2|0.00%|-6.838%|-6.838%|—|-6.838%|-7.975%|\n|09:50|T+2|旧动量对照|2|0.00%|-8.273%|-8.273%|—|-8.273%|-9.178%|\n|09:50|T+5|防追高v2|2|50.00%|-3.191%|-3.191%|+2.991%|-9.372%|-9.372%|\n|09:50|T+5|旧动量对照|2|100.00%|+13.447%|+13.447%|+13.447%|—|+6.705%|\n|09:50|T+10|防追高v2|2|50.00%|+12.995%|+12.995%|+25.990%|—|+0.000%|\n|09:50|T+10|旧动量对照|2|50.00%|-2.580%|-2.580%|+0.952%|-6.112%|-6.112%|\n|14:40|T+1|防追高v2|2|0.00%|-5.603%|-5.603%|—|-5.603%|-6.794%|\n|14:40|T+1|旧动量对照|2|0.00%|-7.096%|-7.096%|—|-7.096%|-10.429%|\n|14:40|T+2|防追高v2|2|0.00%|-3.906%|-3.906%|—|-3.906%|-5.263%|\n|14:40|T+2|旧动量对照|1|0.00%|-6.163%|-6.163%|—|-6.163%|-6.163%|\n|14:40|T+5|防追高v2|2|0.00%|-2.960%|-2.960%|—|-2.960%|-3.714%|\n|14:40|T+5|旧动量对照|2|50.00%|+2.268%|+2.268%|+5.391%|-0.854%|-0.854%|\n|14:40|T+10|防追高v2|2|100.00%|+11.005%|+11.005%|+11.005%|—|+9.580%|\n|14:40|T+10|旧动量对照|2|100.00%|+49.029%|+49.029%|+49.029%|—|+21.360%|\n\n最新成熟切片仍显示强正尾部可抬高均值，而中位数与极端亏损可能相反；旧动量仅为Level-1报价对照，筛选深度不同，不能据此声明因果优势或自动晋级。\n\n### 成功/失败归因与可证伪假设\n\n1. **中期左尾未消失**：全样本T+5/T+10仍为负均值。若按日期隔离的后续20个独立日中，中位数仍≤0或MAE≤-5%仍过半，则否定“短期正变化可外推中期优势”。\n2. **均值受少数极端样本驱动**：下一轮并列报告中位数、20%截尾均值、最差样本；任何仅均值领先且独立日<20的版本保持探索。\n3. **12月4日四只冻结观察尚未成熟**：12月7日后再按原报价更新T+1，若无法验证原价或交易日收盘则保留missing，不用事后赢家替换。\n\n全部假设保持`shadow_only`；不自动调权、不修改正式门槛、不下单、不保证盈利。\n\n### 同T上游状态\n\n- volume_price、low_position：生产已有完整同T报告及完成回执。\n- dragon_tiger：partial，深交所资料已取，上交所主板/科创端点HTTP 503仍缺。\n- market_review、combined_pair、limitup_single：生产发布前仍缺；仓库局部报告或waiting不能冒充完整交付。\n- 因此本学习报告可供最终编排读取，但不能提前生成最终双标。\n",
+      "sources": [
+        "backend/data/learning.json#forward-learning-2026-12-03",
+        "backend/data/baostock/2026-12-04.json",
+        "backend/data/market_source_status/baostock-2026-12-04.json",
+        "backend/data/learning_review_evidence/2026-12-04.json",
+        "https://robin-stock-api-production.up.railway.app/api/learning",
+        "https://robin-stock-api-production.up.railway.app/api/strategy-lab",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-performance?slot=early_pair",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-performance?slot=late_pair"
+      ],
+      "eligible_for_integrated_research": true,
+      "report_type": "full_daily_research",
+      "planned_observation_date": "2026-12-07",
+      "sample_count": 31,
+      "learning_snapshot_id": "forward-learning-2026-12-03",
+      "same_day_learning_snapshot_present": false
+    },
+    {
+      "task_id": "learning_review",
+      "track": "market_review",
+      "recommendation_ids": [],
+      "formal_candidate_count": 0,
+      "verified_fill_count": 0,
+      "actual_trade_win_rate_pct": null,
+      "actual_net_return_pct": null,
+      "model_weights_updated": false,
+      "buy_order_allowed": false,
+      "published_at": "2026-12-05T03:18:00+08:00",
+      "recorded_at": "2026-12-05T03:18:00+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "provenance": "immutable_historical_learning_evidence_recheck",
+      "research_rule_version": "forward_learning_v1",
+      "verified_fill_evidence": false,
+      "id": "learning-evidence-recovery-20261102-20261205-v1",
+      "date": "2026-11-02",
+      "market_date": "2026-11-02",
+      "run_id": "learning-evidence-recovery-20261102-20261205-v1",
+      "title": "2026-11-02学习补证｜正变化比例与负均值冲突仍在",
+      "summary": "不可变17事件/8日；T+2正变化52.94%但均值-1.633%；不解除其他模块历史欠项。",
+      "body": "研究交易日：2026-11-02｜发布时间：北京时间 2026-12-05 03:18（UTC+8）\n\n本次推进Issue #25相关的一项历史学习证据复核，严格复用不可变快照`forward-learning-2026-11-02`，不抓取后来价格、不改写11月2日盘中名单、不生成推荐；`eligible_for_integrated_research=false`。\n\n|周期|N/独立基准日|正价格变化比例|平均变化|中位变化|MAE≤-5%比例|\n|---|---:|---:|---:|---:|---:|\n|T+1|17/8|47.06%|-0.804%|-1.362%|41.18%|\n|T+2|17/8|52.94%|-1.633%|+0.627%|58.82%|\n|T+5|17/8|29.41%|-7.055%|-8.545%|88.24%|\n|T+10|16/7|18.75%|-10.477%|-8.457%|93.75%|\n\n该历史切片同样只有17个去重事件、8个实际价格基准日；T+2虽有52.94%正变化，中位+0.627%，均值却为-1.633%，T+5/T+10左尾明显。此证据仅确认学习模块当时已完成全样本价格代理复核，不能解除11月2日市场、量价、低位、龙虎榜仍为partial以及综合/打板blocked的跨日欠项。历史原时点盘口不可复原，继续保留blocked，不用事后行情补造。\n",
+      "sources": [
+        "backend/data/learning.json#forward-learning-2026-11-02",
+        "backend/data/learning_review_evidence/2026-12-04.json",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/issues/25"
+      ],
+      "eligible_for_integrated_research": false,
+      "report_type": "historical_learning_delivery_recovery",
+      "sample_count": 31,
+      "learning_snapshot_id": "forward-learning-2026-11-02"
+    }
+  ],
+  "task_runs": [
+    {
+      "id": "learning-review-20261204-full-v1-receipt",
+      "run_id": "learning-review-20261204-full-v1",
+      "task_id": "learning_review",
+      "date": "2026-12-04",
+      "trigger": "scheduled",
+      "started_at": "2026-12-05T03:18:00+08:00",
+      "completed_at": "2026-12-05T03:18:00+08:00",
+      "recorded_at": "2026-12-05T03:18:00+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "summary": "BaoStock 5220/5226；全样本17事件/8日；新增31条成熟盘中观察；同日学习主账缺失已明示，无成交不调权。",
+      "report_ids": [
+        "learning-review-20261204-full-v1"
+      ],
+      "recommendation_ids": []
+    },
+    {
+      "id": "learning-evidence-recovery-20261102-20261205-v1-receipt",
+      "run_id": "learning-evidence-recovery-20261102-20261205-v1",
+      "task_id": "learning_review",
+      "date": "2026-11-02",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-05T03:18:00+08:00",
+      "completed_at": "2026-12-05T03:18:00+08:00",
+      "recorded_at": "2026-12-05T03:18:00+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "不可变17事件/8日；T+2正变化52.94%但均值-1.633%；不解除其他模块历史欠项。",
+      "report_ids": [
+        "learning-evidence-recovery-20261102-20261205-v1"
+      ],
+      "recommendation_ids": []
+    }
+  ]
+}
