@@ -15383,6 +15383,38 @@
       "eligible_for_integrated_research": false,
       "reason_code": "outside_intraday_execution_window",
       "completed_at": "2026-12-04T10:34:39.914812+08:00"
+    },
+    {
+      "analysis_completed": true,
+      "completed_at": "2026-12-04T18:27:55+08:00",
+      "date": "2026-12-04",
+      "id": "volume-price-20261204-close-v1-scheduled-run",
+      "recorded_at": "2026-12-04T18:27:55+08:00",
+      "report_ids": [
+        "volume-price-20261204-close-v1"
+      ],
+      "run_id": "volume-price-20261204-close-v1-scheduled",
+      "started_at": "2026-12-04T18:27:55+08:00",
+      "status": "completed",
+      "summary": "沪深5085/5226；120广池、28深池逐股验证。",
+      "task_id": "volume_price",
+      "trigger": "scheduled"
+    },
+    {
+      "analysis_completed": true,
+      "completed_at": "2026-12-04T18:27:55+08:00",
+      "date": "2026-12-03",
+      "id": "volume-price-20261203-followup-20261204-v1-scheduled-run",
+      "recorded_at": "2026-12-04T18:27:55+08:00",
+      "report_ids": [
+        "volume-price-20261203-followup-20261204-v1"
+      ],
+      "run_id": "volume-price-20261203-followup-20261204-v1-scheduled",
+      "started_at": "2026-12-04T18:27:55+08:00",
+      "status": "completed",
+      "summary": "28/28条价格观察；成交胜率和净收益留空。",
+      "task_id": "volume_price",
+      "trigger": "scheduled"
     }
   ]
 }
