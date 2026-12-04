@@ -15762,6 +15762,44 @@
       ],
       "recommendation_ids": [],
       "supersedes_receipt_id": "learning-evidence-recovery-20261102-20261205-v1-receipt"
+    },
+    {
+      "id": "learning-review-20261204-full-v3-final-clock-receipt",
+      "run_id": "learning-review-20261204-full-v3-final-clock",
+      "task_id": "learning_review",
+      "date": "2026-12-04",
+      "trigger": "manual",
+      "started_at": "2026-12-05T03:20:00+08:00",
+      "completed_at": "2026-12-05T03:20:00+08:00",
+      "recorded_at": "2026-12-05T03:20:00+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "summary": "BaoStock 5220/5226；全样本17事件/8日；新增31条成熟盘中观察；同日学习主账缺失已明示，无成交不调权。（v3最终时间验收版）",
+      "report_ids": [
+        "learning-review-20261204-full-v3-final-clock"
+      ],
+      "recommendation_ids": [],
+      "supersedes_receipt_id": "learning-review-20261204-full-v2-clock-corrected-receipt"
+    },
+    {
+      "id": "learning-evidence-recovery-20261102-20261205-v3-final-clock-receipt",
+      "run_id": "learning-evidence-recovery-20261102-20261205-v3-final-clock",
+      "task_id": "learning_review",
+      "date": "2026-11-02",
+      "trigger": "manual",
+      "started_at": "2026-12-05T03:20:00+08:00",
+      "completed_at": "2026-12-05T03:20:00+08:00",
+      "recorded_at": "2026-12-05T03:20:00+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "不可变17事件/8日；T+2正变化52.94%但均值-1.633%；不解除其他模块历史欠项。（v3最终时间验收版）",
+      "report_ids": [
+        "learning-evidence-recovery-20261102-20261205-v3-final-clock"
+      ],
+      "recommendation_ids": [],
+      "supersedes_receipt_id": "learning-evidence-recovery-20261102-20261205-v2-clock-corrected-receipt"
     }
   ]
 }
