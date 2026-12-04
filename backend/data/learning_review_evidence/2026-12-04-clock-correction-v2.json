@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "learning-review-clock-correction-2026-12-04-v2",
+  "research_date": "2026-12-04",
+  "recorded_at": "2026-12-05T03:12:00+08:00",
+  "incorrect_timestamp": "2026-12-05T03:18:00+08:00",
+  "corrected_timestamp": "2026-12-05T03:12:00+08:00",
+  "production_clock_observed_before_correction": "2026-12-05T03:11:18+08:00",
+  "source_report_ids": [
+    "learning-review-20261204-full-v1",
+    "learning-evidence-recovery-20261102-20261205-v1"
+  ],
+  "corrected_report_ids": [
+    "learning-review-20261204-full-v2-clock-corrected",
+    "learning-evidence-recovery-20261102-20261205-v2-clock-corrected"
+  ],
+  "research_values_changed": false,
+  "history_overwritten": false
+}
