@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "research_backfills/linked-learning-review-20261204-v1.json"
-OUT = ROOT / "research_backfills/linked-learning-review-20261204-v2-clock-correction.json"
+OUT = ROOT / "research_backfills/linked-learning-review-20261204-v3-clock-correction.json"
 EVIDENCE = ROOT / "backend/data/learning_review_evidence/2026-12-04-clock-correction-v2.json"
 STAMP = "2026-12-05T03:12:00+08:00"
 
@@ -30,7 +30,7 @@ for old in source["research"]:
     runs.append({
         "id": new_id + "-receipt", "run_id": new_id,
         "task_id": "learning_review", "date": row["date"],
-        "trigger": "clock_correction", "started_at": STAMP,
+        "trigger": "manual", "started_at": STAMP,
         "completed_at": STAMP, "recorded_at": STAMP,
         "status": "completed", "analysis_completed": True,
         "eligible_for_integrated_research": row["eligible_for_integrated_research"],
