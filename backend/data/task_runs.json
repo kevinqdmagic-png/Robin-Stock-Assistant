@@ -15363,6 +15363,26 @@
         "learning-evidence-recovery-20261030-20261204-v1"
       ],
       "recommendation_ids": []
+    },
+    {
+      "id": "early_pair-20261204-gh-47252586608",
+      "run_id": "github-actions-47252586608",
+      "task_id": "early_pair",
+      "date": "2026-12-04",
+      "trigger": "scheduled",
+      "started_at": "2026-12-04T10:34:39.713416+08:00",
+      "recorded_at": "2026-12-04T10:34:39.914812+08:00",
+      "status": "failed",
+      "summary": "GitHub调度检查：GitHub定时调度延迟，已错过有效选股窗口；实际检查北京时间 10:34:39。",
+      "report_ids": [],
+      "recommendation_ids": [],
+      "sources": [
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/47252586608"
+      ],
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "reason_code": "outside_intraday_execution_window",
+      "completed_at": "2026-12-04T10:34:39.914812+08:00"
     }
   ]
 }
