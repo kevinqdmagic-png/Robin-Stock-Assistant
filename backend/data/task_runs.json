@@ -15895,6 +15895,63 @@
       "analysis_completed": false,
       "eligible_for_integrated_research": false,
       "research_coverage": "historical_universe_partial"
+    },
+    {
+      "id": "weekly-review-20261130-20261204-v1-receipt",
+      "run_id": "weekly-review-20261130-20261204-v1",
+      "task_id": "weekly_review",
+      "date": "2026-12-04",
+      "trigger": "scheduled",
+      "started_at": "2026-12-06T03:14:10+08:00",
+      "completed_at": "2026-12-06T03:14:10+08:00",
+      "recorded_at": "2026-12-06T03:14:10+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "双源5220只OHLCV完全一致；周内成熟观察152条。短期反弹未形成跨版本稳定优势，T+5/T+10尾部仍大，保持shadow_only。",
+      "report_ids": [
+        "weekly-review-20261130-20261204-v1"
+      ],
+      "recommendation_ids": [],
+      "research_coverage": "full_weekly_review"
+    },
+    {
+      "id": "market-review-20261204-fullbreadth-addendum-v1-receipt",
+      "run_id": "market-review-20261204-fullbreadth-addendum-v1",
+      "task_id": "market_review",
+      "date": "2026-12-04",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-06T03:14:10+08:00",
+      "completed_at": "2026-12-06T03:14:10+08:00",
+      "recorded_at": "2026-12-06T03:14:10+08:00",
+      "status": "partial",
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "summary": "把120只局部池补强为5220/5226只双源一致OHLCV；449涨/4750跌/21平。行业、官方涨跌停与公告原文仍缺，保持partial。",
+      "report_ids": [
+        "market-review-20261204-fullbreadth-addendum-v1"
+      ],
+      "recommendation_ids": [],
+      "research_coverage": "bounded_historical_evidence_partial"
+    },
+    {
+      "id": "volume-price-recovery-20261102-tail-analysis-v2-receipt",
+      "run_id": "volume-price-recovery-20261102-tail-analysis-v2",
+      "task_id": "volume_price",
+      "date": "2026-11-02",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-06T03:14:10+08:00",
+      "completed_at": "2026-12-06T03:14:10+08:00",
+      "recorded_at": "2026-12-06T03:14:10+08:00",
+      "status": "partial",
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "summary": "对10月30日预冻结166只中的164只补做上涨比例、盈亏幅度与日内尾部；因非11月2日全市场冻结分母，继续partial。",
+      "report_ids": [
+        "volume-price-recovery-20261102-tail-analysis-v2"
+      ],
+      "recommendation_ids": [],
+      "research_coverage": "bounded_historical_evidence_partial"
     }
   ]
 }
