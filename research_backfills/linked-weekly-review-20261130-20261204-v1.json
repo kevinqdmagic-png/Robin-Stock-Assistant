@@ -1,0 +1,160 @@
+{
+  "research": [
+    {
+      "id": "weekly-review-20261130-20261204-v1",
+      "date": "2026-12-04",
+      "market_date": "2026-12-04",
+      "task_id": "weekly_review",
+      "track": "market_review",
+      "run_id": "weekly-review-20261130-20261204-v1",
+      "title": "周总结｜11月30日至12月4日双源核验、双目标背离与长周期尾部",
+      "summary": "双源5220只OHLCV完全一致；周内成熟观察152条。短期反弹未形成跨版本稳定优势，T+5/T+10尾部仍大，保持shadow_only。",
+      "body": "研究交易日：2026-12-04｜发布时间：北京时间 2026-12-06 03:14（UTC+8）\n\n统计区间：2026-11-30至2026-12-04。本报告为周日`weekly_review`独立周总结，不产生休市日荐股、盘中信号或最终双标，也不替代每日完整研究。范围仅沪深、排除北交所。**本周报推荐/观察标的0只，正式买点0只。** 原冻结报价到未来未复权收盘只称价格观察；没有订单、成交、费用、滑点、限价可成交与T+1可退出证据，真实胜率及净收益保持N/A。\n\n### 本周市场与数据质量\n\n|日期|日线源|覆盖|涨/跌/平|均值|中位|成交额|\n|---|---|---:|---:|---:|---:|---:|\n|2026-11-30|baostock|5221/5225 (99.9234%)|4604/522/95|+3.583%|+2.840%|2.323万亿元|\n|2026-12-01|sina_close_snapshot|5216/5225 (99.8278%)|1498/3583/135|-0.959%|-0.994%|1.899万亿元|\n|2026-12-02|sina_close_snapshot|5217/5225 (99.8469%)|3507/1540/170|+1.273%|+0.868%|1.816万亿元|\n|2026-12-03|baostock|5218/5226 (99.8469%)|3368/1690/160|+0.741%|+0.611%|1.628万亿元|\n|2026-12-04|baostock|5220/5226 (99.8852%)|449/4750/21|-3.944%|-4.234%|2.023万亿元|\n\n- 11月30日广度强、12月1日转弱、12月2日至3日回升，12月4日急剧转弱：12月4日上涨449、下跌4750、平21，均值-3.944%、中位-4.234%。这说明本周不是单一市况，不能把跨日收益差异全归因于模型。\n- 12月4日BaoStock与独立新浪免费日线共同覆盖5220/5226；共同5220只的OHLCV五字段逐项完全一致，未复权、价格单位元、成交量单位股。缺6只仍保留为缺失，未补造。\n- 生产六模块门禁五日均未完整：11月30日2/6、12月1日1/6、12月2日至4日各2/6。12月4日只有`volume_price`与`low_position`完成，`market_review`、`dragon_tiger`、`combined_pair`、`limitup_single`仍未验收；跨日恢复清单127项，周报不解除欠项。\n- `/api/learning`仍只有36个快照，最新为`forward-learning-2026-12-03`；12月4日同日不可变快照缺失。已完成的12月4日学习正文基于全市场日线、12月3日不可变快照和新成熟盘中观察，未假造同日学习主账。\n\n### 本周成熟价格观察：上涨比例与幅度分开\n\n按相同证券+信号日+时段+版本+周期去重，`target_date`落入本周计入：09:50共77条、14:40共75条，覆盖5个目标日。市况标签均为`unknown`，不同版本的候选深度与信号日不完全匹配，以下是描述性比较而非因果检验。\n\n|时段/版本|周期|N/信号日|正价格比例|均值|中位|平均正/非正|最差/最好|\n|---|---:|---:|---:|---:|---:|---|---|\n|09:50 low-chase v2|T+1|9/5|44.444%|-0.298%|-0.498%|+5.430% / -4.881%|-9.015% / +12.953%|\n|09:50 relative v2|T+1|1/1|0.000%|-2.285%|-2.285%|— / -2.285%|-2.285% / -2.285%|\n|09:50 control v1|T+1|9/5|22.222%|-0.241%|-2.421%|+22.643% / -6.779%|-15.181% / +26.415%|\n|09:50 low-chase v2|T+2|9/5|66.667%|+7.212%|+4.995%|+14.753% / -7.871%|-9.939% / +34.618%|\n|09:50 relative v2|T+2|1/1|0.000%|-1.066%|-1.066%|— / -1.066%|-1.066% / -1.066%|\n|09:50 control v1|T+2|9/5|55.556%|+4.243%|+9.547%|+13.409% / -7.213%|-9.178% / +23.843%|\n|09:50 low-chase v2|T+5|8/4|87.500%|+12.253%|+13.026%|+15.342% / -9.372%|-9.372% / +27.882%|\n|09:50 relative v2|T+5|2/1|100.000%|+4.179%|+4.179%|+4.179% / —|+3.624% / +4.734%|\n|09:50 control v1|T+5|9/5|88.889%|+9.810%|+6.705%|+12.511% / -11.804%|-11.804% / +43.469%|\n|09:50 low-chase v2|T+10|8/4|37.500%|+4.124%|-1.073%|+21.178% / -6.108%|-15.034% / +25.990%|\n|09:50 relative v2|T+10|2/1|0.000%|-8.682%|-8.682%|— / -8.682%|-12.474% / -4.890%|\n|09:50 control v1|T+10|10/5|60.000%|+3.004%|+3.315%|+13.027% / -12.030%|-14.648% / +22.801%|\n|14:40 low-chase v2|T+1|10/5|40.000%|-1.470%|-0.357%|+1.135% / -3.207%|-6.794% / +1.326%|\n|14:40 control v1|T+1|8/5|37.500%|-0.036%|-1.454%|+6.877% / -4.184%|-10.429% / +8.477%|\n|14:40 low-chase v2|T+2|10/5|30.000%|+0.795%|-0.869%|+7.658% / -2.146%|-5.263% / +22.514%|\n|14:40 control v1|T+2|8/5|75.000%|+9.569%|+4.684%|+15.179% / -7.258%|-8.353% / +45.770%|\n|14:40 low-chase v2|T+5|10/5|50.000%|+5.337%|+0.714%|+12.809% / -2.135%|-3.714% / +21.800%|\n|14:40 control v1|T+5|9/5|66.667%|+9.173%|+8.008%|+17.423% / -7.327%|-13.101% / +49.875%|\n|14:40 low-chase v2|T+10|10/5|50.000%|+0.363%|+0.346%|+5.501% / -4.775%|-6.926% / +12.431%|\n|14:40 control v1|T+10|10/5|70.000%|+12.245%|+9.921%|+23.565% / -14.170%|-16.232% / +76.698%|\n\n本周09:50 low-chase T+1正比例44.444%、均值-0.298%，与control的22.222%/-0.241%出现“上涨比例较高但均值略差”的背离；low-chase T+2/T+5均值为+7.212%/+12.253%，但各只有5/4个信号日，且分别有-9.939%/-9.372%的负样本，不能晋级。09:50 relative本周只有1个信号日，任何排序都不可靠。\n\n14:40 low-chase T+1正比例40.000%、均值-1.470%，均未超过control的37.500%/-0.036%；T+2/T+5虽转正，但control均值更高。T+10 control的+12.245%被单个最高+76.698%显著抬高，中位+9.921%、最差-16.232%，必须保留尾部而不能只看均值。所有盘中组路径MAE样本为0，执行成交数为0。\n\n### 累计样本：版本和周期不混合\n\n|时段/版本|周期|N/独立日|正价格比例|均值|中位|平均正/负|最差|\n|---|---:|---:|---:|---:|---:|---|---:|\n|09:50 low-chase v2|T+1|27/14|37.037%|-1.986%|-0.704%|+7.001% / -7.272%|-17.719%|\n|09:50 relative v2|T+1|17/9|23.529%|-4.569%|-5.157%|+2.215% / -6.657%|-19.923%|\n|09:50 control v1|T+1|43/22|27.907%|-1.627%|-4.064%|+9.826% / -6.060%|-15.657%|\n|09:50 low-chase v2|T+2|25/13|40.000%|-0.822%|-2.514%|+11.852% / -9.271%|-20.671%|\n|09:50 relative v2|T+2|17/9|29.412%|-5.198%|-3.943%|+2.315% / -8.329%|-25.753%|\n|09:50 control v1|T+2|41/21|31.707%|-3.112%|-4.491%|+9.526% / -9.312%|-23.284%|\n|09:50 low-chase v2|T+5|20/10|55.000%|+2.387%|+1.635%|+11.706% / -9.003%|-23.020%|\n|09:50 relative v2|T+5|16/8|12.500%|-9.592%|-10.045%|+4.179% / -11.559%|-40.679%|\n|09:50 control v1|T+5|35/18|42.857%|-4.715%|-2.532%|+10.698% / -16.275%|-36.469%|\n|09:50 low-chase v2|T+10|12/6|33.333%|+2.513%|-3.187%|+20.283% / -7.282%|-15.034%|\n|09:50 relative v2|T+10|14/7|0.000%|-16.396%|-16.057%|— / -16.396%|-35.951%|\n|09:50 control v1|T+10|26/13|38.462%|-6.503%|-9.595%|+15.150% / -20.036%|-36.332%|\n|14:40 low-chase v2|T+1|32/16|40.625%|-1.347%|-0.564%|+2.553% / -4.016%|-10.173%|\n|14:40 relative v2|T+1|12/6|41.667%|+0.435%|-0.756%|+3.430% / -1.705%|-3.235%|\n|14:40 control v1|T+1|40/22|40.000%|+0.364%|-2.040%|+7.526% / -4.410%|-10.429%|\n|14:40 low-chase v2|T+2|30/15|33.333%|-1.344%|-1.033%|+4.737% / -4.384%|-16.372%|\n|14:40 relative v2|T+2|12/6|58.333%|-0.014%|+0.791%|+2.691% / -3.799%|-7.600%|\n|14:40 control v1|T+2|38/21|34.211%|-1.642%|-4.395%|+9.925% / -7.657%|-23.537%|\n|14:40 low-chase v2|T+5|24/12|37.500%|-1.140%|-1.880%|+9.622% / -7.598%|-20.778%|\n|14:40 relative v2|T+5|12/6|25.000%|-2.861%|-2.834%|+10.051% / -7.166%|-19.942%|\n|14:40 control v1|T+5|34/18|41.176%|-1.417%|-2.252%|+17.085% / -14.367%|-34.050%|\n|14:40 low-chase v2|T+10|14/7|50.000%|+0.349%|+0.346%|+7.051% / -6.353%|-13.386%|\n|14:40 relative v2|T+10|12/6|16.667%|-6.959%|-10.324%|+19.974% / -12.345%|-34.777%|\n|14:40 control v1|T+10|25/13|40.000%|-2.420%|-9.619%|+19.966% / -17.343%|-37.341%|\n\n- 累计09:50三个版本都没有稳定跨周期优势：T+1均值均为负；relative T+10为14只/7日、正比例0%、均值-16.396%；low-chase T+10的均值+2.513%却中位-3.187%，是少数大涨抬高均值的典型反例。\n- 累计14:40 relative T+1均值+0.435%、T+2中位+0.791%，但分别只有12只/6日；T+5/T+10均值转为-2.861%/-6.959%。尾盘短周期描述性优势没有延伸到中长周期。\n- 跨模块策略实验室仍为17个去重证券-基准日事件、8个基准日：T+1正比例47.06%、均值-0.804%；T+2正比例52.94%但均值-1.633%；T+5/T+10均值-7.055%/-10.286%。T+2“过半上涨”不能掩盖负均值和尾部。\n- 真实成交胜率、成本后净收益、不可成交与T+1不可退出数量均无证据，继续为空；未自动调权，所有新旧版本保持`shadow_only`。\n\n### 本周支持、推翻与停止\n\n- **较可靠**：上涨比例与平均/中位变化必须分开；12月4日极弱市让短期负尾部重新暴露；T+5/T+10风险未被短期反弹消除。\n- **被削弱**：早盘low-chase稳定改善短期风险。本周T+1均值不优于control，累计T+1也为-1.986%，最差-17.719%。\n- **仍待验证**：尾盘relative可能降低短周期负幅度；累计T+1平均负幅度-1.705%、最差-3.235%，但仅6个独立日且候选深度不同。\n- **应停止**：用单周正均值、单一上涨比例、极端赢家、席位标签或盘中高点宣称可盈利；把价格代理称真实胜率或净收益。\n\n### 下周预注册前推清单\n\n1. 同时段、同日期继续冻结2只影子与2只control；至少36个成熟事件、20个独立日期后，才联合比较正比例、均值、中位、平均盈亏与最差5%尾部。\n2. 早盘low-chase风险假设：T+1平均负幅度与最差跌幅必须同时不差于匹配control；若连续两周不满足，停止“防追高降低尾部”表述。\n3. 尾盘relative风险假设：正比例不低于匹配control超过10个百分点，同时平均负幅度更小；T+5/T+10若持续转负，不作短周期优势外推。\n4. 从未来信号开始冻结分钟路径、涨跌停/停牌/无成交及T+1不可退出证据，才能计算可证实MAE与成本后净收益。\n5. 市况只使用信号时点已冻结的全市场广度分层，缺失即`unknown`；继续`shadow_only`，不自动调权、不改正式门槛、不下单。\n\n本周新增的是双源全市场核验、152条周内成熟观察、累计版本对照及失败反例，不是保证获利结论。材料可供后续综合读取，但综合仍须等待同T四份完整上游研究。\n",
+      "sources": [
+        "backend/data/weekly_review_evidence/2026-12-04-v1.json",
+        "backend/data/learning_review_evidence/2026-12-04.json",
+        "backend/data/baostock/2026-12-04.json",
+        "backend/data/sina_daily_full/2026-12-04.json",
+        "https://robin-stock-api-production.up.railway.app/api/strategy-lab",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-performance?slot=early_pair",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-performance?slot=late_pair",
+        "https://robin-stock-api-production.up.railway.app/api/operations/recovery?since=2026-11-02"
+      ],
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "report_type": "weekly_research",
+      "provenance": "weekly_review_from_immutable_archives_and_production_forward_results",
+      "research_rule_version": "weekly_dual_objective_review_v1",
+      "published_at": "2026-12-06T03:14:10+08:00",
+      "recorded_at": "2026-12-06T03:14:10+08:00",
+      "market_data_cutoff_at": "2026-12-04T15:00:00+08:00",
+      "statistics_period_start": "2026-11-30",
+      "statistics_period_end": "2026-12-04",
+      "recommendation_ids": [],
+      "formal_candidate_count": 0,
+      "verified_fill_count": 0,
+      "actual_trade_win_rate_pct": null,
+      "actual_net_return_pct": null,
+      "model_weights_updated": false,
+      "buy_order_allowed": false
+    },
+    {
+      "id": "market-review-20261204-fullbreadth-addendum-v1",
+      "date": "2026-12-04",
+      "task_id": "market_review",
+      "track": "market_review",
+      "run_id": "market-review-20261204-fullbreadth-addendum-v1",
+      "title": "12月4日市场复盘补强｜5220只双源广度与指数共振",
+      "summary": "把120只局部池补强为5220/5226只双源一致OHLCV；449涨/4750跌/21平。行业、官方涨跌停与公告原文仍缺，保持partial。",
+      "body": "研究交易日：2026-12-04｜发布时间：北京时间 2026-12-06 03:14（UTC+8）\n\n这是12月4日`market_review`的跨日证据补强，不恢复原时点推荐、不改冻结记录。BaoStock与独立新浪免费日线均验证5220/5226只沪深股票（北交所排除），共同5220只的开高低收和成交量逐项完全一致；未复权，价格单位元、成交量单位股、成交额单位元。\n\n全市场相对前收上涨449、下跌4750、平21，均值-3.944%、中位-4.234%，成交额2.023万亿元。已存盘指数为上证3618.69（-1.24%）、深证10701.06（-3.03%）、创业板2354.09（-4.48%）、科创50 1361.08（-1.60%）。广度与指数共同表明收盘环境极弱；这不是盘中可成交信号。\n\n本次实质新增是把自动任务120只局部池升级为5220只双源全市场OHLCV与相对前收广度，并核验单位及覆盖率。仍缺可复核的全行业/题材广度、官方涨停/炸板/跌停与连板梯队、重大公告逐项原文，因此状态继续`partial`，不能作为综合正式前置，也不能据此生成次日双标。\n",
+      "sources": [
+        "backend/data/weekly_review_evidence/2026-12-04-v1.json",
+        "backend/data/baostock/2026-12-04.json",
+        "backend/data/sina_daily_full/2026-12-04.json",
+        "/api/research/scheduled-research-20261204-47405721486-market_review-report"
+      ],
+      "status": "partial",
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "report_type": "recovery_research",
+      "provenance": "cross_day_dual_source_full_breadth_addendum",
+      "research_rule_version": "market_review_v1_evidence_addendum",
+      "published_at": "2026-12-06T03:14:10+08:00",
+      "recorded_at": "2026-12-06T03:14:10+08:00",
+      "market_data_cutoff_at": "2026-12-04T15:00:00+08:00",
+      "recommendation_ids": [],
+      "formal_candidate_count": 0,
+      "verified_fill_count": 0,
+      "actual_trade_win_rate_pct": null,
+      "actual_net_return_pct": null
+    },
+    {
+      "id": "volume-price-recovery-20261102-tail-analysis-v2",
+      "date": "2026-11-02",
+      "task_id": "volume_price",
+      "track": "volume_price",
+      "run_id": "volume-price-recovery-20261102-tail-analysis-v2",
+      "title": "11月2日量价欠项推进｜164只原冻结集合尾部与日内不利偏移",
+      "summary": "对10月30日预冻结166只中的164只补做上涨比例、盈亏幅度与日内尾部；因非11月2日全市场冻结分母，继续partial。",
+      "body": "研究交易日：2026-11-02｜发布时间：北京时间 2026-12-06 03:14（UTC+8）\n\n本次继续推进11月2日历史欠项，只分析10月30日原时点已冻结的166只集合；成功取得164只未复权日线，缺2只。它不是11月2日当日全市场名单，不能解除完整量价研究欠项，也不重建09:50/14:40推荐。\n\n|原冻结组|N|正价格比例|均值|中位|最差/最好|收盘≤-5%|平均高/低点偏移|最差低点偏移|\n|---|---:|---:|---:|---:|---|---:|---|---:|\n|T30_frozen_shadow_3|3|100.000%|+3.181%|+3.503%|+1.858% / +4.183%|0|+6.743% / -0.654%|-1.084%|\n|frozen_broad_120|118|60.169%|+1.376%|+0.957%|-9.990% / +10.056%|4|+4.278% / -3.719%|-12.332%|\n|frozen_deep_28|28|64.286%|+1.998%|+1.124%|-9.990% / +10.022%|2|+4.079% / -2.756%|-11.010%|\n|preexisting_low_position_52|51|72.549%|+2.690%|+1.935%|-3.524% / +19.988%|0|+4.011% / -3.248%|-9.202%|\n\n新增结论：冻结广池118只虽正价格比例60.17%、均值+1.376%，仍有4只收盘跌幅不小于5%，最差-9.990%，最差日内低点偏移-11.062%；深池28只有2只收盘不小于-5%，最差同为-9.990%。低位旧样本51只与影子3只未出现收盘≤-5%，但这是预冻结选择集合，不代表全市场胜率，更没有成交与T+1退出证据。\n\n因此本项只把历史量价欠项从“均值/中位摘要”推进到上涨比例、盈亏幅度、收盘尾部和日内不利偏移的完整描述；仍缺11月2日全市场独立冻结分母、行业同步和当时分钟可成交证据，状态保持`partial`。原冻结、原价与历史报告不改写。\n",
+      "sources": [
+        "docs/research/frozen-price-observation-20261102.json",
+        "backend/data/weekly_review_evidence/2026-12-04-v1.json"
+      ],
+      "status": "partial",
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "report_type": "recovery_research",
+      "provenance": "historical_pre_frozen_universe_tail_analysis",
+      "research_rule_version": "volume_price_historical_recovery_v2",
+      "published_at": "2026-12-06T03:14:10+08:00",
+      "recorded_at": "2026-12-06T03:14:10+08:00",
+      "market_data_cutoff_at": "2026-11-02T15:00:00+08:00",
+      "recommendation_ids": [],
+      "formal_candidate_count": 0,
+      "verified_fill_count": 0,
+      "actual_trade_win_rate_pct": null,
+      "actual_net_return_pct": null
+    }
+  ],
+  "task_runs": [
+    {
+      "id": "weekly-review-20261130-20261204-v1-receipt",
+      "run_id": "weekly-review-20261130-20261204-v1",
+      "task_id": "weekly_review",
+      "date": "2026-12-04",
+      "trigger": "scheduled",
+      "started_at": "2026-12-06T03:14:10+08:00",
+      "completed_at": "2026-12-06T03:14:10+08:00",
+      "recorded_at": "2026-12-06T03:14:10+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "双源5220只OHLCV完全一致；周内成熟观察152条。短期反弹未形成跨版本稳定优势，T+5/T+10尾部仍大，保持shadow_only。",
+      "report_ids": [
+        "weekly-review-20261130-20261204-v1"
+      ],
+      "recommendation_ids": [],
+      "research_coverage": "full_weekly_review"
+    },
+    {
+      "id": "market-review-20261204-fullbreadth-addendum-v1-receipt",
+      "run_id": "market-review-20261204-fullbreadth-addendum-v1",
+      "task_id": "market_review",
+      "date": "2026-12-04",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-06T03:14:10+08:00",
+      "completed_at": "2026-12-06T03:14:10+08:00",
+      "recorded_at": "2026-12-06T03:14:10+08:00",
+      "status": "partial",
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "summary": "把120只局部池补强为5220/5226只双源一致OHLCV；449涨/4750跌/21平。行业、官方涨跌停与公告原文仍缺，保持partial。",
+      "report_ids": [
+        "market-review-20261204-fullbreadth-addendum-v1"
+      ],
+      "recommendation_ids": [],
+      "research_coverage": "bounded_historical_evidence_partial"
+    },
+    {
+      "id": "volume-price-recovery-20261102-tail-analysis-v2-receipt",
+      "run_id": "volume-price-recovery-20261102-tail-analysis-v2",
+      "task_id": "volume_price",
+      "date": "2026-11-02",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-06T03:14:10+08:00",
+      "completed_at": "2026-12-06T03:14:10+08:00",
+      "recorded_at": "2026-12-06T03:14:10+08:00",
+      "status": "partial",
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "summary": "对10月30日预冻结166只中的164只补做上涨比例、盈亏幅度与日内尾部；因非11月2日全市场冻结分母，继续partial。",
+      "report_ids": [
+        "volume-price-recovery-20261102-tail-analysis-v2"
+      ],
+      "recommendation_ids": [],
+      "research_coverage": "bounded_historical_evidence_partial"
+    }
+  ]
+}
