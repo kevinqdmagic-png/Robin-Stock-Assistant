@@ -16067,6 +16067,63 @@
       "summary": "低位completed；龙虎榜partial。",
       "task_id": "low_dragon",
       "trigger": "scheduled"
+    },
+    {
+      "id": "learning-review-20261207-full-v1-receipt",
+      "run_id": "learning-review-20261207-full-v1",
+      "task_id": "learning_review",
+      "date": "2026-12-07",
+      "trigger": "scheduled",
+      "started_at": "2026-12-08T03:25:07+08:00",
+      "completed_at": "2026-12-08T03:25:07+08:00",
+      "recorded_at": "2026-12-08T03:25:07+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "summary": "31条主账；17事件/8日；12月4日四条T+1正变化0/4；不调权、不交易。",
+      "report_ids": [
+        "learning-review-20261207-full-v1"
+      ],
+      "recommendation_ids": [],
+      "execution_claim": "published_complete_receipt"
+    },
+    {
+      "id": "learning-review-20261204-intraday-t1-recovery-v1-receipt",
+      "run_id": "learning-review-20261204-intraday-t1-recovery-v1",
+      "task_id": "learning_review",
+      "date": "2026-12-04",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-08T03:25:07+08:00",
+      "completed_at": "2026-12-08T03:25:07+08:00",
+      "recorded_at": "2026-12-08T03:25:07+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "4/4原冻结样本补齐T+1；正变化0/4；生产性能主账仍待追加。",
+      "report_ids": [
+        "learning-review-20261204-intraday-t1-recovery-v1"
+      ],
+      "recommendation_ids": [],
+      "execution_claim": "published_complete_receipt"
+    },
+    {
+      "id": "market-review-20261207-fullbreadth-addendum-v1-receipt",
+      "run_id": "market-review-20261207-fullbreadth-addendum-v1",
+      "task_id": "market_review",
+      "date": "2026-12-07",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-08T03:25:07+08:00",
+      "completed_at": "2026-12-08T03:25:07+08:00",
+      "recorded_at": "2026-12-08T03:25:07+08:00",
+      "status": "partial",
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "summary": "新浪5221/5226；上涨1534、下跌3555；完整复盘仍缺。",
+      "report_ids": [
+        "market-review-20261207-fullbreadth-addendum-v1"
+      ],
+      "recommendation_ids": [],
+      "execution_claim": "substantive_partial_research_only"
     }
   ]
 }
