@@ -88,6 +88,7 @@ class RecoveryTests(unittest.TestCase):
             folder.mkdir(parents=True)
             for name in ('research', 'task_runs'):
                 (folder / (name + '.json')).write_text(json.dumps({'schema_version': 1, 'items': []}))
+            (folder/'learning.json').write_text(json.dumps({'schema_version': 1, 'runs': []}))
             (folder/'tasks.json').write_text(json.dumps({'items': [{'id':'market_review'}]}))
             bundle = {'research': [report()], 'task_runs': [receipt()]}
             publisher.stage_bundle(bundle, cwd=tmp)
@@ -114,6 +115,7 @@ class RecoveryTests(unittest.TestCase):
             folder.mkdir(parents=True)
             for name, doc in (("research", {"schema_version": 1, "items": []}),
                               ("task_runs", {"schema_version": 1, "items": []}),
+                              ("learning", {"schema_version": 1, "runs": []}),
                               ("tasks", {"items": [{"id": "market_review"}]})):
                 (folder / (name + ".json")).write_text(json.dumps(doc))
             git(local, "add", ".")

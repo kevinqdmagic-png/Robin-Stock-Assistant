@@ -1,0 +1,2150 @@
+{
+  "learning": [
+    {
+      "id": "forward-learning-2026-12-07",
+      "date": "2026-12-07",
+      "recorded_at": "2026-12-08T03:12:09.966326+08:00",
+      "status": "evaluated",
+      "version": "forward_learning_v1",
+      "sample_count": 31,
+      "status_counts": {
+        "observed": 22,
+        "ineligible_retrospective": 9
+      },
+      "provider_count": 23,
+      "evaluations": [
+        {
+          "signal_id": "limitup-single-20261008-600592-v1",
+          "code": "600592",
+          "strategy": "limitup_single_v1",
+          "task_id": "limitup_single",
+          "selection_model_version": "limitup_single_v1",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-08",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "tencent_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-09",
+              "status": "observed",
+              "close_pct": -1.479,
+              "mfe_pct": -0.257,
+              "mae_pct": -5.209
+            },
+            {
+              "h": 2,
+              "date": "2026-10-12",
+              "status": "observed",
+              "close_pct": -6.624,
+              "mfe_pct": -0.257,
+              "mae_pct": -6.688
+            },
+            {
+              "h": 5,
+              "date": "2026-10-15",
+              "status": "observed",
+              "close_pct": -14.662,
+              "mfe_pct": -0.257,
+              "mae_pct": -14.92
+            },
+            {
+              "h": 10,
+              "date": "2026-10-22",
+              "status": "observed",
+              "close_pct": -3.923,
+              "mfe_pct": -0.257,
+              "mae_pct": -14.92
+            }
+          ],
+          "anchor_date": "2026-10-08",
+          "anchor_close": 15.55,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-09-30",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 51,
+            "stage": "breakout_observed"
+          },
+          "status": "observed",
+          "attribution": [
+            "T2_price_proxy_loss_over_2pct",
+            "T2_intraday_adverse_excursion_over_5pct"
+          ],
+          "provider_errors": []
+        },
+        {
+          "signal_id": "late-pair-20261008-300450-v1",
+          "code": "300450",
+          "strategy": "late_pair",
+          "task_id": "late_pair",
+          "selection_model_version": "late_pair_volume_price_v1",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-08",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-09",
+              "status": "observed",
+              "close_pct": -2.288,
+              "mfe_pct": 3.724,
+              "mae_pct": -3.192
+            },
+            {
+              "h": 2,
+              "date": "2026-10-12",
+              "status": "observed",
+              "close_pct": 0.771,
+              "mfe_pct": 3.724,
+              "mae_pct": -3.884
+            },
+            {
+              "h": 5,
+              "date": "2026-10-15",
+              "status": "observed",
+              "close_pct": -13.94,
+              "mfe_pct": 3.724,
+              "mae_pct": -20.165
+            },
+            {
+              "h": 10,
+              "date": "2026-10-22",
+              "status": "observed",
+              "close_pct": -27.082,
+              "mfe_pct": 3.724,
+              "mae_pct": -27.082
+            }
+          ],
+          "anchor_date": "2026-10-08",
+          "anchor_close": 37.59,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-09-30",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 69,
+            "stage": "breakout_observed"
+          },
+          "status": "observed",
+          "attribution": [
+            "no_preset_failure_flag"
+          ],
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "late-pair-20261008-601872-v1",
+          "code": "601872",
+          "strategy": "late_pair",
+          "task_id": "late_pair",
+          "selection_model_version": "late_pair_volume_price_v1",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-08",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-09",
+              "status": "observed",
+              "close_pct": 0.182,
+              "mfe_pct": 2.814,
+              "mae_pct": -6.264
+            },
+            {
+              "h": 2,
+              "date": "2026-10-12",
+              "status": "observed",
+              "close_pct": -9.215,
+              "mfe_pct": 2.814,
+              "mae_pct": -9.759
+            },
+            {
+              "h": 5,
+              "date": "2026-10-15",
+              "status": "observed",
+              "close_pct": -12.256,
+              "mfe_pct": 2.814,
+              "mae_pct": -12.256
+            },
+            {
+              "h": 10,
+              "date": "2026-10-22",
+              "status": "observed",
+              "close_pct": -26.146,
+              "mfe_pct": 2.814,
+              "mae_pct": -26.328
+            }
+          ],
+          "anchor_date": "2026-10-08",
+          "anchor_close": 22.03,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-09-30",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 64,
+            "stage": "accumulation_candidate"
+          },
+          "status": "observed",
+          "attribution": [
+            "T2_price_proxy_loss_over_2pct",
+            "T2_intraday_adverse_excursion_over_5pct"
+          ],
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "market-review-20261008-601872-close-v1",
+          "code": "601872",
+          "strategy": "market_review_conditional",
+          "task_id": "market_review",
+          "selection_model_version": "market_review_v2",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-08",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-12",
+              "status": "observed",
+              "close_pct": -9.379,
+              "mfe_pct": -1.042,
+              "mae_pct": -9.923
+            },
+            {
+              "h": 2,
+              "date": "2026-10-13",
+              "status": "observed",
+              "close_pct": -3.444,
+              "mfe_pct": -0.77,
+              "mae_pct": -9.923
+            },
+            {
+              "h": 5,
+              "date": "2026-10-16",
+              "status": "observed",
+              "close_pct": -17.58,
+              "mfe_pct": -0.77,
+              "mae_pct": -18.758
+            },
+            {
+              "h": 10,
+              "date": "2026-10-23",
+              "status": "observed",
+              "close_pct": -24.875,
+              "mfe_pct": -0.77,
+              "mae_pct": -27.639
+            }
+          ],
+          "anchor_date": "2026-10-09",
+          "anchor_close": 22.07,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-08",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 41,
+            "stage": "unconfirmed"
+          },
+          "status": "observed",
+          "attribution": [
+            "T2_price_proxy_loss_over_2pct",
+            "T2_intraday_adverse_excursion_over_5pct"
+          ],
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "market-review-20261008-002074-close-v1",
+          "code": "002074",
+          "strategy": "market_review_conditional",
+          "task_id": "market_review",
+          "selection_model_version": "market_review_v2",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-08",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-12",
+              "status": "observed",
+              "close_pct": 0.263,
+              "mfe_pct": 2.466,
+              "mae_pct": -2.466
+            },
+            {
+              "h": 2,
+              "date": "2026-10-13",
+              "status": "observed",
+              "close_pct": -6.84,
+              "mfe_pct": 2.466,
+              "mae_pct": -7.892
+            },
+            {
+              "h": 5,
+              "date": "2026-10-16",
+              "status": "observed",
+              "close_pct": -8.648,
+              "mfe_pct": 2.466,
+              "mae_pct": -12.397
+            },
+            {
+              "h": 10,
+              "date": "2026-10-23",
+              "status": "observed",
+              "close_pct": -14.37,
+              "mfe_pct": 2.466,
+              "mae_pct": -19.27
+            }
+          ],
+          "anchor_date": "2026-10-09",
+          "anchor_close": 30.41,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-08",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 26,
+            "stage": "breakout_observed"
+          },
+          "status": "observed",
+          "attribution": [
+            "T2_price_proxy_loss_over_2pct",
+            "T2_intraday_adverse_excursion_over_5pct"
+          ],
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "market-review-20261008-601872-close-v2-correction",
+          "code": "601872",
+          "strategy": "market_review_conditional",
+          "task_id": "market_review",
+          "selection_model_version": "market_review_v2_source_corrected",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-08",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-12",
+              "status": "observed",
+              "close_pct": -9.379,
+              "mfe_pct": -1.042,
+              "mae_pct": -9.923
+            },
+            {
+              "h": 2,
+              "date": "2026-10-13",
+              "status": "observed",
+              "close_pct": -3.444,
+              "mfe_pct": -0.77,
+              "mae_pct": -9.923
+            },
+            {
+              "h": 5,
+              "date": "2026-10-16",
+              "status": "observed",
+              "close_pct": -17.58,
+              "mfe_pct": -0.77,
+              "mae_pct": -18.758
+            },
+            {
+              "h": 10,
+              "date": "2026-10-23",
+              "status": "observed",
+              "close_pct": -24.875,
+              "mfe_pct": -0.77,
+              "mae_pct": -27.639
+            }
+          ],
+          "anchor_date": "2026-10-09",
+          "anchor_close": 22.07,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-08",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 41,
+            "stage": "unconfirmed"
+          },
+          "status": "observed",
+          "attribution": [
+            "T2_price_proxy_loss_over_2pct",
+            "T2_intraday_adverse_excursion_over_5pct"
+          ],
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "market-review-20261008-002074-close-v2-correction",
+          "code": "002074",
+          "strategy": "market_review_conditional",
+          "task_id": "market_review",
+          "selection_model_version": "market_review_v2_source_corrected",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-08",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-12",
+              "status": "observed",
+              "close_pct": 0.263,
+              "mfe_pct": 2.466,
+              "mae_pct": -2.466
+            },
+            {
+              "h": 2,
+              "date": "2026-10-13",
+              "status": "observed",
+              "close_pct": -6.84,
+              "mfe_pct": 2.466,
+              "mae_pct": -7.892
+            },
+            {
+              "h": 5,
+              "date": "2026-10-16",
+              "status": "observed",
+              "close_pct": -8.648,
+              "mfe_pct": 2.466,
+              "mae_pct": -12.397
+            },
+            {
+              "h": 10,
+              "date": "2026-10-23",
+              "status": "observed",
+              "close_pct": -14.37,
+              "mfe_pct": 2.466,
+              "mae_pct": -19.27
+            }
+          ],
+          "anchor_date": "2026-10-09",
+          "anchor_close": 30.41,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-08",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 26,
+            "stage": "breakout_observed"
+          },
+          "status": "observed",
+          "attribution": [
+            "T2_price_proxy_loss_over_2pct",
+            "T2_intraday_adverse_excursion_over_5pct"
+          ],
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "combined-pair-20261008-601872-close-v1",
+          "code": "601872",
+          "strategy": "combined_limitup_watch",
+          "task_id": "combined_pair",
+          "selection_model_version": "combined_limitup_watch_v1",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-08",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-12",
+              "status": "observed",
+              "close_pct": -9.379,
+              "mfe_pct": -1.042,
+              "mae_pct": -9.923
+            },
+            {
+              "h": 2,
+              "date": "2026-10-13",
+              "status": "observed",
+              "close_pct": -3.444,
+              "mfe_pct": -0.77,
+              "mae_pct": -9.923
+            },
+            {
+              "h": 5,
+              "date": "2026-10-16",
+              "status": "observed",
+              "close_pct": -17.58,
+              "mfe_pct": -0.77,
+              "mae_pct": -18.758
+            },
+            {
+              "h": 10,
+              "date": "2026-10-23",
+              "status": "observed",
+              "close_pct": -24.875,
+              "mfe_pct": -0.77,
+              "mae_pct": -27.639
+            }
+          ],
+          "anchor_date": "2026-10-09",
+          "anchor_close": 22.07,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-08",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 41,
+            "stage": "unconfirmed"
+          },
+          "status": "observed",
+          "attribution": [
+            "T2_price_proxy_loss_over_2pct",
+            "T2_intraday_adverse_excursion_over_5pct"
+          ],
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "combined-pair-20261008-002074-close-v1",
+          "code": "002074",
+          "strategy": "combined_limitup_watch",
+          "task_id": "combined_pair",
+          "selection_model_version": "combined_limitup_watch_v1",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-08",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-12",
+              "status": "observed",
+              "close_pct": 0.263,
+              "mfe_pct": 2.466,
+              "mae_pct": -2.466
+            },
+            {
+              "h": 2,
+              "date": "2026-10-13",
+              "status": "observed",
+              "close_pct": -6.84,
+              "mfe_pct": 2.466,
+              "mae_pct": -7.892
+            },
+            {
+              "h": 5,
+              "date": "2026-10-16",
+              "status": "observed",
+              "close_pct": -8.648,
+              "mfe_pct": 2.466,
+              "mae_pct": -12.397
+            },
+            {
+              "h": 10,
+              "date": "2026-10-23",
+              "status": "observed",
+              "close_pct": -14.37,
+              "mfe_pct": 2.466,
+              "mae_pct": -19.27
+            }
+          ],
+          "anchor_date": "2026-10-09",
+          "anchor_close": 30.41,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-08",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 26,
+            "stage": "breakout_observed"
+          },
+          "status": "observed",
+          "attribution": [
+            "T2_price_proxy_loss_over_2pct",
+            "T2_intraday_adverse_excursion_over_5pct"
+          ],
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "market-review-20261009-600026-close-v1",
+          "code": "600026",
+          "strategy": "market_review_conditional",
+          "task_id": "market_review",
+          "selection_model_version": "first_divergence_capacity_v1",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-09",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-13",
+              "status": "observed",
+              "close_pct": 4.85,
+              "mfe_pct": 7.483,
+              "mae_pct": 0.831
+            },
+            {
+              "h": 2,
+              "date": "2026-10-14",
+              "status": "observed",
+              "close_pct": 7.39,
+              "mfe_pct": 9.099,
+              "mae_pct": 0.831
+            },
+            {
+              "h": 5,
+              "date": "2026-10-19",
+              "status": "observed",
+              "close_pct": -8.545,
+              "mfe_pct": 9.099,
+              "mae_pct": -10.485
+            },
+            {
+              "h": 10,
+              "date": "2026-10-26",
+              "status": "observed",
+              "close_pct": -11.871,
+              "mfe_pct": 9.099,
+              "mae_pct": -18.06
+            }
+          ],
+          "anchor_date": "2026-10-12",
+          "anchor_close": 21.65,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-09",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 39,
+            "stage": "breakout_observed"
+          },
+          "status": "observed",
+          "attribution": [
+            "no_preset_failure_flag"
+          ],
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "market-review-20261009-300058-close-v1",
+          "code": "300058",
+          "strategy": "market_review_conditional",
+          "task_id": "market_review",
+          "selection_model_version": "low_position_event_sector_resonance_v1",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-09",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "tencent_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-13",
+              "status": "observed",
+              "close_pct": 3.574,
+              "mfe_pct": 5.798,
+              "mae_pct": -2.939
+            },
+            {
+              "h": 2,
+              "date": "2026-10-14",
+              "status": "observed",
+              "close_pct": 2.065,
+              "mfe_pct": 5.798,
+              "mae_pct": -2.939
+            },
+            {
+              "h": 5,
+              "date": "2026-10-19",
+              "status": "observed",
+              "close_pct": -5.163,
+              "mfe_pct": 5.798,
+              "mae_pct": -7.387
+            },
+            {
+              "h": 10,
+              "date": "2026-10-26",
+              "status": "observed",
+              "close_pct": -0.715,
+              "mfe_pct": 5.798,
+              "mae_pct": -8.975
+            }
+          ],
+          "anchor_date": "2026-10-12",
+          "anchor_close": 12.59,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-09",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 55,
+            "stage": "accumulation_candidate"
+          },
+          "status": "observed",
+          "attribution": [
+            "no_preset_failure_flag"
+          ],
+          "provider_errors": []
+        },
+        {
+          "signal_id": "combined-pair-20261009-300058-close-v1",
+          "code": "300058",
+          "strategy": "combined_limitup_watch",
+          "task_id": "combined_pair",
+          "selection_model_version": "combined_limitup_watch_v2",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-09",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "tencent_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-13",
+              "status": "observed",
+              "close_pct": 3.574,
+              "mfe_pct": 5.798,
+              "mae_pct": -2.939
+            },
+            {
+              "h": 2,
+              "date": "2026-10-14",
+              "status": "observed",
+              "close_pct": 2.065,
+              "mfe_pct": 5.798,
+              "mae_pct": -2.939
+            },
+            {
+              "h": 5,
+              "date": "2026-10-19",
+              "status": "observed",
+              "close_pct": -5.163,
+              "mfe_pct": 5.798,
+              "mae_pct": -7.387
+            },
+            {
+              "h": 10,
+              "date": "2026-10-26",
+              "status": "observed",
+              "close_pct": -0.715,
+              "mfe_pct": 5.798,
+              "mae_pct": -8.975
+            }
+          ],
+          "anchor_date": "2026-10-12",
+          "anchor_close": 12.59,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-09",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 55,
+            "stage": "accumulation_candidate"
+          },
+          "status": "observed",
+          "attribution": [
+            "no_preset_failure_flag"
+          ],
+          "provider_errors": []
+        },
+        {
+          "signal_id": "combined-pair-20261009-000420-close-v1",
+          "code": "000420",
+          "strategy": "combined_limitup_watch",
+          "task_id": "combined_pair",
+          "selection_model_version": "combined_limitup_watch_v2",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-09",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-13",
+              "status": "observed",
+              "close_pct": -1.837,
+              "mfe_pct": 0.525,
+              "mae_pct": -3.15
+            },
+            {
+              "h": 2,
+              "date": "2026-10-14",
+              "status": "observed",
+              "close_pct": -4.987,
+              "mfe_pct": 0.525,
+              "mae_pct": -5.249
+            },
+            {
+              "h": 5,
+              "date": "2026-10-19",
+              "status": "observed",
+              "close_pct": 2.1,
+              "mfe_pct": 4.199,
+              "mae_pct": -7.874
+            },
+            {
+              "h": 10,
+              "date": "2026-10-26",
+              "status": "observed",
+              "close_pct": 0.787,
+              "mfe_pct": 5.774,
+              "mae_pct": -7.874
+            }
+          ],
+          "anchor_date": "2026-10-12",
+          "anchor_close": 3.81,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-09",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 59,
+            "stage": "accumulation_candidate"
+          },
+          "status": "observed",
+          "attribution": [
+            "T2_price_proxy_loss_over_2pct",
+            "T2_intraday_adverse_excursion_over_5pct"
+          ],
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "market-review-20261012-002487-close-v1",
+          "code": "002487",
+          "strategy": "market_review_conditional",
+          "task_id": "market_review",
+          "selection_model_version": "first_divergence_repair_v3",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-12",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "tencent_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-14",
+              "status": "observed",
+              "close_pct": -10.002,
+              "mfe_pct": -1.274,
+              "mae_pct": -10.002
+            },
+            {
+              "h": 2,
+              "date": "2026-10-15",
+              "status": "observed",
+              "close_pct": -16.678,
+              "mfe_pct": -1.274,
+              "mae_pct": -17.528
+            },
+            {
+              "h": 5,
+              "date": "2026-10-20",
+              "status": "observed",
+              "close_pct": -18.235,
+              "mfe_pct": -1.274,
+              "mae_pct": -20.807
+            },
+            {
+              "h": 10,
+              "date": "2026-10-27",
+              "status": "observed",
+              "close_pct": -25.619,
+              "mfe_pct": -1.274,
+              "mae_pct": -30.361
+            }
+          ],
+          "anchor_date": "2026-10-13",
+          "anchor_close": 42.39,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-12",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 26,
+            "stage": "unconfirmed"
+          },
+          "status": "observed",
+          "attribution": [
+            "T2_price_proxy_loss_over_2pct",
+            "T2_intraday_adverse_excursion_over_5pct"
+          ],
+          "provider_errors": []
+        },
+        {
+          "signal_id": "market-review-20261012-300413-close-v1",
+          "code": "300413",
+          "strategy": "market_review_conditional",
+          "task_id": "market_review",
+          "selection_model_version": "platform_breakout_sector_resonance_v3",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-12",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-14",
+              "status": "observed",
+              "close_pct": 6.833,
+              "mfe_pct": 13.0,
+              "mae_pct": -6.25
+            },
+            {
+              "h": 2,
+              "date": "2026-10-15",
+              "status": "observed",
+              "close_pct": 2.125,
+              "mfe_pct": 13.0,
+              "mae_pct": -6.25
+            },
+            {
+              "h": 5,
+              "date": "2026-10-20",
+              "status": "observed",
+              "close_pct": -2.5,
+              "mfe_pct": 13.0,
+              "mae_pct": -6.667
+            },
+            {
+              "h": 10,
+              "date": "2026-10-27",
+              "status": "observed",
+              "close_pct": -2.167,
+              "mfe_pct": 13.0,
+              "mae_pct": -12.458
+            }
+          ],
+          "anchor_date": "2026-10-13",
+          "anchor_close": 24.0,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-12",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 10,
+            "stage": "breakout_observed"
+          },
+          "status": "observed",
+          "attribution": [
+            "T2_intraday_adverse_excursion_over_5pct",
+            "positive_close_but_deep_interim_drawdown"
+          ],
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "combined-pair-20261012-300450-close-v1",
+          "code": "300450",
+          "strategy": "combined_limitup_watch",
+          "task_id": "combined_pair",
+          "selection_model_version": "combined_limitup_watch_v3",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-12",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-14",
+              "status": "observed",
+              "close_pct": -5.752,
+              "mfe_pct": 1.869,
+              "mae_pct": -6.511
+            },
+            {
+              "h": 2,
+              "date": "2026-10-15",
+              "status": "observed",
+              "close_pct": -5.547,
+              "mfe_pct": 1.869,
+              "mae_pct": -12.38
+            },
+            {
+              "h": 5,
+              "date": "2026-10-20",
+              "status": "observed",
+              "close_pct": -10.774,
+              "mfe_pct": 1.869,
+              "mae_pct": -12.38
+            },
+            {
+              "h": 10,
+              "date": "2026-10-27",
+              "status": "observed",
+              "close_pct": -13.577,
+              "mfe_pct": 1.869,
+              "mae_pct": -20.934
+            }
+          ],
+          "anchor_date": "2026-10-13",
+          "anchor_close": 34.25,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-12",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 36,
+            "stage": "unconfirmed"
+          },
+          "status": "observed",
+          "attribution": [
+            "T2_price_proxy_loss_over_2pct",
+            "T2_intraday_adverse_excursion_over_5pct"
+          ],
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "market-review-20261014-600316-close-v1",
+          "code": "600316",
+          "strategy": "market_review_conditional",
+          "task_id": "market_review",
+          "selection_model_version": "platform_breakout_sector_resonance_v4",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-14",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-16",
+              "status": "observed",
+              "close_pct": 7.293,
+              "mfe_pct": 10.0,
+              "mae_pct": 0.057
+            },
+            {
+              "h": 2,
+              "date": "2026-10-19",
+              "status": "observed",
+              "close_pct": 7.208,
+              "mfe_pct": 10.0,
+              "mae_pct": 0.057
+            },
+            {
+              "h": 5,
+              "date": "2026-10-22",
+              "status": "observed",
+              "close_pct": 2.507,
+              "mfe_pct": 10.0,
+              "mae_pct": 0.057
+            },
+            {
+              "h": 10,
+              "date": "2026-10-29",
+              "status": "observed",
+              "close_pct": -5.043,
+              "mfe_pct": 10.0,
+              "mae_pct": -7.92
+            }
+          ],
+          "anchor_date": "2026-10-15",
+          "anchor_close": 35.1,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-14",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 35,
+            "stage": "breakout_observed"
+          },
+          "status": "observed",
+          "attribution": [
+            "no_preset_failure_flag"
+          ],
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "market-review-20261014-002727-close-v1",
+          "code": "002727",
+          "strategy": "market_review_conditional",
+          "task_id": "market_review",
+          "selection_model_version": "low_position_volume_breakout_v4",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-14",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-16",
+              "status": "observed",
+              "close_pct": 1.486,
+              "mfe_pct": 2.424,
+              "mae_pct": -1.798
+            },
+            {
+              "h": 2,
+              "date": "2026-10-19",
+              "status": "observed",
+              "close_pct": 3.518,
+              "mfe_pct": 4.926,
+              "mae_pct": -1.798
+            },
+            {
+              "h": 5,
+              "date": "2026-10-22",
+              "status": "observed",
+              "close_pct": 1.407,
+              "mfe_pct": 4.926,
+              "mae_pct": -1.798
+            },
+            {
+              "h": 10,
+              "date": "2026-10-29",
+              "status": "observed",
+              "close_pct": 1.407,
+              "mfe_pct": 4.926,
+              "mae_pct": -3.206
+            }
+          ],
+          "anchor_date": "2026-10-15",
+          "anchor_close": 12.79,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-14",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 51,
+            "stage": "breakout_observed"
+          },
+          "status": "observed",
+          "attribution": [
+            "no_preset_failure_flag"
+          ],
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "market-review-20261015-000973-close-v1",
+          "code": "000973",
+          "strategy": "market_review_conditional",
+          "task_id": "market_review",
+          "selection_model_version": "platform_repair_volume_progress_v5",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-15",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "tencent_unadjusted_daily",
+          "horizons": [],
+          "status": "ineligible_retrospective",
+          "provider_errors": []
+        },
+        {
+          "signal_id": "market-review-20261015-002812-close-v1",
+          "code": "002812",
+          "strategy": "market_review_conditional",
+          "task_id": "market_review",
+          "selection_model_version": "low_position_volume_repair_v5",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-15",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [],
+          "status": "ineligible_retrospective",
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "combined-pair-20261015-000973-close-v1",
+          "code": "000973",
+          "strategy": "combined_limitup_watch",
+          "task_id": "combined_pair",
+          "selection_model_version": "combined_limitup_watch_v4",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-15",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "tencent_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-19",
+              "status": "observed",
+              "close_pct": -5.435,
+              "mfe_pct": -1.338,
+              "mae_pct": -5.853
+            },
+            {
+              "h": 2,
+              "date": "2026-10-20",
+              "status": "observed",
+              "close_pct": -4.849,
+              "mfe_pct": -1.338,
+              "mae_pct": -7.776
+            },
+            {
+              "h": 5,
+              "date": "2026-10-23",
+              "status": "observed",
+              "close_pct": -12.375,
+              "mfe_pct": -1.338,
+              "mae_pct": -18.478
+            },
+            {
+              "h": 10,
+              "date": "2026-10-30",
+              "status": "observed",
+              "close_pct": -13.545,
+              "mfe_pct": -1.338,
+              "mae_pct": -18.478
+            }
+          ],
+          "anchor_date": "2026-10-16",
+          "anchor_close": 11.96,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-15",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 53,
+            "stage": "accumulation_candidate"
+          },
+          "status": "observed",
+          "attribution": [
+            "T2_price_proxy_loss_over_2pct",
+            "T2_intraday_adverse_excursion_over_5pct"
+          ],
+          "provider_errors": []
+        },
+        {
+          "signal_id": "combined-pair-20261015-002812-close-v1",
+          "code": "002812",
+          "strategy": "combined_limitup_watch",
+          "task_id": "combined_pair",
+          "selection_model_version": "combined_limitup_watch_v4",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-15",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-19",
+              "status": "observed",
+              "close_pct": -1.362,
+              "mfe_pct": -0.497,
+              "mae_pct": -2.94
+            },
+            {
+              "h": 2,
+              "date": "2026-10-20",
+              "status": "observed",
+              "close_pct": 0.627,
+              "mfe_pct": 1.816,
+              "mae_pct": -3.048
+            },
+            {
+              "h": 5,
+              "date": "2026-10-23",
+              "status": "observed",
+              "close_pct": 1.427,
+              "mfe_pct": 1.816,
+              "mae_pct": -9.209
+            },
+            {
+              "h": 10,
+              "date": "2026-10-30",
+              "status": "observed",
+              "close_pct": 0.865,
+              "mfe_pct": 5.88,
+              "mae_pct": -9.209
+            }
+          ],
+          "anchor_date": "2026-10-16",
+          "anchor_close": 46.26,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-15",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 53,
+            "stage": "accumulation_candidate"
+          },
+          "status": "observed",
+          "attribution": [
+            "no_preset_failure_flag"
+          ],
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "market-review-20261016-300719-close-v1",
+          "code": "300719",
+          "strategy": "market_review_conditional",
+          "task_id": "market_review",
+          "selection_model_version": "first_divergence_sector_resonance_v5",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-16",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [],
+          "status": "ineligible_retrospective",
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "market-review-20261016-600853-close-v1",
+          "code": "600853",
+          "strategy": "market_review_conditional",
+          "task_id": "market_review",
+          "selection_model_version": "failed_board_reclaim_infrastructure_v5",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-16",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [],
+          "status": "ineligible_retrospective",
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "combined-pair-20261016-000887-close-v1",
+          "code": "000887",
+          "strategy": "combined_limitup_watch",
+          "task_id": "combined_pair",
+          "selection_model_version": "combined_limitup_watch_v5",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-16",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-20",
+              "status": "observed",
+              "close_pct": 1.765,
+              "mfe_pct": 3.118,
+              "mae_pct": 0.0
+            },
+            {
+              "h": 2,
+              "date": "2026-10-21",
+              "status": "observed",
+              "close_pct": 2.824,
+              "mfe_pct": 3.824,
+              "mae_pct": 0.0
+            },
+            {
+              "h": 5,
+              "date": "2026-10-26",
+              "status": "observed",
+              "close_pct": 2.235,
+              "mfe_pct": 4.824,
+              "mae_pct": -5.706
+            },
+            {
+              "h": 10,
+              "date": "2026-11-02",
+              "status": "observed",
+              "close_pct": -1.765,
+              "mfe_pct": 6.294,
+              "mae_pct": -5.706
+            }
+          ],
+          "anchor_date": "2026-10-19",
+          "anchor_close": 17.0,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-16",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 28,
+            "stage": "unconfirmed"
+          },
+          "status": "observed",
+          "attribution": [
+            "no_preset_failure_flag"
+          ],
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "market-review-20261019-002683-close-v1",
+          "code": "002683",
+          "strategy": "market_review_conditional",
+          "task_id": "market_review",
+          "selection_model_version": "sector_resonance_first_divergence_v6",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-19",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "tencent_unadjusted_daily",
+          "horizons": [],
+          "status": "ineligible_retrospective",
+          "provider_errors": []
+        },
+        {
+          "signal_id": "market-review-20261019-002903-close-v1",
+          "code": "002903",
+          "strategy": "market_review_conditional",
+          "task_id": "market_review",
+          "selection_model_version": "low_position_reversal_robot_resonance_v6",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-19",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [],
+          "status": "ineligible_retrospective",
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "market-review-20261020-300458-close-v1",
+          "code": "300458",
+          "strategy": "market_review_conditional",
+          "task_id": "market_review",
+          "selection_model_version": "low_position_edge_ai_reversal_v7",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-20",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [],
+          "status": "ineligible_retrospective",
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "market-review-20261020-300825-close-v1",
+          "code": "300825",
+          "strategy": "market_review_conditional",
+          "task_id": "market_review",
+          "selection_model_version": "low_position_robot_auto_reversal_v7",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-20",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "tencent_unadjusted_daily",
+          "horizons": [],
+          "status": "ineligible_retrospective",
+          "provider_errors": []
+        },
+        {
+          "signal_id": "combined-pair-20261020-300458-close-v1",
+          "code": "300458",
+          "strategy": "combined_limitup_watch",
+          "task_id": "combined_pair",
+          "selection_model_version": "combined_limitup_watch_v5",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-20",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-22",
+              "status": "observed",
+              "close_pct": -2.383,
+              "mfe_pct": 1.693,
+              "mae_pct": -2.418
+            },
+            {
+              "h": 2,
+              "date": "2026-10-23",
+              "status": "observed",
+              "close_pct": 3.903,
+              "mfe_pct": 4.18,
+              "mae_pct": -5.561
+            },
+            {
+              "h": 5,
+              "date": "2026-10-28",
+              "status": "observed",
+              "close_pct": -4.94,
+              "mfe_pct": 4.18,
+              "mae_pct": -8.463
+            },
+            {
+              "h": 10,
+              "date": "2026-11-04",
+              "status": "observed",
+              "close_pct": -7.219,
+              "mfe_pct": 4.18,
+              "mae_pct": -16.062
+            }
+          ],
+          "anchor_date": "2026-10-21",
+          "anchor_close": 28.95,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-20",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 43,
+            "stage": "unconfirmed"
+          },
+          "status": "observed",
+          "attribution": [
+            "T2_intraday_adverse_excursion_over_5pct",
+            "positive_close_but_deep_interim_drawdown"
+          ],
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        },
+        {
+          "signal_id": "market-review-20261022-002520-close-v1",
+          "code": "002520",
+          "strategy": "market_review_conditional",
+          "task_id": "market_review",
+          "selection_model_version": "weak_market_near_ma20_reclaim_v8",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-22",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [],
+          "status": "ineligible_retrospective",
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ]
+        }
+      ],
+      "validation": {
+        "model_version": "forward_learning_v1",
+        "total_mature_t2_featured": 22,
+        "unique_cohort_dates": 7,
+        "promotion_authorized": false,
+        "strategy_active_rules_changed": false,
+        "rule_proposals": [],
+        "status": "insufficient_verified_proxy_samples",
+        "minimum_samples": 36,
+        "minimum_unique_dates": 20
+      },
+      "low_position_evaluations": [
+        {
+          "signal_id": "low-position-proxy-20261022-000420",
+          "code": "000420",
+          "strategy": "low_position_shape_proxy_v1",
+          "task_id": "low_position",
+          "selection_model_version": "low_position_shape_proxy_v1",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-22",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-23",
+              "status": "observed",
+              "close_pct": -1.508,
+              "mfe_pct": -1.005,
+              "mae_pct": -6.281
+            },
+            {
+              "h": 2,
+              "date": "2026-10-26",
+              "status": "observed",
+              "close_pct": -3.518,
+              "mfe_pct": 0.0,
+              "mae_pct": -6.281
+            },
+            {
+              "h": 5,
+              "date": "2026-10-29",
+              "status": "observed",
+              "close_pct": -8.04,
+              "mfe_pct": 0.503,
+              "mae_pct": -10.804
+            },
+            {
+              "h": 10,
+              "date": "2026-11-05",
+              "status": "observed",
+              "close_pct": -5.276,
+              "mfe_pct": 0.503,
+              "mae_pct": -10.804
+            },
+            {
+              "h": 30,
+              "date": "2026-12-03",
+              "status": "observed",
+              "close_pct": -17.588,
+              "mfe_pct": 2.513,
+              "mae_pct": -26.633
+            }
+          ],
+          "anchor_date": "2026-10-22",
+          "anchor_close": 3.98,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-21",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 34,
+            "stage": "unconfirmed"
+          },
+          "status": "observed",
+          "attribution": [
+            "T2_price_proxy_loss_over_2pct",
+            "T2_intraday_adverse_excursion_over_5pct"
+          ],
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ],
+          "is_recommendation": false,
+          "signal_source_report_id": "scheduled-research-20261022-39758539182-low_position-report",
+          "frozen_signal_features": {
+            "close_qfq": 3.98,
+            "day_pct_proxy": 3.11,
+            "relative_volume20": 2.05,
+            "close_location": 0.8,
+            "distance_ma20_pct": 8.91,
+            "distance_60d_low_pct": 17.4
+          }
+        },
+        {
+          "signal_id": "low-position-proxy-20261022-002520",
+          "code": "002520",
+          "strategy": "low_position_shape_proxy_v1",
+          "task_id": "low_position",
+          "selection_model_version": "low_position_shape_proxy_v1",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-22",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-23",
+              "status": "observed",
+              "close_pct": 3.934,
+              "mfe_pct": 4.754,
+              "mae_pct": -7.049
+            },
+            {
+              "h": 2,
+              "date": "2026-10-26",
+              "status": "observed",
+              "close_pct": -1.475,
+              "mfe_pct": 4.754,
+              "mae_pct": -7.049
+            },
+            {
+              "h": 5,
+              "date": "2026-10-29",
+              "status": "observed",
+              "close_pct": 1.475,
+              "mfe_pct": 8.361,
+              "mae_pct": -7.049
+            },
+            {
+              "h": 10,
+              "date": "2026-11-05",
+              "status": "observed",
+              "close_pct": 2.623,
+              "mfe_pct": 9.344,
+              "mae_pct": -7.049
+            },
+            {
+              "h": 30,
+              "date": "2026-12-03",
+              "status": "observed",
+              "close_pct": 12.131,
+              "mfe_pct": 34.754,
+              "mae_pct": -7.049
+            }
+          ],
+          "anchor_date": "2026-10-22",
+          "anchor_close": 6.1,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-21",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 61,
+            "stage": "accumulation_candidate"
+          },
+          "status": "observed",
+          "attribution": [
+            "T2_intraday_adverse_excursion_over_5pct"
+          ],
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ],
+          "is_recommendation": false,
+          "signal_source_report_id": "scheduled-research-20261022-39758539182-low_position-report",
+          "frozen_signal_features": {
+            "close_qfq": 6.1,
+            "day_pct_proxy": 7.77,
+            "relative_volume20": 4.36,
+            "close_location": 0.768,
+            "distance_ma20_pct": 1.06,
+            "distance_60d_low_pct": 19.61
+          }
+        },
+        {
+          "signal_id": "low-position-proxy-20261022-600900",
+          "code": "600900",
+          "strategy": "low_position_shape_proxy_v1",
+          "task_id": "low_position",
+          "selection_model_version": "low_position_shape_proxy_v1",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-22",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "sina_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-23",
+              "status": "observed",
+              "close_pct": -1.241,
+              "mfe_pct": 0.57,
+              "mae_pct": -1.643
+            },
+            {
+              "h": 2,
+              "date": "2026-10-26",
+              "status": "observed",
+              "close_pct": 0.134,
+              "mfe_pct": 0.57,
+              "mae_pct": -1.643
+            },
+            {
+              "h": 5,
+              "date": "2026-10-29",
+              "status": "observed",
+              "close_pct": 0.57,
+              "mfe_pct": 0.57,
+              "mae_pct": -2.549
+            },
+            {
+              "h": 10,
+              "date": "2026-11-05",
+              "status": "observed",
+              "close_pct": -1.811,
+              "mfe_pct": 0.939,
+              "mae_pct": -3.588
+            },
+            {
+              "h": 30,
+              "date": "2026-12-03",
+              "status": "observed",
+              "close_pct": 3.957,
+              "mfe_pct": 8.149,
+              "mae_pct": -3.588
+            }
+          ],
+          "anchor_date": "2026-10-22",
+          "anchor_close": 29.82,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-21",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 51,
+            "stage": "accumulation_candidate"
+          },
+          "status": "observed",
+          "attribution": [
+            "no_preset_failure_flag"
+          ],
+          "provider_errors": [
+            "tencent_daily:ReadTimeout"
+          ],
+          "is_recommendation": false,
+          "signal_source_report_id": "scheduled-research-20261022-39758539182-low_position-report",
+          "frozen_signal_features": {
+            "close_qfq": 29.82,
+            "day_pct_proxy": 0.85,
+            "relative_volume20": 1.84,
+            "close_location": 0.75,
+            "distance_ma20_pct": 3.14,
+            "distance_60d_low_pct": 8.4
+          }
+        },
+        {
+          "signal_id": "low-position-proxy-20261022-601288",
+          "code": "601288",
+          "strategy": "low_position_shape_proxy_v1",
+          "task_id": "low_position",
+          "selection_model_version": "low_position_shape_proxy_v1",
+          "market_regime": "unknown",
+          "signal_date": "2026-10-22",
+          "basis": "signal_day_unadjusted_close_proxy_not_entry_fill",
+          "executed_trade": false,
+          "executable_net_return_pct": null,
+          "source": "tencent_unadjusted_daily",
+          "horizons": [
+            {
+              "h": 1,
+              "date": "2026-10-23",
+              "status": "observed",
+              "close_pct": -2.838,
+              "mfe_pct": 0.27,
+              "mae_pct": -3.919
+            },
+            {
+              "h": 2,
+              "date": "2026-10-26",
+              "status": "observed",
+              "close_pct": -0.946,
+              "mfe_pct": 0.27,
+              "mae_pct": -3.919
+            },
+            {
+              "h": 5,
+              "date": "2026-10-29",
+              "status": "observed",
+              "close_pct": 2.162,
+              "mfe_pct": 2.297,
+              "mae_pct": -3.919
+            },
+            {
+              "h": 10,
+              "date": "2026-11-05",
+              "status": "observed",
+              "close_pct": -2.027,
+              "mfe_pct": 3.243,
+              "mae_pct": -3.919
+            },
+            {
+              "h": 30,
+              "date": "2026-12-03",
+              "status": "observed",
+              "close_pct": 3.108,
+              "mfe_pct": 8.919,
+              "mae_pct": -3.919
+            }
+          ],
+          "anchor_date": "2026-10-22",
+          "anchor_close": 7.4,
+          "feature_snapshot": {
+            "available": true,
+            "as_of": "2026-10-21",
+            "model_version": "capital_behavior_daily_v1",
+            "score": 51,
+            "stage": "accumulation_candidate"
+          },
+          "status": "observed",
+          "attribution": [
+            "no_preset_failure_flag"
+          ],
+          "provider_errors": [],
+          "is_recommendation": false,
+          "signal_source_report_id": "scheduled-research-20261022-39758539182-low_position-report",
+          "frozen_signal_features": {
+            "close_qfq": 7.4,
+            "day_pct_proxy": 1.51,
+            "relative_volume20": 1.5,
+            "close_location": 0.875,
+            "distance_ma20_pct": 6.22,
+            "distance_60d_low_pct": 18.78
+          }
+        }
+      ],
+      "low_position_summary": {
+        "status": "descriptive_forward_validation_only",
+        "method": "low_position_shape_proxy_v1",
+        "sample_count": 4,
+        "unique_signal_dates": 1,
+        "status_counts": {
+          "observed": 4
+        },
+        "horizons": {
+          "1": {
+            "matured_count": 4,
+            "mean_close_pct": -0.413,
+            "median_close_pct": -1.375,
+            "positive_close_rate_pct": 25.0,
+            "median_intraperiod_mae_pct": -5.1,
+            "return_basis": "signal_day_close_unadjusted_proxy_not_t1_fill"
+          },
+          "2": {
+            "matured_count": 4,
+            "mean_close_pct": -1.451,
+            "median_close_pct": -1.211,
+            "positive_close_rate_pct": 25.0,
+            "median_intraperiod_mae_pct": -5.1,
+            "return_basis": "signal_day_close_unadjusted_proxy_not_t1_fill"
+          },
+          "5": {
+            "matured_count": 4,
+            "mean_close_pct": -0.958,
+            "median_close_pct": 1.022,
+            "positive_close_rate_pct": 75.0,
+            "median_intraperiod_mae_pct": -5.484,
+            "return_basis": "signal_day_close_unadjusted_proxy_not_t1_fill"
+          },
+          "10": {
+            "matured_count": 4,
+            "mean_close_pct": -1.623,
+            "median_close_pct": -1.919,
+            "positive_close_rate_pct": 25.0,
+            "median_intraperiod_mae_pct": -5.484,
+            "return_basis": "signal_day_close_unadjusted_proxy_not_t1_fill"
+          },
+          "30": {
+            "matured_count": 4,
+            "mean_close_pct": 0.402,
+            "median_close_pct": 3.532,
+            "positive_close_rate_pct": 75.0,
+            "median_intraperiod_mae_pct": -5.484,
+            "return_basis": "signal_day_close_unadjusted_proxy_not_t1_fill"
+          }
+        },
+        "selection_rules_changed": false,
+        "sample_out_of_market_census": false,
+        "holds_out_future_dates_for_rule_selection": false,
+        "executable_pnl": false
+      },
+      "low_position_observations_are_recommendations": false,
+      "training_stage": "shadow_only",
+      "source_scope": "public_unadjusted_daily_candles",
+      "trade_execution_verified": false,
+      "model_weights_updated": false,
+      "notes": [
+        "T+1/T+2/T+5/T+10 are exchange sessions from the signal-date CLOSE, not assumed entry fills.",
+        "Only pre-signal data can populate candidate features; no later quotes leak into scores.",
+        "Missing session bars, corporate actions and unknown calendars are quarantined.",
+        "Real strategy P&L and next-open execution require time-stamped order and fill evidence.",
+        "Shadow threshold proposals never modify live stock-selection rules automatically.",
+        "Low-position shape observations are separate from recommendation success metrics."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "learning-review-20261207-full-v1",
+      "date": "2026-12-07",
+      "market_date": "2026-12-07",
+      "task_id": "learning_review",
+      "track": "market_review",
+      "title": "2026-12-07学习复核｜17个去重事件、盘中双目标与四条T+1反例",
+      "summary": "31条主账；17事件/8日；12月4日四条T+1正变化0/4；不调权、不交易。",
+      "body": "研究交易日：2026-12-07｜发布时间：北京时间 2026-12-08 03:25（UTC+8）\n\n本轮完成`learning_review`；下一观察日D=2026-12-08。**本模块不产生正式买点，最终综合双标尚未完成。** 仅沪深、排除北交所；材料交最终综合读取，不替代市场、龙虎榜、独立打板或综合研究。\n\n### 数据来源、覆盖与同日市况\n\n- 新浪独立未复权收盘档案核验5221/5226，缺5，覆盖99.9043%；OHLC单位元、成交量股、成交额元。上涨1534、下跌3555、平132，均值-1.425%、中位-1.474%，成交额约1.574万亿元。\n- BaoStock仅做单连接登录，返回`10002007 网络接收错误`，未并发重登；新浪117个冻结代码批次完成独立替代。腾讯学习历史请求出现若干3.5秒超时，但`forward-learning-2026-12-07`仍取得23个代码提供方记录，不能把单源超时归因为全系统或额度耗尽。\n- 收盘涨幅≥9.5%有60只、≤-9.5%有94只；这只是收盘阈值代理，不等于交易所涨停、跌停、炸板或连板统计。\n\n### 全样本T+1/T+2/T+5/T+10\n\n不可变主账31条：22条可观察、9条回顾性不合格；按证券+实际价格基准日去重17事件/8日，跨任务重叠不重复计数。\n\n|周期|N/独立基准日|正价格变化比例|平均变化|中位变化|平均盈利|平均亏损|最差收盘|最差MAE|缺失|\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n|T+1|17/8|47.06%|-0.804%|-1.362%|+3.281%|-4.435%|-10.002%|-10.002%|0|\n|T+2|17/8|52.94%|-1.633%|+0.627%|+3.381%|-7.273%|-16.678%|-17.528%|0|\n|T+5|17/8|29.41%|-7.055%|-8.545%|+1.935%|-10.801%|-18.235%|-20.807%|0|\n|T+10|17/8|17.65%|-10.286%|-7.219%|+1.020%|-12.708%|-27.082%|-30.361%|0|\n\nT+2正变化比例52.94%、中位+0.627%，但均值-1.633%；T+5/T+10均值-7.055%/-10.286%，最差MAE -20.807%/-30.361%。上涨比例与收益幅度排序冲突，不能用过半上涨掩盖左尾。没有订单与成交证据，真实胜率和净收益均为空。\n\n低位结构另有4个同日锚点：T+1/T+2/T+5/T+10正变化比例25%/25%/75%/25%，均值-0.413%/-1.451%/-0.958%/-1.623%；只有1个独立日期，不能宣称统计优势或调参。\n\n### 09:50/14:40累计双目标比较\n\n|时段|周期|版本|N/日期|正变化比例|均值|中位|平均盈利|平均亏损|最差收盘|\n|---|---:|---|---:|---:|---:|---:|---:|---:|---:|\n|09:50|T+1|防追高v2|29/15|34.483%|-2.574%|-1.955%|+7.001%|-7.613%|-17.719%|\n|09:50|T+1|旧动量对照|45/23|26.667%|-1.938%|-4.064%|+9.826%|-6.215%|-15.657%|\n|09:50|T+2|防追高v2|27/14|37.037%|-1.544%|-5.383%|+11.852%|-9.424%|-20.671%|\n|09:50|T+2|旧动量对照|43/22|30.233%|-3.875%|-5.134%|+9.526%|-10.017%|-23.677%|\n|09:50|T+5|防追高v2|22/11|50.000%|+1.841%|-0.504%|+11.706%|-8.024%|-23.020%|\n|09:50|T+5|旧动量对照|37/19|43.243%|-4.499%|-1.684%|+10.046%|-15.580%|-36.469%|\n|09:50|T+10|防追高v2|14/7|35.714%|+2.921%|-1.551%|+18.563%|-6.491%|-15.034%|\n|09:50|T+10|旧动量对照|28/14|39.286%|-5.536%|-7.928%|+15.413%|-19.091%|-36.332%|\n|14:40|T+1|防追高v2|34/17|38.235%|-1.681%|-1.270%|+2.553%|-4.302%|-10.173%|\n|14:40|T+1|旧动量对照|42/23|40.476%|+0.429%|-1.548%|+7.334%|-4.267%|-10.429%|\n|14:40|T+2|防追高v2|32/16|31.250%|-1.665%|-1.593%|+4.737%|-4.575%|-16.372%|\n|14:40|T+2|旧动量对照|40/22|32.500%|-1.883%|-4.395%|+9.925%|-7.569%|-23.537%|\n|14:40|T+5|防追高v2|26/13|34.615%|-2.052%|-2.362%|+9.622%|-8.233%|-20.778%|\n|14:40|T+5|旧动量对照|36/19|38.889%|-1.484%|-2.466%|+17.085%|-13.300%|-34.050%|\n|14:40|T+10|防追高v2|16/8|43.750%|-0.141%|-0.901%|+7.051%|-5.735%|-13.386%|\n|14:40|T+10|旧动量对照|27/14|37.037%|-2.763%|-8.794%|+19.966%|-16.134%|-37.341%|\n\n生产统计尚未纳入下面12月4日→12月7日四条新成熟结果。各时段、版本和周期不混合；两个版本没有共同锚点日的匹配对照，`ranking_is_verified_advantage=false`。09:50防追高v2在T+5均值为正但其余关键周期均值为负；14:40旧动量T+1均值略正但中位仍为负，均不能自动晋级。\n\n### 12月4日冻结样本的新增T+1结果\n\n|时段|代码|名称|原报价时点/价格|12月7日收盘|价格变化|目标日MAE|目标日MFE|资格|\n|---|---|---|---|---:|---:|---:|---:|---|\n|09:50|300912|凯龙高科|2026-12-04 09:50 / 15.86|13.90|-12.358%|-13.115%|-6.747%|原冻结影子观察，非买点/成交|\n|09:50|300525|博思软件|2026-12-04 09:50 / 7.84|7.16|-8.673%|-9.184%|-4.719%|原冻结影子观察，非买点/成交|\n|14:40|002105|信隆健康|2026-12-04 14:40 / 4.91|4.68|-4.684%|-5.703%|+1.222%|原冻结影子观察，非买点/成交|\n|14:40|603501|豪威集团|2026-12-04 14:40 / 85.32|77.33|-9.365%|-9.365%|-1.782%|原冻结影子观察，非买点/成交|\n\n四条正变化0/4，均值-8.770%、中位-9.019%，最差收盘-12.358%、最差目标日MAE-13.115%。这是原报价到未来收盘的价格观察；目标日高低不能证明成交、持有顺序或净收益。\n\n### 归因、反例和可证伪提案\n\n1. 12月7日广度偏弱且四条T+1全部为负，支持“弱市下单靠相对低位/温和放量仍不足以抵消系统性左尾”的风险提醒，但单日不能证明因果。按日期隔离，未来至少20个共同交易日做同日配对比较。\n2. 12月4日博思软件原记录已有`above_ma20_7pct`风险标签且T+1为负；预注册检验“MA20乖离>7%剔除”是否同时改善中位和最差MAE。若样本外两者没有同步改善则否定，不据本例改规则。\n3. 分时版本继续分别排序正变化比例与均值/中位；要求至少36个样本、20个独立日、共同锚点匹配、成本/限价可成交证据后才讨论晋级。\n\n全部提案保持`shadow_only`；不自动调权、不修改正式门槛、不下单、不保证盈利。\n\n### 同T交付状态\n\n- volume_price、low_position：生产已有完整同T报告与回执。\n- market_review：本轮新增全市场收盘广度补证，但指数、板块、官方涨跌停/炸板/连板、公告仍缺，故保持partial。\n- dragon_tiger：沪深80事件，深交所40/40明细；上交所主板/科创端点HTTP 503，保持partial。\n- combined_pair、limitup_single：缺失；四项正式前置不齐，不能提前生成最终双标或历史盘中名单。\n",
+      "status": "completed",
+      "report_type": "full_daily_research",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "published_at": "2026-12-08T03:25:07+08:00",
+      "recorded_at": "2026-12-08T03:25:07+08:00",
+      "sources": [
+        "backend/data/learning.json#forward-learning-2026-12-07",
+        "backend/data/learning_review_evidence/2026-12-07.json",
+        "docs/research/market-review-20261207-sina-full.json.gz",
+        "https://robin-stock-api-production.up.railway.app/api/strategy-lab",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-performance?slot=early_pair",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-performance?slot=late_pair",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-live?date=2026-12-04&slot=early_pair",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-live?date=2026-12-04&slot=late_pair"
+      ],
+      "source_urls": [
+        "https://robin-stock-api-production.up.railway.app/api/strategy-lab",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-performance?slot=early_pair",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-performance?slot=late_pair"
+      ],
+      "recommendation_ids": [],
+      "formal_candidate_count": 0,
+      "verified_fill_count": 0,
+      "actual_trade_win_rate_pct": null,
+      "actual_net_return_pct": null,
+      "model_weights_updated": false,
+      "buy_order_allowed": false,
+      "verified_fill_evidence": false,
+      "run_id": "learning-review-20261207-full-v1"
+    },
+    {
+      "id": "learning-review-20261204-intraday-t1-recovery-v1",
+      "date": "2026-12-04",
+      "market_date": "2026-12-04",
+      "task_id": "learning_review",
+      "track": "market_review",
+      "title": "2026-12-04盘中冻结样本T+1补证｜四条均为负变化",
+      "summary": "4/4原冻结样本补齐T+1；正变化0/4；生产性能主账仍待追加。",
+      "body": "研究交易日：2026-12-04｜发布时间：北京时间 2026-12-08 03:25（UTC+8）\n\n本次为跨日补做：严格复用2026-12-04原09:50/14:40冻结报价，使用2026-12-07独立未复权收盘档案补齐T+1观察；不改原名单、不用事后行情挑赢家。\n\n|时段|代码|名称|原报价|T+1收盘|变化|目标日MAE|目标日MFE|\n|---|---|---|---:|---:|---:|---:|---:|\n|09:50|300912|凯龙高科|15.86|13.90|-12.358%|-13.115%|-6.747%|\n|09:50|300525|博思软件|7.84|7.16|-8.673%|-9.184%|-4.719%|\n|14:40|002105|信隆健康|4.91|4.68|-4.684%|-5.703%|+1.222%|\n|14:40|603501|豪威集团|85.32|77.33|-9.365%|-9.365%|-1.782%|\n\n结果为0/4正变化，均值-8.770%、中位-9.019%。无成交证据，真实胜率与净收益留空；生产`/api/intraday-performance`当次读回尚未包含这些结果，因此只在本次学习证据与APP报告中追加，性能主账更新仍列欠项。\n",
+      "status": "completed",
+      "report_type": "validation_supplement",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "published_at": "2026-12-08T03:25:07+08:00",
+      "recorded_at": "2026-12-08T03:25:07+08:00",
+      "sources": [
+        "backend/data/learning.json#forward-learning-2026-12-07",
+        "backend/data/learning_review_evidence/2026-12-07.json",
+        "docs/research/market-review-20261207-sina-full.json.gz",
+        "https://robin-stock-api-production.up.railway.app/api/strategy-lab",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-performance?slot=early_pair",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-performance?slot=late_pair",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-live?date=2026-12-04&slot=early_pair",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-live?date=2026-12-04&slot=late_pair"
+      ],
+      "source_urls": [
+        "https://robin-stock-api-production.up.railway.app/api/strategy-lab",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-performance?slot=early_pair",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-performance?slot=late_pair"
+      ],
+      "recommendation_ids": [],
+      "formal_candidate_count": 0,
+      "verified_fill_count": 0,
+      "actual_trade_win_rate_pct": null,
+      "actual_net_return_pct": null,
+      "model_weights_updated": false,
+      "buy_order_allowed": false,
+      "verified_fill_evidence": false,
+      "run_id": "learning-review-20261204-intraday-t1-recovery-v1"
+    },
+    {
+      "id": "market-review-20261207-fullbreadth-addendum-v1",
+      "date": "2026-12-07",
+      "market_date": "2026-12-07",
+      "task_id": "market_review",
+      "track": "market_review",
+      "title": "2026-12-07市场广度补证｜5221/5226与弱市压力代理",
+      "summary": "新浪5221/5226；上涨1534、下跌3555；完整复盘仍缺。",
+      "body": "研究交易日：2026-12-07｜发布时间：北京时间 2026-12-08 03:25（UTC+8）\n\n本次实际补做市场全范围收盘结构：新浪独立免费未复权档案核验5221/5226，覆盖99.9043%，排除北交所；量单位股、额单位元。上涨1534、下跌3555、平132，全样本均值-1.425%、中位-1.474%，成交额约1.574万亿元，属于偏弱广度。\n\n收盘涨幅≥9.5%有60只、≤-9.5%有94只；不同板块/ST涨跌幅制度不同，这些只作压力代理，不冒充官方涨停、跌停、炸板或连板数。BaoStock单连接登录失败，新浪完成替代；完整原始5226代码检查档案随证据压缩保存。\n\n指数精确收盘、行业/主题板块主线、官方涨停/炸板/连板、公告原文和次日情景映射尚未取得，因此本补证保持`partial`、`eligible_for_integrated_research=false`，不能替代完整market_review，也不能用于提前生成综合双标。\n",
+      "status": "partial",
+      "report_type": "full_market_breadth_addendum",
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "published_at": "2026-12-08T03:25:07+08:00",
+      "recorded_at": "2026-12-08T03:25:07+08:00",
+      "sources": [
+        "backend/data/learning.json#forward-learning-2026-12-07",
+        "backend/data/learning_review_evidence/2026-12-07.json",
+        "docs/research/market-review-20261207-sina-full.json.gz",
+        "https://robin-stock-api-production.up.railway.app/api/strategy-lab",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-performance?slot=early_pair",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-performance?slot=late_pair",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-live?date=2026-12-04&slot=early_pair",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-live?date=2026-12-04&slot=late_pair"
+      ],
+      "source_urls": [
+        "https://robin-stock-api-production.up.railway.app/api/strategy-lab",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-performance?slot=early_pair",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-performance?slot=late_pair"
+      ],
+      "recommendation_ids": [],
+      "formal_candidate_count": 0,
+      "verified_fill_count": 0,
+      "actual_trade_win_rate_pct": null,
+      "actual_net_return_pct": null,
+      "model_weights_updated": false,
+      "buy_order_allowed": false,
+      "verified_fill_evidence": false,
+      "run_id": "market-review-20261207-fullbreadth-addendum-v1"
+    }
+  ],
+  "task_runs": [
+    {
+      "id": "learning-review-20261207-full-v1-receipt",
+      "run_id": "learning-review-20261207-full-v1",
+      "task_id": "learning_review",
+      "date": "2026-12-07",
+      "trigger": "scheduled",
+      "started_at": "2026-12-08T03:25:07+08:00",
+      "completed_at": "2026-12-08T03:25:07+08:00",
+      "recorded_at": "2026-12-08T03:25:07+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "summary": "31条主账；17事件/8日；12月4日四条T+1正变化0/4；不调权、不交易。",
+      "report_ids": [
+        "learning-review-20261207-full-v1"
+      ],
+      "recommendation_ids": [],
+      "execution_claim": "published_complete_receipt"
+    },
+    {
+      "id": "learning-review-20261204-intraday-t1-recovery-v1-receipt",
+      "run_id": "learning-review-20261204-intraday-t1-recovery-v1",
+      "task_id": "learning_review",
+      "date": "2026-12-04",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-08T03:25:07+08:00",
+      "completed_at": "2026-12-08T03:25:07+08:00",
+      "recorded_at": "2026-12-08T03:25:07+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "4/4原冻结样本补齐T+1；正变化0/4；生产性能主账仍待追加。",
+      "report_ids": [
+        "learning-review-20261204-intraday-t1-recovery-v1"
+      ],
+      "recommendation_ids": [],
+      "execution_claim": "published_complete_receipt"
+    },
+    {
+      "id": "market-review-20261207-fullbreadth-addendum-v1-receipt",
+      "run_id": "market-review-20261207-fullbreadth-addendum-v1",
+      "task_id": "market_review",
+      "date": "2026-12-07",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-08T03:25:07+08:00",
+      "completed_at": "2026-12-08T03:25:07+08:00",
+      "recorded_at": "2026-12-08T03:25:07+08:00",
+      "status": "partial",
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "summary": "新浪5221/5226；上涨1534、下跌3555；完整复盘仍缺。",
+      "report_ids": [
+        "market-review-20261207-fullbreadth-addendum-v1"
+      ],
+      "recommendation_ids": [],
+      "execution_claim": "substantive_partial_research_only"
+    }
+  ]
+}
