@@ -1,1 +1,1 @@
-{"provider": "baostock", "trade_date": "2026-12-07", "attempted_at": "2026-12-07T10:23:22.328740+00:00", "ok": false, "status": "collection_failed", "reason": "ValueError:baostock_login_failed:10002007:网络接收错误。"}
+{"provider": "baostock", "trade_date": "2026-12-07", "attempted_at": "2026-12-07T23:41:51.584342+00:00", "ok": true, "status": "verified", "coverage": {"checked": 5226, "verified": 5221, "errors": 5, "coverage_ratio": 0.999043}}
