@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-08",
+  "provider": "baostock",
+  "data_type": "historical_daily_ohlcv",
+  "scope": "three_stock_probe",
+  "symbols": ["sh.600000", "sz.000001", "sz.300750"],
+  "status": "login_failed",
+  "error_code": "10002007",
+  "error": "网络接收错误。",
+  "attempts": 1,
+  "concurrent_login": false,
+  "requested_at": "2026-12-08T10:33:16Z",
+  "verified": 0,
+  "expected": 3,
+  "coverage_ratio": 0.0
+}
