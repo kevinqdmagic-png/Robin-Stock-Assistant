@@ -16428,6 +16428,70 @@
       "analysis_completed": false,
       "eligible_for_integrated_research": false,
       "research_coverage": "historical_universe_partial"
+    },
+    {
+      "analysis_completed": true,
+      "completed_at": "2026-12-08T18:37:15+08:00",
+      "date": "2026-12-08",
+      "id": "low-position-20261208-close-v1-scheduled-run",
+      "recorded_at": "2026-12-08T18:37:15+08:00",
+      "report_ids": [
+        "low-position-20261208-close-v1"
+      ],
+      "run_id": "low-position-20261208-close-v1-scheduled",
+      "started_at": "2026-12-08T18:37:15+08:00",
+      "status": "completed",
+      "summary": "沪深5220/5226；120广池、28深池、57条旧样本、5条新增。",
+      "task_id": "low_position",
+      "trigger": "scheduled"
+    },
+    {
+      "analysis_completed": true,
+      "completed_at": "2026-12-08T18:37:15+08:00",
+      "date": "2026-12-08",
+      "id": "dragon-tiger-20261208-close-v1-scheduled-run",
+      "recorded_at": "2026-12-08T18:37:15+08:00",
+      "report_ids": [
+        "dragon-tiger-20261208-close-v1"
+      ],
+      "run_id": "dragon-tiger-20261208-close-v1-scheduled",
+      "started_at": "2026-12-08T18:37:15+08:00",
+      "status": "completed",
+      "summary": "沪深70事件；SZSE 37/37明细；SSE主板与科创板端点HTTP 503。",
+      "task_id": "dragon_tiger",
+      "trigger": "scheduled"
+    },
+    {
+      "analysis_completed": false,
+      "completed_at": "2026-12-08T18:37:15+08:00",
+      "date": "2026-12-07",
+      "id": "low-dragon-20261207-followup-20261208-v1-scheduled-run",
+      "recorded_at": "2026-12-08T18:37:15+08:00",
+      "report_ids": [
+        "low-dragon-20261207-followup-20261208-v1"
+      ],
+      "run_id": "low-dragon-20261207-followup-20261208-v1-scheduled",
+      "started_at": "2026-12-08T18:37:15+08:00",
+      "status": "partial",
+      "summary": "75/75条取得日线，0条缺失；仅价格观察。",
+      "task_id": "dragon_tiger",
+      "trigger": "scheduled"
+    },
+    {
+      "analysis_completed": true,
+      "completed_at": "2026-12-08T18:37:15+08:00",
+      "date": "2026-12-08",
+      "id": "low-dragon-20261208-execution-summary-v1-scheduled-run",
+      "recorded_at": "2026-12-08T18:37:15+08:00",
+      "report_ids": [
+        "low-dragon-20261208-execution-summary-v1"
+      ],
+      "run_id": "low-dragon-20261208-execution-summary-v1-scheduled",
+      "started_at": "2026-12-08T18:37:15+08:00",
+      "status": "completed",
+      "summary": "低位completed；龙虎榜completed。",
+      "task_id": "low_dragon",
+      "trigger": "scheduled"
     }
   ]
 }
