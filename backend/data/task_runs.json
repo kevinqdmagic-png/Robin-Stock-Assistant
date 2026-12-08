@@ -16492,6 +16492,22 @@
       "summary": "低位completed；龙虎榜completed。",
       "task_id": "low_dragon",
       "trigger": "scheduled"
+    },
+    {
+      "id": "dragon-tiger-20261208-close-v2-scheduled-run",
+      "run_id": "dragon-tiger-20261208-close-v2-scheduled",
+      "task_id": "dragon_tiger",
+      "date": "2026-12-08",
+      "trigger": "scheduled",
+      "started_at": "2026-12-08T18:49:34+08:00",
+      "recorded_at": "2026-12-08T18:49:34+08:00",
+      "completed_at": "2026-12-08T18:49:34+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "summary": "沪深70事件；买卖两侧120/120；SZSE 5/5页、37/37明细；SSE主板与科创板端点均已取得。",
+      "report_ids": [
+        "dragon-tiger-20261208-close-v2"
+      ]
     }
   ]
 }
