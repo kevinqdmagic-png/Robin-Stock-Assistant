@@ -161,11 +161,13 @@ def stage_bundle(bundle, *, cwd=ROOT):
     current_learning = json.loads(learning_path.read_text(encoding="utf-8"))
     learning_rows = bundle.get("learning") or []
     proposed_learning = {
-        **current_learning,
-        "runs": [*current_learning["runs"], *learning_rows],
+        "schema_version": current_learning.get("schema_version", 1),
+        "runs": learning_rows,
     }
     staged_learning = merge_learning(
-        current_learning, proposed_learning, current_learning
+        {"schema_version": current_learning.get("schema_version", 1), "runs": []},
+        proposed_learning,
+        current_learning,
     )
     for path, document in staged.items():
         (cwd / path).write_text(json.dumps(document, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

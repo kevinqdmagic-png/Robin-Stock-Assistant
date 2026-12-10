@@ -35,6 +35,10 @@ def receipt(rid="study-receipt", report_id="study"):
             "status": "partial", "trigger": "scheduled", "started_at": stamp,
             "completed_at": stamp, "recorded_at": stamp, "report_ids": [report_id]}
 
+def learning_run(rid="forward-learning-2026-11-11"):
+    return {"id": rid, "date": "2026-11-11", "status": "evaluated",
+            "trade_execution_verified": False, "model_weights_updated": False}
+
 class RecoveryTests(unittest.TestCase):
     def test_retry_does_not_hide_research_candidates(self):
         detailed = report()
@@ -90,7 +94,8 @@ class RecoveryTests(unittest.TestCase):
                 (folder / (name + '.json')).write_text(json.dumps({'schema_version': 1, 'items': []}))
             (folder/'learning.json').write_text(json.dumps({'schema_version': 1, 'runs': []}))
             (folder/'tasks.json').write_text(json.dumps({'items': [{'id':'market_review'}]}))
-            bundle = {'research': [report()], 'task_runs': [receipt()]}
+            bundle = {'research': [report()], 'task_runs': [receipt()],
+                      'learning': [learning_run()]}
             publisher.stage_bundle(bundle, cwd=tmp)
             before = {p.name: p.read_bytes() for p in folder.glob('*.json')}
             publisher.stage_bundle(bundle, cwd=tmp)
