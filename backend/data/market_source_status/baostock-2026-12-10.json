@@ -1,0 +1,13 @@
+{
+  "provider": "BaoStock",
+  "trade_date": "2026-12-10",
+  "ok": false,
+  "status": "login_failed",
+  "attempted_at": "2026-12-10T18:40:36+08:00",
+  "attempts": 1,
+  "concurrent_login": false,
+  "error": "10002007 网络接收错误；[Errno 32] Broken pipe",
+  "scope": "one real BaoStock login attempt after installing the repository-pinned dependency; no concurrent login and no retry",
+  "fallback": "independent Sina post-close full SH/SZ snapshot",
+  "historical_archive_reused": "backend/data/baostock/2026-12-09.json"
+}

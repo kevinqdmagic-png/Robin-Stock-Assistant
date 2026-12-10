@@ -1,0 +1,210 @@
+{
+  "research": [
+    {
+      "analysis_completed": true,
+      "body": "研究交易日：2026-12-10｜发布时间：北京时间 2026-12-10 18:45（UTC+8）\n\n## **诚邦股份（603316）**\n\n- 资格：低位栏目待综合观察，不是最终双标、不是正式买点。\n- 参考价：2026-12-10 15:00 收盘 12.46 元；当日区间 11.80–12.46 元。\n- 量价：低位放量突破；RV5/10/20=5.13/3.94/4.21，120日位置 25.2%，CLV 1.000。RV是收盘日量相对历史日均量，不是盘中量比。\n- 触发：2026-12-11 回踩不破 11.80 元后重新站上 12.46 元，且板块同步；放弃：跌破 11.80 元、放量滞涨或板块转弱。若 2026-12-11 买入，T+1最早 2026-12-14 卖出。\n\n## **桂林旅游（000978）**\n\n- 资格：低位栏目待综合观察，不是最终双标、不是正式买点。\n- 参考价：2026-12-10 15:00 收盘 6.79 元；当日区间 5.98–6.79 元。\n- 量价：低位放量突破；RV5/10/20=2.44/3.34/4.23，120日位置 26.2%，CLV 1.000。RV是收盘日量相对历史日均量，不是盘中量比。\n- 触发：2026-12-11 回踩不破 5.98 元后重新站上 6.79 元，且板块同步；放弃：跌破 5.98 元、放量滞涨或板块转弱。若 2026-12-11 买入，T+1最早 2026-12-14 卖出。\n\n### 结论与证据边界\n\n- 独立完整 low_position 研究；正式买点 0 只，原因是次日竞价、板块与承接尚未发生，不代表市场确定无机会。\n- 沪深收盘快照覆盖 5222/5227（99.90%），排除北交所；未复权 OHLCV，量单位股、额单位元。BaoStock 单次登录返回 `10002007: 网络接收错误`，未并发重登；独立新浪源完成替代。\n- 广域 120 只，历史日线成功 120/120，深池 28 只，逐股数据均在证据包；展示两只不替代全样本。板块分类源本轮缺失，因此“板块同步”保留为次日触发门槛，不作已满足断言。\n\n### 新增冻结样本\n\n|代码|名称|模型|收盘|涨跌%|RV5/10/20|120日位置%|CLV|突破20日|\n|---|---|---|---:|---:|---|---:|---:|---|\n|603316|诚邦股份|低位放量突破|12.46|9.97|5.13/3.94/4.21|25.2|1.000|是|\n|000978|桂林旅游|低位放量突破|6.79|10.05|2.44/3.34/4.23|26.2|1.000|是|\n|603191|望变电气|低位首次放量观察|11.18|10.04|2.22/2.35/2.45|20.4|1.000|否|\n|000799|酒鬼酒|低位放量突破|35.04|10.02|2.51/2.68/3.35|36.0|1.000|是|\n|603260|合盛硅业|低位首次放量观察|26.97|6.69|2.98/2.90/3.26|13.5|0.659|否|\n\n### 旧30日样本全量跟踪\n\n- 原冻结 57 条，本轮收盘取得 57/57；正价格变化 20 条，跌破原失效线 26 条。\n- 仅为价格观察；没有真实成交，成交胜率和净收益留空。成功、失败和缺失全部保留。\n\n### 反例与风险\n\n- 深池保留高量滞涨、放量下跌和假突破对照；单日高RV、涨停或长阳均不等于主力建仓完成。\n- 次日若高开加速后量价背离、跌破冻结低点或板块不同步，样本按失败/未触发追加，不删除。\n",
+      "date": "2026-12-10",
+      "eligible_for_integrated_research": true,
+      "evidence_files": [
+        "docs/research/low-position-20261210-evidence.json.gz",
+        "docs/research/low-position-20261210-samples.json.gz"
+      ],
+      "id": "low-position-20261210-close-v1",
+      "published_at": "2026-12-10T18:45:50+08:00",
+      "recorded_at": "2026-12-10T18:45:50+08:00",
+      "report_type": "full_daily_research",
+      "source_urls": [
+        "https://hq.sinajs.cn/",
+        "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_vp=/CN_MarketDataService.getKLineData",
+        "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_DAILYBILLBOARD_DETAILS",
+        "https://query.sse.com.cn/infodisplay/showTradePublicFile.do",
+        "https://query.sse.com.cn/marketdata/tradedata/queryKCBTradeInfo.do",
+        "https://www.szse.cn/api/report/ShowReport/data"
+      ],
+      "sources": [
+        "https://hq.sinajs.cn/",
+        "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_vp=/CN_MarketDataService.getKLineData",
+        "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_DAILYBILLBOARD_DETAILS",
+        "https://query.sse.com.cn/infodisplay/showTradePublicFile.do",
+        "https://query.sse.com.cn/marketdata/tradedata/queryKCBTradeInfo.do",
+        "https://www.szse.cn/api/report/ShowReport/data"
+      ],
+      "status": "completed",
+      "summary": "沪深5222/5227；120广池、28深池、57条旧样本、5条新增。",
+      "task_id": "low_position",
+      "title": "12月10日低位启动｜全样本扫描、旧30日样本全跟踪与新增冻结",
+      "track": "low_position"
+    },
+    {
+      "analysis_completed": false,
+      "body": "研究交易日：2026-12-10｜发布时间：北京时间 2026-12-10 18:45（UTC+8）\n\n## **天娱数科（002354）**\n\n- 资格：龙虎榜栏目待综合观察，不是最终双标、不是正式买点。\n- 参考价：2026-12-10 15:00 收盘 7.14 元；当日区间 6.62–7.14 元。\n- 事件：single_day，日涨幅偏离值达到7%的前5只证券；买/卖/净额 529.2/131.4/397.8 百万元，机构净 -4.9 百万元，股通净 31.9 百万元。公开席位名称不确认最终账户。\n- 触发：2026-12-11 不高开加速，回踩不破 6.62 元后量价再转强且板块同步；放弃：跌破 6.62 元、净卖出/放量滞涨或板块转弱。若 2026-12-11 买入，T+1最早 2026-12-14 卖出。\n\n## **冰山冷热（000530）**\n\n- 资格：龙虎榜栏目待综合观察，不是最终双标、不是正式买点。\n- 参考价：2026-12-10 15:00 收盘 11.72 元；当日区间 10.74–11.72 元。\n- 事件：single_day，日涨幅偏离值达到7%的前5只证券；买/卖/净额 494.8/153.7/341.0 百万元，机构净 120.1 百万元，股通净 0.0 百万元。公开席位名称不确认最终账户。\n- 触发：2026-12-11 不高开加速，回踩不破 10.74 元后量价再转强且板块同步；放弃：跌破 10.74 元、净卖出/放量滞涨或板块转弱。若 2026-12-11 买入，T+1最早 2026-12-14 卖出。\n\n## **格尔软件（603232）**\n\n- 资格：龙虎榜栏目待综合观察，不是最终双标、不是正式买点。\n- 参考价：2026-12-10 15:00 收盘 23.80 元；当日区间 21.72–23.99 元。\n- 事件：single_day，有价格涨跌幅限制的日换手率达到20%的前五只证券；买/卖/净额 312.4/133.4/179.0 百万元，机构净 0.0 百万元，股通净 94.2 百万元。公开席位名称不确认最终账户。\n- 触发：2026-12-11 不高开加速，回踩不破 21.72 元后量价再转强且板块同步；放弃：跌破 21.72 元、净卖出/放量滞涨或板块转弱。若 2026-12-11 买入，T+1最早 2026-12-14 卖出。\n\n### 结论与来源核验\n\n- 独立 dragon_tiger 的公开副本全事件与双侧席位研究已完成；因上交所原文缺口，本模块准确标为 partial。正式买点 0 只，原因是次日竞价和承接尚未发生，不代表市场确定无机会。东方财富公开副本原始 71 条，沪深A股事件 65 条；54 只沪深A股的买卖两侧共 108 个响应均取得。所有事件按 `TRADE_ID` 配对买卖两侧并对相同经济行去重。\n- 深交所官方 5/5 摘要页、32/32 明细取得；上交所原文未完整取得：主板超时；科创板 HTTP 503。官方原文与东方财富公开副本相互独立；单日/多日、严重异常期间及不同上榜原因不混加，不把供应商副本冒充交易所原文。\n- 机构专用、沪/深股通仅按公开席位名称统计，不确认最终账户；五分钟线不是逐笔，本报告没有把任何榜单推断为盘中成交顺序。\n\n### 全事件摘要（金额百万元）\n\n|代码|名称|周期|原因|涨跌%|换手%|买|卖|净|机构净|股通净|重复内容|\n|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|\n|000536|华映科技|单日|日跌幅偏离值达到7%的前5只证券|-8.42|14.96|112.4|106.6|5.8|0.0|0.0|否|\n|000826|*ST启环|多日|连续三个交易日内，涨幅偏离值累计达到20%的证券|10.77|14.26|27.4|30.4|-2.9|0.0|0.0|否|\n|000838|*ST发展|单日|日跌幅偏离值达到7%的前5只证券|-10.00|3.67|3.7|9.8|-6.1|0.0|0.0|否|\n|001255|博菲电气|单日|日跌幅偏离值达到7%的前5只证券|-10.00|22.06|39.6|105.6|-66.0|0.0|0.0|否|\n|001255|博菲电气|单日|日振幅值达到15%的前5只证券|-10.00|22.06|39.6|105.6|-66.0|0.0|0.0|是|\n|002086|东方海洋|单日|日换手率达到20%的前5只证券|7.27|39.13|247.8|344.4|-96.6|0.0|0.0|否|\n|002086|东方海洋|多日|连续三个交易日内，涨幅偏离值累计达到20%的证券|7.27|39.13|693.3|934.6|-241.3|0.0|-169.3|否|\n|002467|二六三|多日|连续三个交易日内，涨幅偏离值累计达到20%的证券|10.06|16.48|303.2|226.6|76.6|0.0|6.3|否|\n|002630|*ST华西|单日|日振幅值达到15%的前5只证券|-7.93|4.04|5.4|17.5|-12.1|0.0|0.0|否|\n|002630|*ST华西|单日|日跌幅偏离值达到7%的前5只证券|-7.93|4.04|5.4|17.5|-12.1|0.0|0.0|是|\n|002642|荣联科技|单日|日换手率达到20%的前5只证券|9.97|48.18|634.6|409.4|225.2|0.0|99.4|否|\n|002642|荣联科技|单日|日涨幅偏离值达到7%的前5只证券|9.97|48.18|634.6|409.4|225.2|0.0|99.4|是|\n|002786|银宝山新|多日|连续三个交易日内，涨幅偏离值累计达到20%的证券|9.94|1.00|29.9|8.7|21.2|0.0|-2.0|否|\n|300044|*ST赛为|多日|严重异常期间日收盘价格跌幅偏离值累计达到50%的证|-9.02|20.06|3852.5|3840.4|12.2|0.0|0.0|否|\n|300123|ST亚光|单日|日跌幅达到15%的前5只证券|-18.87|9.58|25.9|46.3|-20.5|0.0|0.0|否|\n|300859|西域旅游|单日|日涨幅达到15%的前5只证券|20.01|14.89|90.5|33.1|57.4|0.0|-1.6|否|\n|600180|*ST瑞茂|单日|有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前|-10.39|0.47|1.0|2.0|-1.1|0.0|0.0|否|\n|600381|青海春天|单日|有价格涨跌幅限制的日价格振幅达到15%的前五只证券|10.08|10.15|83.7|45.5|38.1|0.0|0.0|否|\n|600381|青海春天|单日|有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前|10.08|10.15|83.7|45.5|38.1|0.0|0.0|是|\n|600410|华胜天成|单日|有价格涨跌幅限制的日换手率达到20%的前五只证券|-2.39|33.37|834.3|743.1|91.2|0.0|121.4|否|\n|600467|好当家|单日|有价格涨跌幅限制的日换手率达到20%的前五只证券|-3.88|26.17|115.6|160.7|-45.1|0.0|0.0|否|\n|600537|*ST亿晶|单日|有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前|-10.00|0.78|1.3|2.8|-1.4|0.0|0.0|否|\n|600749|西藏旅游|多日|非S证券连续三个交易日内收盘价格涨幅偏离值累计达到|9.97|10.85|55.0|70.6|-15.6|0.0|0.0|否|\n|601579|会稽山|多日|非S证券连续三个交易日内收盘价格涨幅偏离值累计达到|9.98|17.19|553.6|498.9|54.6|0.0|9.4|否|\n|601579|会稽山|单日|有价格涨跌幅限制的日价格振幅达到15%的前五只证券|9.98|17.19|303.9|281.7|22.2|0.0|9.4|否|\n|603030|全筑股份|单日|有价格涨跌幅限制的日换手率达到20%的前五只证券|-1.54|22.42|47.9|43.2|4.7|0.0|0.0|否|\n|603038|华立股份|单日|有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前|-9.91|18.31|43.7|70.6|-26.9|0.0|0.0|否|\n|603203|快克智能|多日|非S证券连续三个交易日内收盘价格涨幅偏离值累计达到|10.00|3.00|182.6|171.3|11.2|0.0|-12.6|否|\n|603232|格尔软件|单日|有价格涨跌幅限制的日换手率达到20%的前五只证券|3.03|29.86|312.4|133.4|179.0|0.0|94.2|否|\n|603357|设计总院|单日|有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前|10.07|7.79|50.3|34.7|15.6|0.0|-1.0|否|\n|603357|设计总院|多日|非S证券连续三个交易日内收盘价格涨幅偏离值累计达到|10.07|7.79|61.3|50.5|10.8|0.0|1.1|否|\n|603359|*ST东珠|单日|有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前|-10.29|0.35|0.4|0.6|-0.2|0.0|0.0|否|\n|603359|*ST东珠|多日|非S证券连续三个交易日内收盘价格跌幅偏离值累计达到|-10.29|0.35|2.2|5.5|-3.3|0.0|0.0|否|\n|603360|百傲化学|单日|有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前|10.04|11.88|157.4|131.0|26.3|0.0|14.3|否|\n|603370|华新精科|多日|非S证券连续三个交易日内收盘价格涨幅偏离值累计达到|10.01|3.28|93.8|37.5|56.3|0.0|12.5|否|\n|603890|春秋电子|单日|有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前|10.05|2.76|65.8|22.4|43.4|0.0|2.8|否|\n|688066|*ST航图|单日|有价格涨跌幅限制的日收盘价格跌幅达到15%的前五只|-15.79|9.77|5.7|10.4|-4.7|0.0|0.0|否|\n|688797|臻宝科技|单日|有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只|20.00|29.40|253.6|245.9|7.7|0.0|0.0|否|\n|605366|宏柏新材|多日|非S证券连续三个交易日内收盘价格涨幅偏离值累计达到|10.01|1.51|80.3|56.6|23.7|-5.0|-14.0|否|\n|002354|天娱数科|单日|日涨幅偏离值达到7%的前5只证券|10.02|23.54|529.2|131.4|397.8|-4.9|31.9|否|\n|603778|ST国晟|单日|有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前|-9.93|0.10|0.6|1.3|-0.7|-0.3|0.0|否|\n|688845|傲拓科技|单日|有价格涨跌幅限制的日换手率达到30%的前五只证券|0.68|30.92|33.5|42.4|-8.9|-6.3|0.0|否|\n|002579|中京电子|单日|日涨幅偏离值达到7%的前5只证券|10.01|33.98|403.3|389.6|13.7|-138.7|-39.4|否|\n|002579|中京电子|单日|日换手率达到20%的前5只证券|10.01|33.98|403.3|389.6|13.7|-138.7|-39.4|是|\n|688651|盛邦安全|单日|有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只|19.98|29.73|76.9|49.2|27.7|-30.1|0.0|否|\n|000888|峨眉山A|多日|连续三个交易日内，涨幅偏离值累计达到20%的证券|9.98|9.12|222.6|76.1|146.4|4.6|0.5|否|\n|002104|恒宝股份|单日|日涨幅偏离值达到7%的前5只证券|10.03|21.48|256.1|92.2|163.9|15.9|50.9|否|\n|000555|神州信息|单日|日振幅值达到15%的前5只证券|3.05|20.71|286.6|330.0|-43.4|-3.9|-4.0|否|\n|002144|宏达高科|多日|连续三个交易日内，跌幅偏离值累计达到20%的证券|-5.27|16.82|64.4|130.5|-66.1|-4.7|0.0|否|\n|002017|东信和平|多日|连续三个交易日内，涨幅偏离值累计达到20%的证券|10.03|7.00|299.0|84.9|214.1|23.2|77.2|否|\n|301583|托伦斯|单日|日换手率达到30%的前5只证券|14.08|44.78|242.0|122.1|119.8|31.9|31.8|否|\n|603027|千禾味业|单日|有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前|10.06|5.70|179.9|112.7|67.1|47.0|27.0|否|\n|002855|捷荣技术|单日|日振幅值达到15%的前5只证券|1.41|19.73|60.4|64.1|-3.8|-19.6|0.0|否|\n|002197|证通电子|单日|日换手率达到20%的前5只证券|1.36|40.87|256.8|188.0|68.8|67.8|-0.1|否|\n|000428|华天酒店|多日|连续三个交易日内，涨幅偏离值累计达到20%的证券|6.40|11.13|105.1|163.8|-58.6|-58.9|0.0|否|\n|603098|森特股份|多日|非S证券连续三个交易日内收盘价格涨幅偏离值累计达到|3.31|2.65|118.9|89.1|29.9|38.9|6.3|否|\n|688203|海正生材|单日|有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只|20.02|11.20|130.9|69.3|61.6|55.0|0.0|否|\n|688785|恒运昌|单日|有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只|15.89|15.56|151.9|93.6|58.3|46.8|0.0|否|\n|000530|冰山冷热|单日|日涨幅偏离值达到7%的前5只证券|10.05|32.93|494.8|153.7|341.0|120.1|0.0|否|\n|603402|陕西旅游|单日|有价格涨跌幅限制的日换手率达到20%的前五只证券|9.93|23.64|58.0|17.1|40.9|31.4|0.0|否|\n|603402|陕西旅游|单日|有价格涨跌幅限制的日价格振幅达到15%的前五只证券|9.93|23.64|58.0|17.1|40.9|31.4|0.0|是|\n|002331|皖通科技|单日|日跌幅偏离值达到7%的前5只证券|-7.69|20.73|40.5|127.0|-86.4|-14.9|0.0|否|\n|688203|海正生材|多日|有价格涨跌幅限制的连续3个交易日内收盘价格涨幅偏离|20.02|11.20|248.7|172.7|76.0|115.2|0.0|否|\n|002679|福建金森|单日|日振幅值达到15%的前5只证券|3.87|9.43|26.8|18.9|7.9|6.5|0.0|否|\n|002076|星光股份|单日|日换手率达到20%的前5只证券|0.41|37.05|98.5|182.9|-84.4|40.0|0.0|否|\n\n### 失败反例\n\n- 东方海洋（002086）：净额 -241.3 百万元、涨跌 7.27%、换手 39.13%；席位标签不能覆盖价格/净卖出风险。\n- 东方海洋（002086）：净额 -96.6 百万元、涨跌 7.27%、换手 39.13%；席位标签不能覆盖价格/净卖出风险。\n- 皖通科技（002331）：净额 -86.4 百万元、涨跌 -7.69%、换手 20.73%；席位标签不能覆盖价格/净卖出风险。\n",
+      "date": "2026-12-10",
+      "eligible_for_integrated_research": false,
+      "evidence_files": [
+        "docs/research/dragon-tiger-20261210-evidence.json.gz",
+        "docs/research/dragon-tiger-20261210-samples.json.gz"
+      ],
+      "id": "dragon-tiger-20261210-close-v1",
+      "published_at": "2026-12-10T18:45:50+08:00",
+      "recorded_at": "2026-12-10T18:45:50+08:00",
+      "report_type": "full_daily_research",
+      "source_urls": [
+        "https://hq.sinajs.cn/",
+        "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_vp=/CN_MarketDataService.getKLineData",
+        "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_DAILYBILLBOARD_DETAILS",
+        "https://query.sse.com.cn/infodisplay/showTradePublicFile.do",
+        "https://query.sse.com.cn/marketdata/tradedata/queryKCBTradeInfo.do",
+        "https://www.szse.cn/api/report/ShowReport/data"
+      ],
+      "sources": [
+        "https://hq.sinajs.cn/",
+        "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_vp=/CN_MarketDataService.getKLineData",
+        "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_DAILYBILLBOARD_DETAILS",
+        "https://query.sse.com.cn/infodisplay/showTradePublicFile.do",
+        "https://query.sse.com.cn/marketdata/tradedata/queryKCBTradeInfo.do",
+        "https://www.szse.cn/api/report/ShowReport/data"
+      ],
+      "status": "partial",
+      "summary": "沪深65事件；双侧108/108；SZSE 32/32明细；上交所原文未完整取得：主板超时；科创板 HTTP 503。",
+      "task_id": "dragon_tiger",
+      "title": "12月10日龙虎榜｜全事件双侧席位与沪深交易所官方核验",
+      "track": "dragon_tiger"
+    },
+    {
+      "analysis_completed": false,
+      "body": "研究交易日：2026-12-08｜补做/发布时间：北京时间 2026-12-10 18:45（UTC+8）\n\n### 历史欠项推进\n\n- 2026-12-08 低位新增与龙虎榜独立代码共 65 条锚点，2026-12-10 取得 65 条未复权 OHLCV。\n- 收盘正变化 34/65，均值 0.611%，中位数 0.618%。这是价格观察比例，不是成交胜率；无原时点成交证据，净收益留空。\n- 未取得 0 条：无。缺失保留，不用其他日期或事后名单补数。\n- 每条当日 MFE/MAE 与 OHLCV 已写入证据包；不由日线高低反推触发顺序。\n",
+      "date": "2026-12-08",
+      "eligible_for_integrated_research": false,
+      "evidence_files": [
+        "docs/research/low-dragon-20261210-evidence.json.gz",
+        "docs/research/low-dragon-20261210-samples.json.gz"
+      ],
+      "id": "low-dragon-20261208-followup-20261210-v1",
+      "published_at": "2026-12-10T18:45:50+08:00",
+      "recorded_at": "2026-12-10T18:45:50+08:00",
+      "report_type": "validation_supplement",
+      "source_urls": [
+        "https://hq.sinajs.cn/",
+        "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_vp=/CN_MarketDataService.getKLineData",
+        "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_DAILYBILLBOARD_DETAILS",
+        "https://query.sse.com.cn/infodisplay/showTradePublicFile.do",
+        "https://query.sse.com.cn/marketdata/tradedata/queryKCBTradeInfo.do",
+        "https://www.szse.cn/api/report/ShowReport/data"
+      ],
+      "sources": [
+        "https://hq.sinajs.cn/",
+        "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_vp=/CN_MarketDataService.getKLineData",
+        "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_DAILYBILLBOARD_DETAILS",
+        "https://query.sse.com.cn/infodisplay/showTradePublicFile.do",
+        "https://query.sse.com.cn/marketdata/tradedata/queryKCBTradeInfo.do",
+        "https://www.szse.cn/api/report/ShowReport/data"
+      ],
+      "status": "partial",
+      "summary": "65/65条取得日线，0条缺失；仅价格观察。",
+      "task_id": "dragon_tiger",
+      "title": "12月8日低位与龙虎榜历史锚点截至12月10日价格验证",
+      "track": "dragon_tiger"
+    },
+    {
+      "analysis_completed": false,
+      "body": "研究交易日：2026-12-10｜发布时间：北京时间 2026-12-10 18:45（UTC+8）\n\n- low_position：completed，报告 `low-position-20261210-close-v1`。\n- dragon_tiger：partial，报告 `dragon-tiger-20261210-close-v1`。\n- 联合仅执行编排，不替代两份正文；eligible_for_integrated_research=false。\n",
+      "date": "2026-12-10",
+      "eligible_for_integrated_research": false,
+      "evidence_files": [
+        "docs/research/low-dragon-20261210-evidence.json.gz",
+        "docs/research/low-dragon-20261210-samples.json.gz"
+      ],
+      "id": "low-dragon-20261210-execution-summary-v1",
+      "published_at": "2026-12-10T18:45:50+08:00",
+      "recorded_at": "2026-12-10T18:45:50+08:00",
+      "report_type": "execution_summary",
+      "source_urls": [
+        "https://hq.sinajs.cn/",
+        "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_vp=/CN_MarketDataService.getKLineData",
+        "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_DAILYBILLBOARD_DETAILS",
+        "https://query.sse.com.cn/infodisplay/showTradePublicFile.do",
+        "https://query.sse.com.cn/marketdata/tradedata/queryKCBTradeInfo.do",
+        "https://www.szse.cn/api/report/ShowReport/data"
+      ],
+      "sources": [
+        "https://hq.sinajs.cn/",
+        "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_vp=/CN_MarketDataService.getKLineData",
+        "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_DAILYBILLBOARD_DETAILS",
+        "https://query.sse.com.cn/infodisplay/showTradePublicFile.do",
+        "https://query.sse.com.cn/marketdata/tradedata/queryKCBTradeInfo.do",
+        "https://www.szse.cn/api/report/ShowReport/data"
+      ],
+      "status": "partial",
+      "summary": "低位completed；龙虎榜partial。",
+      "task_id": "low_dragon",
+      "title": "12月10日低位+龙虎榜联合执行摘要",
+      "track": "market_review"
+    }
+  ],
+  "task_runs": [
+    {
+      "analysis_completed": true,
+      "completed_at": "2026-12-10T18:45:50+08:00",
+      "date": "2026-12-10",
+      "id": "low-position-20261210-close-v1-scheduled-run",
+      "recorded_at": "2026-12-10T18:45:50+08:00",
+      "report_ids": [
+        "low-position-20261210-close-v1"
+      ],
+      "run_id": "low-position-20261210-close-v1-scheduled",
+      "started_at": "2026-12-10T18:45:50+08:00",
+      "status": "completed",
+      "summary": "沪深5222/5227；120广池、28深池、57条旧样本、5条新增。",
+      "task_id": "low_position",
+      "trigger": "scheduled"
+    },
+    {
+      "analysis_completed": false,
+      "completed_at": "2026-12-10T18:45:50+08:00",
+      "date": "2026-12-10",
+      "id": "dragon-tiger-20261210-close-v1-scheduled-run",
+      "recorded_at": "2026-12-10T18:45:50+08:00",
+      "report_ids": [
+        "dragon-tiger-20261210-close-v1"
+      ],
+      "run_id": "dragon-tiger-20261210-close-v1-scheduled",
+      "started_at": "2026-12-10T18:45:50+08:00",
+      "status": "partial",
+      "summary": "沪深65事件；双侧108/108；SZSE 32/32明细；上交所原文未完整取得：主板超时；科创板 HTTP 503。",
+      "task_id": "dragon_tiger",
+      "trigger": "scheduled"
+    },
+    {
+      "analysis_completed": false,
+      "completed_at": "2026-12-10T18:45:50+08:00",
+      "date": "2026-12-08",
+      "id": "low-dragon-20261208-followup-20261210-v1-scheduled-run",
+      "recorded_at": "2026-12-10T18:45:50+08:00",
+      "report_ids": [
+        "low-dragon-20261208-followup-20261210-v1"
+      ],
+      "run_id": "low-dragon-20261208-followup-20261210-v1-scheduled",
+      "started_at": "2026-12-10T18:45:50+08:00",
+      "status": "partial",
+      "summary": "65/65条取得日线，0条缺失；仅价格观察。",
+      "task_id": "dragon_tiger",
+      "trigger": "scheduled"
+    },
+    {
+      "analysis_completed": false,
+      "completed_at": "2026-12-10T18:45:50+08:00",
+      "date": "2026-12-10",
+      "id": "low-dragon-20261210-execution-summary-v1-scheduled-run",
+      "recorded_at": "2026-12-10T18:45:50+08:00",
+      "report_ids": [
+        "low-dragon-20261210-execution-summary-v1"
+      ],
+      "run_id": "low-dragon-20261210-execution-summary-v1-scheduled",
+      "started_at": "2026-12-10T18:45:50+08:00",
+      "status": "partial",
+      "summary": "低位completed；龙虎榜partial。",
+      "task_id": "low_dragon",
+      "trigger": "scheduled"
+    }
+  ]
+}
