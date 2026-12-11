@@ -1,0 +1,12 @@
+{
+  "provider": "baostock",
+  "trade_date": "2026-12-11",
+  "attempted_at": "2026-12-11T10:32:18+00:00",
+  "login_attempts": 1,
+  "concurrent_login": false,
+  "error_code": "10002007",
+  "error_msg": "网络接收错误。",
+  "ok": false,
+  "fallback": "sina_close_snapshot",
+  "historical_archive_reused": "backend/data/sina_daily_full/2026-12-10.json.gz"
+}
