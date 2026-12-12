@@ -18137,6 +18137,44 @@
       "analysis_completed": false,
       "eligible_for_integrated_research": false,
       "research_coverage": "historical_universe_partial"
+    },
+    {
+      "id": "weekly-review-20261207-20261211-v1-receipt",
+      "run_id": "weekly-review-20261207-20261211-v1",
+      "task_id": "weekly_review",
+      "date": "2026-12-11",
+      "trigger": "scheduled",
+      "started_at": "2026-12-13T03:07:41+08:00",
+      "completed_at": "2026-12-13T03:07:41+08:00",
+      "recorded_at": "2026-12-13T03:07:41+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "五日沪深全市场核验；周内成熟价格观察154条。早尾盘短期排序不一致，T+5/T+10风险未消除，保持shadow_only。",
+      "report_ids": [
+        "weekly-review-20261207-20261211-v1"
+      ],
+      "recommendation_ids": [],
+      "research_coverage": "full_weekly_review"
+    },
+    {
+      "id": "learning-review-20261209-intraday-t2-recovery-v1-receipt",
+      "run_id": "learning-review-20261209-intraday-t2-recovery-v1",
+      "task_id": "learning_review",
+      "date": "2026-12-09",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-13T03:07:41+08:00",
+      "completed_at": "2026-12-13T03:07:41+08:00",
+      "recorded_at": "2026-12-13T03:07:41+08:00",
+      "status": "partial",
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "summary": "补记12月9日早尾盘冻结样本的8条T+2价格观察；每组仅2只/1日且无成交或路径MAE，保持partial。",
+      "report_ids": [
+        "learning-review-20261209-intraday-t2-recovery-v1"
+      ],
+      "recommendation_ids": [],
+      "research_coverage": "bounded_historical_evidence_partial"
     }
   ]
 }
