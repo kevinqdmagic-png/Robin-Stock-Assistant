@@ -358,7 +358,7 @@ T+2正变化比例52.94%、中位+0.627%，但均值-1.633%；T+5/T+10均值-7.0
     for row in observed
 ) + f"""
 
-四条正变化{incremental_summary['positive_count']}/{len(observed)}，均值{incremental_summary['mean_price_change_pct']:+.3f}%、中位{incremental_summary['median_price_change_pct']:+.3f}%，平均盈利{incremental_summary['average_positive_change_pct']:+.3f}%、平均亏损{incremental_summary['average_negative_change_pct']:+.3f}%，最差收盘{incremental_summary['worst_close_change_pct']:+.3f}%、最差目标日MAE{incremental_summary['worst_target_day_mae_pct']:+.3f}%。这是原报价到未来收盘的价格观察；目标日高低不能证明成交、持有顺序或净收益。
+四条正变化{incremental_summary['positive_count']}/{len(observed)}，均值{fmt(incremental_summary['mean_price_change_pct'])}、中位{fmt(incremental_summary['median_price_change_pct'])}，平均盈利{fmt(incremental_summary['average_positive_change_pct'])}、平均亏损{fmt(incremental_summary['average_negative_change_pct'])}，最差收盘{fmt(incremental_summary['worst_close_change_pct'])}、最差目标日MAE{fmt(incremental_summary['worst_target_day_mae_pct'])}。这是原报价到未来收盘的价格观察；目标日高低不能证明成交、持有顺序或净收益。
 
 ### 归因、反例和可证伪提案
 
@@ -387,7 +387,7 @@ history_body = f"""研究交易日：{HIST}｜发布时间：北京时间 {displ
     for row in observed
 ) + f"""
 
-结果为{incremental_summary['positive_count']}/{len(observed)}正变化，均值{incremental_summary['mean_price_change_pct']:+.3f}%、中位{incremental_summary['median_price_change_pct']:+.3f}%，平均盈利{incremental_summary['average_positive_change_pct']:+.3f}%、平均亏损{incremental_summary['average_negative_change_pct']:+.3f}%，最差目标日MAE{incremental_summary['worst_target_day_mae_pct']:+.3f}%。无成交证据，真实胜率与净收益留空；生产`/api/intraday-performance`当次读回尚未包含这些结果，因此只在本次学习证据与APP报告中追加，性能主账更新仍列欠项。
+结果为{incremental_summary['positive_count']}/{len(observed)}正变化，均值{fmt(incremental_summary['mean_price_change_pct'])}、中位{fmt(incremental_summary['median_price_change_pct'])}，平均盈利{fmt(incremental_summary['average_positive_change_pct'])}、平均亏损{fmt(incremental_summary['average_negative_change_pct'])}，最差目标日MAE{fmt(incremental_summary['worst_target_day_mae_pct'])}。无成交证据，真实胜率与净收益留空；生产`/api/intraday-performance`当次读回尚未包含这些结果，因此只在本次学习证据与APP报告中追加，性能主账更新仍列欠项。
 """
 
 market_body = f"""研究交易日：{T}｜发布时间：北京时间 {display}（UTC+8）
