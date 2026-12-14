@@ -1,0 +1,1 @@
+{"provider": "baostock", "trade_date": "2026-12-14", "attempted_at": "2026-12-14T10:26:28.043336+00:00", "ok": false, "status": "collection_failed", "reason": "ValueError:baostock_login_failed:10002007:网络接收错误。"}

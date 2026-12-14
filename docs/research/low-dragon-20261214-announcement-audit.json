@@ -1,0 +1,45 @@
+{
+  "retrieved_at": "2026-12-14T10:42:04Z",
+  "source": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+  "query_window": "2026-11-01~2026-12-14",
+  "scope": "exact-code check for five low-position and five dragon-tiger research observations; announcement titles only, not full-PDF fact extraction",
+  "verified": 9,
+  "requested": 10,
+  "items": {
+    "600726": {"name": "华电能源", "ok": true, "count": 8, "flags": [
+      {"title": "关于法院裁定受理全资子公司破产清算申请的公告", "url": "https://static.cninfo.com.cn/finalpage/2026-11-27/1225690966.PDF"},
+      {"title": "关于开展融资租赁售后回租业务的公告", "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225708853.PDF"}
+    ]},
+    "603448": {"name": "天博智能", "ok": true, "count": 2, "flags": []},
+    "000572": {"name": "海马汽车", "ok": true, "count": 10, "flags": [
+      {"title": "关于董事会提前换届选举的公告", "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225708261.PDF"}
+    ]},
+    "300880": {"name": "迦南智能", "ok": true, "count": 7, "flags": [
+      {"title": "关于签署战略合作框架协议的公告", "url": "https://static.cninfo.com.cn/finalpage/2026-11-27/1225691690.PDF"},
+      {"title": "关于拟变更会计师事务所的公告", "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225712576.PDF"}
+    ]},
+    "001212": {"name": "中旗新材", "ok": false, "error": "TypeError:'NoneType' object is not iterable", "flags": []},
+    "000555": {"name": "神州信息", "ok": true, "count": 30, "flags": [
+      {"title": "关于公司控股股东进行股票补充质押的公告", "url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225715836.PDF"},
+      {"title": "股票交易异常波动公告", "url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225717249.PDF"}
+    ]},
+    "300258": {"name": "精锻科技", "ok": true, "count": 2, "flags": [
+      {"title": "关于控股股东股份解质押的公告", "url": "https://static.cninfo.com.cn/finalpage/2026-11-24/1225685498.PDF"}
+    ]},
+    "002467": {"name": "二六三", "ok": true, "count": 3, "flags": [
+      {"title": "关于公司股票交易异常波动的公告", "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225719099.PDF"}
+    ]},
+    "002086": {"name": "东方海洋", "ok": true, "count": 29, "flags": [
+      {"title": "股票交易异常波动暨风险提示公告", "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225719120.PDF"},
+      {"title": "关于补充确认关联交易的公告", "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225709607.PDF"}
+    ]},
+    "000721": {"name": "西安饮食", "ok": true, "count": 14, "flags": [
+      {"title": "关于计提资产组减值准备的公告", "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722251.PDF"},
+      {"title": "关于公司股票交易异常波动的公告", "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722234.PDF"}
+    ]}
+  },
+  "limitations": [
+    "The query is bounded and does not prove the absence of other risks, unlocks, suspensions or later filings.",
+    "Titles are preserved as flags only; no claim from a PDF body is made unless separately extracted and verified."
+  ]
+}
