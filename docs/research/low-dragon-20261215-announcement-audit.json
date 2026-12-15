@@ -1,0 +1,128 @@
+{
+  "retrieved_at": "2026-12-15T10:38:56.976415Z",
+  "source": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+  "query_window": "2026-11-15~2026-12-15",
+  "scope": "exact-code check for five low-position and five dragon-tiger research observations; announcement titles only, not full-PDF fact extraction",
+  "verified": 10,
+  "requested": 10,
+  "items": {
+    "002364": {
+      "name": "中恒电气",
+      "ok": true,
+      "count": 0,
+      "flags": []
+    },
+    "601127": {
+      "name": "赛力斯",
+      "ok": true,
+      "count": 13,
+      "flags": [
+        {
+          "title": "关于预计2027-2029年度日常关联交易的公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225719631.PDF"
+        }
+      ]
+    },
+    "603400": {
+      "name": "华之杰",
+      "ok": true,
+      "count": 4,
+      "flags": [
+        {
+          "title": "华之杰关于为全资子公司申请银行授信提供担保的进展公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225710835.PDF"
+        }
+      ]
+    },
+    "002674": {
+      "name": "兴业科技",
+      "ok": true,
+      "count": 3,
+      "flags": [
+        {
+          "title": "关于收到行政处罚事先告知书的公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225726286.PDF"
+        },
+        {
+          "title": "兴业皮革科技股份有限公司关于控股股东部分股份质押延期及部分股份解除质押的公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-11-26/1225688149.PDF"
+        },
+        {
+          "title": "关于为子公司提供担保的进展公告（七）",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-11-26/1225688148.PDF"
+        }
+      ]
+    },
+    "603637": {
+      "name": "镇海股份",
+      "ok": true,
+      "count": 26,
+      "flags": []
+    },
+    "002031": {
+      "name": "巨轮智能",
+      "ok": true,
+      "count": 0,
+      "flags": []
+    },
+    "003021": {
+      "name": "兆威机电",
+      "ok": true,
+      "count": 5,
+      "flags": [
+        {
+          "title": "关于2027年度对外担保额度预计的公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225706693.PDF"
+        }
+      ]
+    },
+    "000559": {
+      "name": "万向钱潮",
+      "ok": true,
+      "count": 3,
+      "flags": []
+    },
+    "002467": {
+      "name": "二六三",
+      "ok": true,
+      "count": 3,
+      "flags": [
+        {
+          "title": "关于公司股票交易异常波动的公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225719099.PDF"
+        }
+      ]
+    },
+    "300567": {
+      "name": "精测电子",
+      "ok": true,
+      "count": 17,
+      "flags": [
+        {
+          "title": "武汉精测电子集团股份有限公司关于为子公司向银行申请授信提供担保的进展公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225708351.PDF"
+        },
+        {
+          "title": "武汉精测电子集团股份有限公司关于控股股东、实际控制人部分股权质押的公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225707811.PDF"
+        },
+        {
+          "title": "武汉精测电子集团股份有限公司关于股票交易异常波动的公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225700158.PDF"
+        },
+        {
+          "title": "武汉精测电子集团股份有限公司关于控股股东、实际控制人部分股权补充质押的公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225692115.PDF"
+        },
+        {
+          "title": "武汉精测电子集团股份有限公司关于控股股东、实际控制人部分股权补充质押的公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-11-24/1225683168.PDF"
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "The query is bounded and does not prove the absence of other risks, unlocks, suspensions or later filings.",
+    "Titles are preserved as flags only; no claim from a PDF body is made unless separately extracted and verified."
+  ]
+}
