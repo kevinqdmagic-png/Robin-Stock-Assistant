@@ -18792,6 +18792,26 @@
       "analysis_completed": false,
       "eligible_for_integrated_research": false,
       "reason_code": "not_a_verified_trading_session"
+    },
+    {
+      "id": "late_pair-20261216-gh-49703157622",
+      "run_id": "github-actions-49703157622",
+      "task_id": "late_pair",
+      "date": "2026-12-16",
+      "trigger": "scheduled",
+      "started_at": "2026-12-16T10:38:01.442494+08:00",
+      "recorded_at": "2026-12-16T10:38:01.621535+08:00",
+      "status": "failed",
+      "summary": "GitHub调度检查：GitHub定时调度延迟，已错过有效选股窗口；实际检查北京时间 10:38:01。",
+      "report_ids": [],
+      "recommendation_ids": [],
+      "sources": [
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/49703157622"
+      ],
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "reason_code": "outside_intraday_execution_window",
+      "completed_at": "2026-12-16T10:38:01.621535+08:00"
     }
   ]
 }
