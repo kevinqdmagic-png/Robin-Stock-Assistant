@@ -1,1 +1,1 @@
-{"provider": "sina_close_snapshot", "trade_date": "2026-12-16", "coverage": {"checked": 5227, "verified": 5217, "errors": 10, "coverage_ratio": 0.998087}, "ok": true, "status": "verified"}
+{"provider": "sina_close_snapshot", "trade_date": "2026-12-16", "coverage": {"checked": 5227, "verified": 5217, "errors": 10, "coverage_ratio": 0.998087}, "retry_policy": "up_to_3_per_batch_sequential_bounded", "repair_reason": "invalid_utf8_binary_in_original_archive", "ok": true, "status": "verified"}
