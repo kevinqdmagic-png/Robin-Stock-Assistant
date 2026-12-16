@@ -1,0 +1,94 @@
+{
+  "retrieved_at": "2026-12-16T10:39:11.833693Z",
+  "source": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+  "query_window": "2026-11-16~2026-12-16",
+  "scope": "exact-code check for five low-position and five dragon-tiger research observations; announcement titles only, not full-PDF fact extraction",
+  "verified": 10,
+  "requested": 10,
+  "items": {
+    "603399": {
+      "name": "永杉锂业",
+      "ok": true,
+      "count": 8,
+      "flags": []
+    },
+    "603196": {
+      "name": "璞源材料",
+      "ok": true,
+      "count": 2,
+      "flags": []
+    },
+    "300913": {
+      "name": "兆龙互连",
+      "ok": true,
+      "count": 8,
+      "flags": []
+    },
+    "600877": {
+      "name": "电科芯片",
+      "ok": true,
+      "count": 9,
+      "flags": [
+        {
+          "title": "中电科芯片技术股份有限公司关于预计2027年度日常关联交易的公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225718417.PDF"
+        }
+      ]
+    },
+    "600375": {
+      "name": "汉马科技",
+      "ok": true,
+      "count": 1,
+      "flags": []
+    },
+    "002472": {
+      "name": "双环传动",
+      "ok": true,
+      "count": 0,
+      "flags": []
+    },
+    "600103": {
+      "name": "青山纸业",
+      "ok": true,
+      "count": 4,
+      "flags": [
+        {
+          "title": "关于股票交易异常波动的公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-11-27/1225690234.PDF"
+        }
+      ]
+    },
+    "002979": {
+      "name": "雷赛智能",
+      "ok": true,
+      "count": 6,
+      "flags": []
+    },
+    "003021": {
+      "name": "兆威机电",
+      "ok": true,
+      "count": 5,
+      "flags": [
+        {
+          "title": "关于2027年度对外担保额度预计的公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225706693.PDF"
+        }
+      ]
+    },
+    "300508": {
+      "name": "维宏股份",
+      "ok": true,
+      "count": 2,
+      "flags": [
+        {
+          "title": "股票交易异常波动公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-11-24/1225686638.PDF"
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "The bounded query does not prove the absence of other risks, unlocks, suspensions or later filings.",
+    "Titles are flags only; no PDF-body claim is made unless separately extracted and verified."
+  ]
+}

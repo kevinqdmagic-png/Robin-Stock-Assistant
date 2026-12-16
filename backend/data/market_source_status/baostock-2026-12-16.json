@@ -1,0 +1,1 @@
+{"provider":"baostock","trade_date":"2026-12-16","attempted_at":"2026-12-16T10:31:34Z","ok":false,"status":"login_failed","scope":"three_stock_probe_single_connection","symbols":["sh.600000","sz.000001","sz.300750"],"error_code":"10002007","error":"网络接收错误。","concurrent_login":false}
