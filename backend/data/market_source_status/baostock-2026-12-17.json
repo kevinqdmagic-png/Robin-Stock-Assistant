@@ -1,15 +1,1 @@
-{
-  "ok": false,
-  "provider": "baostock",
-  "requested_date": "2026-12-17",
-  "attempted_at": "2026-12-17T16:50:45+08:00",
-  "scope": "single_connection_three_stock_probe",
-  "symbols": ["sh.600000", "sz.000001", "sz.300750"],
-  "status": "login_failed",
-  "error_code": "10002007",
-  "error": "网络接收错误。",
-  "daily_type": "historical_daily_not_retrieved",
-  "minute_type": "historical_5m_not_retrieved",
-  "coverage": "0/3 probe symbols; no full-market BaoStock coverage claim",
-  "concurrent_login": false
-}
+{"provider": "baostock", "trade_date": "2026-12-17", "attempted_at": "2026-12-17T16:22:07.408023+00:00", "ok": true, "status": "verified", "coverage": {"checked": 5227, "verified": 5218, "errors": 9, "coverage_ratio": 0.998278}}
