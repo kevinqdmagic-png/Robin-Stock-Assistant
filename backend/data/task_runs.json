@@ -20449,6 +20449,101 @@
       ],
       "recommendation_ids": [],
       "execution_claim": "substantive_partial_research_only"
+    },
+    {
+      "id": "close-review-20261218-market-v1-receipt",
+      "run_id": "close-review-20261218-market-v1-run",
+      "task_id": "market_review",
+      "date": "2026-12-18",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-19T04:18:12+08:00",
+      "completed_at": "2026-12-19T04:18:12+08:00",
+      "recorded_at": "2026-12-19T04:18:12+08:00",
+      "status": "completed",
+      "summary": "纠正偏强广度误述；三日情绪、指数、行业与公告完整合并，保留各口径缺失。",
+      "report_ids": [
+        "close-review-20261218-market-v1"
+      ],
+      "recommendation_ids": [],
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "research_coverage": "SHSZ5218_120broad_28deep_77disclosures"
+    },
+    {
+      "id": "close-review-20261218-volume-v1-receipt",
+      "run_id": "close-review-20261218-volume-v1-run",
+      "task_id": "volume_price",
+      "date": "2026-12-18",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-19T04:18:12+08:00",
+      "completed_at": "2026-12-19T04:18:12+08:00",
+      "recorded_at": "2026-12-19T04:18:12+08:00",
+      "status": "completed",
+      "summary": "冻结120历史/28深池；41原始分钟逐股核验并保留9量差，新增持续性和V2维度。",
+      "report_ids": [
+        "close-review-20261218-volume-v1"
+      ],
+      "recommendation_ids": [],
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "research_coverage": "SHSZ5218_120broad_28deep_77disclosures"
+    },
+    {
+      "id": "close-review-20261218-low-v1-receipt",
+      "run_id": "close-review-20261218-low-v1-run",
+      "task_id": "low_position",
+      "date": "2026-12-18",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-19T04:18:12+08:00",
+      "completed_at": "2026-12-19T04:18:12+08:00",
+      "recorded_at": "2026-12-19T04:18:12+08:00",
+      "status": "completed",
+      "summary": "120历史池独立筛5形态；112冻结锚点全部续跟，31正46破位；5只原低位T+2反证。",
+      "report_ids": [
+        "close-review-20261218-low-v1"
+      ],
+      "recommendation_ids": [],
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "research_coverage": "SHSZ5218_120broad_28deep_77disclosures"
+    },
+    {
+      "id": "close-review-20261218-lhb-v1-receipt",
+      "run_id": "close-review-20261218-lhb-v1-run",
+      "task_id": "dragon_tiger",
+      "date": "2026-12-18",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-19T04:18:12+08:00",
+      "completed_at": "2026-12-19T04:18:12+08:00",
+      "recorded_at": "2026-12-19T04:18:12+08:00",
+      "status": "completed",
+      "summary": "77事件全取证；补主板Z6分类来源，区分机构/营业部/股通及多日/单日，不凭标签晋级。",
+      "report_ids": [
+        "close-review-20261218-lhb-v1"
+      ],
+      "recommendation_ids": [],
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "research_coverage": "SHSZ5218_120broad_28deep_77disclosures"
+    },
+    {
+      "id": "close-review-20261218-limitup-v1-receipt",
+      "run_id": "close-review-20261218-limitup-v1-run",
+      "task_id": "limitup_single",
+      "date": "2026-12-18",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-19T04:18:12+08:00",
+      "completed_at": "2026-12-19T04:18:12+08:00",
+      "recorded_at": "2026-12-19T04:18:12+08:00",
+      "status": "partial",
+      "summary": "独立观察海峡；三日情绪与20日高度实际补证，前日真实策略分母仍缺、正式0。",
+      "report_ids": [
+        "close-review-20261218-limitup-v1"
+      ],
+      "recommendation_ids": [],
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "research_coverage": "SHSZ5218_120broad_28deep_77disclosures"
     }
   ]
 }
