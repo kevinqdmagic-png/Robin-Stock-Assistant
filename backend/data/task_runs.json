@@ -20544,6 +20544,42 @@
       "analysis_completed": false,
       "eligible_for_integrated_research": false,
       "research_coverage": "SHSZ5218_120broad_28deep_77disclosures"
+    },
+    {
+      "id": "close-review-20261218-combined-v1-receipt",
+      "run_id": "close-review-20261218-combined-v1-run",
+      "task_id": "combined_pair",
+      "date": "2026-12-18",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-19T06:22:19+08:00",
+      "completed_at": "2026-12-19T06:22:19+08:00",
+      "recorded_at": "2026-12-19T06:22:19+08:00",
+      "status": "completed",
+      "summary": "四项完整前置与独立打板先归档后综合；甬金/邵阳仅观察，纳入V2、分时段、固定退出、持续性及资金结构，正式0。",
+      "report_ids": [
+        "close-review-20261218-combined-v1"
+      ],
+      "recommendation_ids": [],
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true
+    },
+    {
+      "id": "close-review-20261217-fixed-exits-20261218-v1-receipt",
+      "run_id": "close-review-20261217-fixed-exits-20261218-v1-run",
+      "task_id": "learning_review",
+      "date": "2026-12-17",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-19T06:22:19+08:00",
+      "completed_at": "2026-12-19T06:22:19+08:00",
+      "recorded_at": "2026-12-19T06:22:19+08:00",
+      "status": "completed",
+      "summary": "新增8条48根原始分钟，6条价量全核验、2条量差排除；固定六时点及早/尾盘分层，不推断最优退出或成交。",
+      "report_ids": [
+        "close-review-20261217-fixed-exits-20261218-v1"
+      ],
+      "recommendation_ids": [],
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false
     }
   ]
 }
