@@ -1,8 +1,1 @@
-{
-  "provider": "sina_close_snapshot",
-  "trade_date": "2026-12-18",
-  "attempted_at": "2026-12-18T16:47:04+08:00",
-  "ok": false,
-  "status": "bounded_collection_no_validated_file",
-  "checked_universe": 5227
-}
+{"provider": "sina_close_snapshot", "trade_date": "2026-12-18", "coverage": {"checked": 5227, "verified": 5218, "errors": 9, "coverage_ratio": 0.998278}, "ok": true, "status": "verified"}
