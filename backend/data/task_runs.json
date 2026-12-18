@@ -20088,6 +20088,25 @@
         "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10001447&gather=1&id=12769122",
         "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10000923&gather=1&id=12768075"
       ]
+    },
+    {
+      "id": "late_pair-20261218-gh-50303587692",
+      "run_id": "github-actions-50303587692",
+      "task_id": "late_pair",
+      "date": "2026-12-18",
+      "trigger": "scheduled",
+      "started_at": "2026-12-18T21:19:46.051361+08:00",
+      "recorded_at": "2026-12-18T21:19:46.199167+08:00",
+      "status": "waiting",
+      "summary": "GitHub调度检查：非已核验的交易时段，未运行选股；实际检查北京时间 21:19:46。",
+      "report_ids": [],
+      "recommendation_ids": [],
+      "sources": [
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/50303587692"
+      ],
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "reason_code": "not_a_verified_trading_session"
     }
   ]
 }
