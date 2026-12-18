@@ -1,8 +1,37 @@
 import unittest
-from lhb_official import parse_star, primary_urls, broker_seat_union
+from lhb_official import (parse_star, primary_urls, broker_seat_union,
+                          main_category_url, parse_main_categories)
 
 
 class OfficialDisclosureTests(unittest.TestCase):
+    def test_main_severe_classification_uses_its_own_detail_request(self):
+        url = main_category_url('2026-12-18', '603778', 'Z6')
+        self.assertIn('queryTradeOpenInfo.do?', url)
+        self.assertIn('tradeDate=20261218&secCode=603778&refType=Z6', url)
+
+    def test_main_nested_categories_convert_units_without_summing_hierarchy(self):
+        row = {'secCode': '603778', 'tradeDate': '20261218', 'refType': 'Z6',
+               'unnormalStart': '20261209', 'unnormalEnd': '20261218',
+               'A00': {'investorDesc': '自然人', 'investorTxAmtB': '100', 'investorTxAmtS': '80'},
+               'A10': {'investorDesc': '中小投资者', 'investorTxAmtB': '60', 'investorTxAmtS': '40'}}
+        result = parse_main_categories({'pageHelp': {'data': [row]}}, '2026-12-18', '603778')[0]
+        self.assertEqual(result['categories']['A00']['buy_yuan'], 1000000)
+        self.assertEqual(result['categories']['A10']['parent'], 'A00')
+        self.assertIsNone(result['institution_seat_net_yuan'])
+        self.assertNotIn('buy', result)
+
+    def test_main_classification_rejects_empty_and_ordinary_disclosures(self):
+        for payload in [{'pageHelp': None}, {'pageHelp': {'data': []}},
+                        {'pageHelp': {'data': [{'tradeDate': '20261218', 'secCode': '603778', 'refType': '12'}]}}]:
+            with self.assertRaises(ValueError):
+                parse_main_categories(payload, '2026-12-18', '603778')
+
+    def test_main_classification_rejects_wrong_date_and_security(self):
+        for day, code in [('20261217', '603778'), ('20261218', '603777')]:
+            with self.assertRaises(ValueError):
+                parse_main_categories({'pageHelp': {'data': [{'tradeDate': day, 'secCode': code}]}},
+                                      '2026-12-18', '603778')
+
     def test_generic_institution_code_does_not_overwrite_other_seat(self):
         rows = [dict(TRADE_ID='r', OPERATEDEPT_CODE='generic', OPERATEDEPT_NAME='机构专用', BUY=0, SELL=v)
                 for v in [100, 200]]

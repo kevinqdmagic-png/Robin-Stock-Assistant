@@ -2,6 +2,49 @@
 from datetime import date
 from decimal import Decimal
 from collections import Counter
+import re
+from urllib.parse import urlencode
+
+
+def main_category_url(day, code, ref_type):
+    """SSE main-board classifications are absent from the ordinary text file."""
+    day = date.fromisoformat(day).strftime('%Y%m%d')
+    if not re.fullmatch(r'60\d{4}', str(code)) or ref_type not in {'Z3', 'Z4', 'Z5', 'Z6', 'Z7', 'Z8'}:
+        raise ValueError('invalid_main_classification_request')
+    return 'https://query.sse.com.cn/marketdata/tradedata/queryTradeOpenInfo.do?' + urlencode({
+        'tradeDate': day, 'secCode': code, 'refType': ref_type,
+        'Token': 'QUERY', 'orderB': 'desc', 'orderS': 'desc'})
+
+
+def parse_main_categories(payload, day, code):
+    """Preserve nested investor categories; never manufacture seat net flows."""
+    expected = date.fromisoformat(day).strftime('%Y%m%d')
+    page = payload.get('pageHelp') or {}
+    rows = page.get('data')
+    if not isinstance(rows, list) or not rows:
+        raise ValueError('missing_main_classification_payload')
+    result = []
+    for row in rows:
+        if row.get('tradeDate') != expected or row.get('secCode') != code:
+            raise ValueError('main_classification_date_or_code_mismatch')
+        if row.get('refType') not in {'Z3', 'Z4', 'Z5', 'Z6', 'Z7', 'Z8'}:
+            raise ValueError('ordinary_disclosure_is_not_investor_classification')
+        categories = {}
+        for key, value in row.items():
+            if isinstance(value, dict) and 'investorDesc' in value:
+                categories[key] = {
+                    'name': value['investorDesc'],
+                    'buy_yuan': float(Decimal(value['investorTxAmtB']) * 10000),
+                    'sell_yuan': float(Decimal(value['investorTxAmtS']) * 10000),
+                    'parent': 'A00' if key in {'A10', 'A20'} else None}
+        if not categories:
+            raise ValueError('missing_main_investor_categories')
+        result.append({'code': code, 'ref_type': row['refType'],
+                       'start_date': row.get('unnormalStart'),
+                       'end_date': row.get('unnormalEnd'),
+                       'kind': 'investor_categories', 'categories': categories,
+                       'seat_net_yuan': None, 'institution_seat_net_yuan': None})
+    return result
 
 
 def broker_seat_union(buy_rows, sell_rows, trade_id):
