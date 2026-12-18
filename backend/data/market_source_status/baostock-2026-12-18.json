@@ -1,0 +1,10 @@
+{
+  "provider": "baostock",
+  "trade_date": "2026-12-18",
+  "attempted_at": "2026-12-18T16:47:04+08:00",
+  "ok": false,
+  "status": "login_failed",
+  "attempts": 1,
+  "error_code": "10002007",
+  "error": "网络接收错误"
+}

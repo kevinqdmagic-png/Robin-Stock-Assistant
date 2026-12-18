@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "market_date": "2026-12-18",
+  "retrieved_at": "2026-12-18T16:47:04+08:00",
+  "scope": "Shanghai+Shenzhen research only; Beijing stocks excluded from candidates",
+  "indices": {
+    "source_time": "2026-12-18 close",
+    "items": [
+      {
+        "name": "上证指数",
+        "close": 3619.74,
+        "change_pct": 0.1,
+        "open": 3625.95,
+        "high": 3641.24,
+        "low": 3603.73,
+        "previous_close": 3616.04
+      },
+      {
+        "name": "深证成指",
+        "close": 10722.55,
+        "change_pct": -0.84
+      },
+      {
+        "name": "创业板指",
+        "close": 2338.39,
+        "change_pct": -1.19
+      }
+    ]
+  },
+  "turnover": {
+    "shsz_yuan": 1346600000000.0,
+    "previous_shsz_yuan": 1351417000000.0,
+    "change_yuan": -4817000000.0,
+    "source": "澎湃/财联社收盘报道"
+  },
+  "breadth": {
+    "advances": "more_than_1600",
+    "declines": "more_than_3700",
+    "scope_note": "公开收评称全市场，未提供可排除北交所的精确沪深分母；只作弱势方向证据。"
+  },
+  "limit_board": {
+    "sealed_up_ex_st_delisted": 50,
+    "failed_board": 17,
+    "seal_rate_pct": 75.0,
+    "connected_board_count": 10,
+    "previous_connected_board_count": 8,
+    "advancement_rate_pct": 25.0,
+    "three_or_more_count": 2,
+    "leaders": [
+      "国光电器9天5板",
+      "诚邦股份9天5板",
+      "电子城7天4板",
+      "大连热电6天4板",
+      "汇源通信3连板"
+    ],
+    "source_scope": "财联社收盘口径，不含ST、退市股"
+  },
+  "sectors": {
+    "strong": [
+      "海南自贸",
+      "旅游及景区",
+      "航空机场",
+      "航运港口",
+      "公用事业/电力"
+    ],
+    "weak": [
+      "机器人",
+      "房屋建设/房地产",
+      "元件",
+      "电子化学品",
+      "通信设备/CPO"
+    ],
+    "continuity": "海南与旅游为当日事件催化新主线；前一日通信/消费电子强线在今日分化，汇源通信、国光电器仍保留高度但板块整体转弱。"
+  },
+  "announcement_risk": {
+    "002045": {
+      "name": "国光电器",
+      "close": 13.46,
+      "fact": "公司公告称AI智能硬件业务仍处发展初期，2026年前三季度相关收入占比较小；前三季度营业收入54.29亿元、同比下降13.56%，归母净利润亏损1.63亿元。"
+    },
+    "000586": {
+      "name": "汇源通信",
+      "close": 12.39,
+      "fact": "公司公告确认12月16日至17日连续两日收盘涨幅偏离值累计超过20%，构成股票交易异常波动；未据此推断后续上涨。"
+    }
+  },
+  "source_attempts": {
+    "baostock": {
+      "attempts": 1,
+      "status": "login_failed",
+      "error_code": "10002007",
+      "error": "网络接收错误"
+    },
+    "sina_full_snapshot": {
+      "status": "blocked",
+      "detail": "5227-code bounded batch collector produced no validated file within the bounded wait and was stopped"
+    },
+    "production_data_status": {
+      "attempts": 3,
+      "status": "api_payload_not_ok"
+    },
+    "public_close_sources": {
+      "status": "verified",
+      "urls": [
+        "https://fund.eastmoney.com/a/202612183958975757.html",
+        "https://www.chinanews.com/cj/2026/12-18/10750997.shtml",
+        "https://api3.cls.cn/share/article/2565971?app=&os=web&sv=861",
+        "https://m.thepaper.cn/newsDetail_forward_34731018",
+        "https://www.stcn.com/quotes/index/sh000001.html",
+        "https://www.cninfo.com.cn/new/commonUrl?location=relation&url=disclosure%2Flist%2Fnotice",
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10001447&gather=1&id=12769122",
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10000923&gather=1&id=12768075"
+      ]
+    }
+  },
+  "historical_backlog": {
+    "original_report": "market-review-20261217-full-daily-v1",
+    "validation_day": "2026-12-18",
+    "result": "down_scenario_triggered",
+    "facts": "创业板2338.39低于预注册2361.05；全市场下跌>3700、上涨>1600，弱势比超过1.4；成交1.3466万亿元未放大。"
+  },
+  "limitations": [
+    "没有取得同日5218/5227沪深逐股冻结OHLCV，因此不写精确沪深上涨/下跌/平盘家数。",
+    "跌停精确收盘口径在公开来源间冲突，本报告不选取某一非官方数字冒充确定事实。",
+    "财联社涨停/炸板/晋级口径明确排除ST与退市股，不与含ST口径混算。"
+  ],
+  "research_rule_version": "market_review_close_v10_public_close_crosscheck_explicit_breadth_gap",
+  "sources": [
+    "https://fund.eastmoney.com/a/202612183958975757.html",
+    "https://www.chinanews.com/cj/2026/12-18/10750997.shtml",
+    "https://api3.cls.cn/share/article/2565971?app=&os=web&sv=861",
+    "https://m.thepaper.cn/newsDetail_forward_34731018",
+    "https://www.stcn.com/quotes/index/sh000001.html",
+    "https://www.cninfo.com.cn/new/commonUrl?location=relation&url=disclosure%2Flist%2Fnotice",
+    "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10001447&gather=1&id=12769122",
+    "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10000923&gather=1&id=12768075"
+  ]
+}
