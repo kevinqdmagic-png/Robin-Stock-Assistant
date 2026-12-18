@@ -20028,6 +20028,66 @@
       "analysis_completed": false,
       "eligible_for_integrated_research": false,
       "reason_code": "not_a_verified_trading_session"
+    },
+    {
+      "id": "market-review-20261218-full-daily-v1-receipt",
+      "run_id": "market-review-20261218-full-daily-v1",
+      "task_id": "market_review",
+      "date": "2026-12-18",
+      "trigger": "scheduled",
+      "started_at": "2026-12-18T16:47:04+08:00",
+      "completed_at": "2026-12-18T16:47:04+08:00",
+      "recorded_at": "2026-12-18T16:47:04+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "summary": "上证+0.10%、深成指-0.84%、创业板-1.19%；沪深成交1.3466万亿元；50股涨停、17股封板未遂、晋级率25%。",
+      "report_ids": [
+        "market-review-20261218-full-daily-v1"
+      ],
+      "recommendation_ids": [],
+      "execution_claim": "complete_research",
+      "sources": [
+        "docs/research/market-review-20261218-evidence.json",
+        "https://fund.eastmoney.com/a/202612183958975757.html",
+        "https://www.chinanews.com/cj/2026/12-18/10750997.shtml",
+        "https://api3.cls.cn/share/article/2565971?app=&os=web&sv=861",
+        "https://m.thepaper.cn/newsDetail_forward_34731018",
+        "https://www.stcn.com/quotes/index/sh000001.html",
+        "https://www.cninfo.com.cn/new/commonUrl?location=relation&url=disclosure%2Flist%2Fnotice",
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10001447&gather=1&id=12769122",
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10000923&gather=1&id=12768075"
+      ]
+    },
+    {
+      "id": "market-review-20261217-scenario-validation-20261218-v1-receipt",
+      "run_id": "market-review-20261217-scenario-validation-20261218-v1",
+      "task_id": "market_review",
+      "date": "2026-12-17",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-18T16:47:04+08:00",
+      "completed_at": "2026-12-18T16:47:04+08:00",
+      "recorded_at": "2026-12-18T16:47:04+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "以12月18日实际收盘验证12月17日预注册情景：创业板跌破阈值且宽度显著转弱。",
+      "report_ids": [
+        "market-review-20261217-scenario-validation-20261218-v1"
+      ],
+      "recommendation_ids": [],
+      "execution_claim": "historical_validation_completed",
+      "sources": [
+        "docs/research/market-review-20261218-evidence.json",
+        "https://fund.eastmoney.com/a/202612183958975757.html",
+        "https://www.chinanews.com/cj/2026/12-18/10750997.shtml",
+        "https://api3.cls.cn/share/article/2565971?app=&os=web&sv=861",
+        "https://m.thepaper.cn/newsDetail_forward_34731018",
+        "https://www.stcn.com/quotes/index/sh000001.html",
+        "https://www.cninfo.com.cn/new/commonUrl?location=relation&url=disclosure%2Flist%2Fnotice",
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10001447&gather=1&id=12769122",
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10000923&gather=1&id=12768075"
+      ]
     }
   ]
 }
