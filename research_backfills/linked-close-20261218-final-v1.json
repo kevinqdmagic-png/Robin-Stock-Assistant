@@ -1,0 +1,373 @@
+{
+  "research": [
+    {
+      "id": "close-review-20261218-combined-v1",
+      "date": "2026-12-18",
+      "market_date": "2026-12-18",
+      "task_id": "combined_pair",
+      "track": "market_review",
+      "run_id": "close-review-20261218-combined-v1-run",
+      "title": "12月18日最终综合观察双标｜甬金、邵阳；正式0与五维实证",
+      "summary": "四项完整前置与独立打板先归档后综合；甬金/邵阳仅观察，纳入V2、分时段、固定退出、持续性及资金结构，正式0。",
+      "body": "研究交易日：2026-12-18｜发布时间：北京时间 2026-12-19 06:22（UTC+8）\n\n## **甬金股份（603995）**\n\n资格：**最终综合观察双标；完整比较后的研究观察，非正式买点**。参考22.65元，12月18日15:00北京时间未复权收盘。D日09:45—10:30或14:00—14:35，先观察22.10—22.40缩量承接，再回收22.75且同业同步；高开超过3%不追。跌破22.10不能回收、量增价弱或特钢同伴背离放弃；T日结构低点21.06不被短期观察位替代。风险：日涨7.24%、较前日冻结MA20乖离13.75%、越前20日高6.29%，未过原盘中防追高V2部分门槛；分钟累计量较日线少2500股，仅核验价格承接。前三季扣非5.031亿元+14.46%，CFO3.228亿元同比-28.41%，不是现金流同步加速。D买入最早12月22日退出，当日不能止损卖出。\n\n## **邵阳液压（301079）**\n\n资格：**最终综合观察双标；完整比较后的研究观察，非正式买点**。参考27.94元，12月18日15:00北京时间未复权收盘。D日09:45—10:30或14:00—14:35，观察27.00—27.40缩量承接后再回收28.31，机械方向同步为必要待证条件；高开超过3%不追。跌破27.00不能回收、冲高量价背离或机械板块负反馈扩大放弃；T日结构低26.07保留。风险：Q3单季归母亏54.36万元、扣非亏172.64万元，前三季CFO-1207.87万元；重组尚有注册/实施不确定，11月23日一致行动人因信息披露配合问题被出具警示函。T18股东会仅延长原重组授权，不能当作并购已完成。D买入最早12月22日退出。\n\n\n### 综合资格、输入与实际冻结\n\n实际冻结：2026-12-19T06:22:19+08:00。四份同T完整前置已经归档，独立打板先进入main 494fef9a045b4c939cda85ecc7184f7c117e4dc0 后，才形成本轮最终综合比较。正式买点0只、实际成交0；最终综合观察双标只表示本轮完整研究后的相对观察，不代表防追高V2原时点信号或获准买入。独立打板仍partial，缺前日实际冻结策略分母及D微观证据。\n\n|输入报告ID|状态|原完成时间（UTC+8）|\n|---|---|---|\n|close-review-20261218-market-v1|completed|2026-12-19T04:18:12+08:00|\n|close-review-20261218-volume-v1|completed|2026-12-19T04:18:12+08:00|\n|close-review-20261218-low-v1|completed|2026-12-19T04:18:12+08:00|\n|close-review-20261218-lhb-v1|completed|2026-12-19T04:18:12+08:00|\n|close-review-20261218-limitup-v1|partial|2026-12-19T04:18:12+08:00|\n|learning-review-20261218-full-v1|completed|2026-12-19T03:02:35+08:00|\n|weekly-review-20261207-20261211-v1|completed|2026-12-13T03:07:40+08:00|\n\n本轮原始数据为沪深5218/5227，主备OHLCV共同5218只逐项吻合，金额最大差0.5元；120只独立广池150日日线全部取得，28只深池及41只补充对象原始五分钟全部48根。41只价格OHLC吻合，32只量也吻合，9只量差保留。完整URLs、UTC取证时刻、哈希、源错误/恢复和矩阵在 close-review-20261218-market-v1.evidence_archive，未复权、量为股、金额为元，仅沪深排除北交所，本轮没有再登录BaoStock。\n\n### 至少三只备选与失败反例的最终比较\n\n|对象|同T证据|排名理由或未入选原因|\n|---|---|---|\n|甬金603995|22.65，+7.24%，RV20 2.69，CLV0.946，120日位置44.4%，突破20高并站回MA60|同线备选内主营盈利/扣非增长原文较明确；CFO为正但下降，已扩张，须等回踩。分钟量差2500股不补齐。相对观察胜出，非V2通过|\n|邵阳301079|27.94，+6.60%，RV20 1.43，CLV0.839，位置31.8%，48根OHLCV一致|较前日MA20乖离4.48%、前10日-8.23%，过热程度低于九安/甬金；重组、治理警示和现金流风险使正式0，只研究事件与修复|\n|兆新002256|2.44，+7.02%，RV20 4.23，CLV0.682，位置10.5%|CLV仅刚过0.68线，前三季归母亏1426.79万元、扣非亏4569.998万元，未越20高2.56；不因低价高量称建仓完毕|\n|海德000567|4.23，+4.96%，RV20 2.88，CLV0.680，位置11.9%|前三季盈利3.602亿元但单季亏9.863亿元，CFO同比-97.66%；资产重估/非线性业绩风险压低排名|\n|九安002432|63.50，+4.96%，RV20 2.43，CLV0.859，位置44.2%|前日MA20乖离24.19%、此前10日涨22.99%；63.833亿元投资相关收益按经常性列示，营收-24.67%、CFO-1.642亿元。不能将扣非增长当医疗主业爆发|\n|海峡002320|5.69首板，位置25.5%、RV20 3.38、换手2.30%|涨10.06%超综合原+8%相对观察线，交独立打板单列。12月19日补贴不是新增主营订单|\n|欣龙000955|3.40首板，位置24.9%、RV20 4.58、换手9.75%|涨10.03%超原线，亏损及控股股东冻结解除未证；基金款已收回、诉讼二审驳回的旧事项不重复扣错分|\n|汇源000586/国光002045|T最高三板，汇源换手24.96%，通信设备-1.75%|D四板超低位首二板范围，高位抱团/板块背离风险，不以高度晋级|\n|荣联002642|单日净买1.8219亿元，机构/股通正向|前期连续下跌后的反抽，净买不能确认趋势反转|\n|惠威002888/世纪鼎利300050|CLV0.098/0.038，高量冲高回落|保留失败组，不因涨幅或量比高放弃原收盘位置要求|\n\n甬金胜出在于同一原量价线内的强收盘、平台突破、MA60回收与主业扣非增长，优于把投资/估值收益增长直接视为经营爆发的对手；但它的追高维度明确不通过，观察须等待回踩。邵阳胜出在于较低位置和前期涨幅、更小乖离、分钟价量完整；它的单季亏损、CFO负、重组注册/实施不确定与一致行动人警示并未被豁免。12月18日股东会延长重组授权不能当并购已经完成。两只均可在D无触发，研究排序不是收益保证。\n\n### 持续改进的五项独立实证\n\n**防追高V2对旧动量。** 使用截至12月17日的完整历史特征与T收盘另作风险研究，不重建09:50/14:40信号。甬金较前日MA20乖离13.75%、越前20高6.29%，超过普通股原12%/3%限制，T涨7.24%也超原5.5%；九安乖离24.19%、前10日涨22.99%，同样降级。邵阳乖离4.48%、前10日-8.23%只影响相对排序，没有原时点量比/盘口、匹配样本、样本外与可成交证据仍不晋级。不调整模型权重。\n\n**09:50与14:40分层。** 同T学习早盘V2 T+1 N44/23日期：正比例34.091%、均值-1.619%、中位-1.439%、最差-17.719%；旧动量N63/32为30.159%/-2.054%/-2.999%/-31.567%。尾盘V2 N52/26为40.385%/-1.061%/-0.782%/-10.173%，旧动量N59/32为38.983%/+0.294%/-1.423%/-10.429%。上涨比例、均值、中位排名不一致，证券/日期未充分匹配，不称因果优势。周总结T+10极端赢家抬升均值的反例继续约束。\n\n**可核验的次日退出时段。** 从12月17日实际冻结8条报价补取18日48根分钟；6条价量全吻合，2条仅价格吻合且量差，保留并从严格组排除。统一列09:45/10:00/10:30/14:00/14:40/15:00六个时点，不逐股挑历史最优。有效6条09:45均值-1.285%、收盘-5.312%，仅1个信号日；早盘V2/对照N各1，尾盘N各2，不能由小样本认定最优退出时段。无实际成交、费用、滑点及可退出证据，不是净收益。全部8条原价及分钟在同T证据包，随后另追加历史审计报告。\n\n**低位放量持续性。** 12月16日原冻结5只全量补17/18两期：T+1正1/5、均值-1.224%、中位-2.794%；T+2正2/5、均值-0.254%、中位-3.704%、最差-9.456%。电科芯片+13.735%抬升均值，兆龙量缩至锚点55.4%并跌9.456%；首次放量不能普遍确认后续持续。旧样本112锚点全部续跟，31高于原价、46破原失效线，原资格和失败全保留。\n\n**机构/营业部/股通结构。** 本轮74普通事件双侧原文+3严重异常分类全部核验。荣联机构/股通正向但属反抽，海能达多日总净买而机构净卖，北特单日机构净卖伴跌停。三日不当单日、同原因内容不重加；严重异常自然人父子分类不相加、“机构”不当“机构专用”。甬金、邵阳未上榜，字段为不适用，不作为0流入或隐形机构支持。券商营业部不确认最终账户或“游资”身份。\n\n新增实质证据为固定六时点原始分钟、5只低位两期量价持续性、主板严重异常Z6分类以及77事件原文交叉。其研究意义是压低只凭大增扣非、净买或单日涨幅形成的排名信心，维持真实观察并阻止正式晋级。\n\n### T+1与尚缺证据\n\n观察日12月21日，若当天真实买入，最早12月22日卖出。高开超过3%不追；平开等前述缩量回踩和关键位回收；弱开失效位不能回收放弃新增观察。已持仓者到22日按真实强开/平开/弱开及原失效条件处置；跌停/停牌、排队均可能不能退出，21日炸板不能T+0卖出。\n\n四项完整研究与最终综合观察比较已完成。独立打板仍缺前日真实策略冻结分母；20日高度已有一个独立公开源20/20，尚缺逐日第二源交叉；9只分钟量差、D真实盘口/成交/退出、共同锚点匹配及样本外验证保留。研究、归档、部署、正文/回执读回和正式交易资格分别验收，本文本不自称APP同步。\n",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "report_type": "full_daily_research",
+      "published_at": "2026-12-19T06:22:19+08:00",
+      "recorded_at": "2026-12-19T06:22:19+08:00",
+      "actual_frozen_at": "2026-12-19T06:22:19+08:00",
+      "market_data_cutoff_at": "2026-12-18T15:00:00+08:00",
+      "data_cutoff_at": "2026-12-19T06:22:19+08:00",
+      "sources": [
+        "backend/data/baostock/2026-12-18.json",
+        "backend/data/sina_daily_full/2026-12-18.json",
+        "backend/data/baostock/2026-12-17.json",
+        "backend/data/learning_review_evidence/2026-12-18.json",
+        "backend/data/weekly_review_evidence/2026-12-11-v1.json",
+        "https://query.sse.com.cn/infodisplay/showTradePublicFile.do?isPagination=false&dateTx=2026-12-18",
+        "https://query.sse.com.cn/marketdata/tradedata/queryKCBTradeInfo.do?tradeDate=20261218",
+        "https://www.szse.cn/api/report/ShowReport/data?SHOWTYPE=JSON&CATALOGID=1842_xxpl&txtStart=2026-12-18&txtEnd=2026-12-18&tab1PAGENO=1",
+        "https://query.sse.com.cn/marketdata/tradedata/queryTradeOpenInfo.do?tradeDate=20261218&secCode=603778&refType=Z6&Token=QUERY&orderB=desc&orderS=desc",
+        "https://api3.cls.cn/share/article/2565971?app=&os=web&sv=861",
+        "https://static.cninfo.com.cn/finalpage/2026-10-23/1225615853.PDF",
+        "https://static.cninfo.com.cn/finalpage/2026-10-23/1225615443.PDF",
+        "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645012.PDF"
+      ],
+      "input_reports": [
+        {
+          "id": "close-review-20261218-market-v1",
+          "task_id": "market_review",
+          "date": "2026-12-18",
+          "status": "completed",
+          "completed_at": "2026-12-19T04:18:12+08:00",
+          "archive_main_sha": "494fef9a045b4c939cda85ecc7184f7c117e4dc0"
+        },
+        {
+          "id": "close-review-20261218-volume-v1",
+          "task_id": "volume_price",
+          "date": "2026-12-18",
+          "status": "completed",
+          "completed_at": "2026-12-19T04:18:12+08:00",
+          "archive_main_sha": "494fef9a045b4c939cda85ecc7184f7c117e4dc0"
+        },
+        {
+          "id": "close-review-20261218-low-v1",
+          "task_id": "low_position",
+          "date": "2026-12-18",
+          "status": "completed",
+          "completed_at": "2026-12-19T04:18:12+08:00",
+          "archive_main_sha": "494fef9a045b4c939cda85ecc7184f7c117e4dc0"
+        },
+        {
+          "id": "close-review-20261218-lhb-v1",
+          "task_id": "dragon_tiger",
+          "date": "2026-12-18",
+          "status": "completed",
+          "completed_at": "2026-12-19T04:18:12+08:00",
+          "archive_main_sha": "494fef9a045b4c939cda85ecc7184f7c117e4dc0"
+        },
+        {
+          "id": "close-review-20261218-limitup-v1",
+          "task_id": "limitup_single",
+          "date": "2026-12-18",
+          "status": "partial",
+          "completed_at": "2026-12-19T04:18:12+08:00",
+          "archive_main_sha": "494fef9a045b4c939cda85ecc7184f7c117e4dc0"
+        },
+        {
+          "id": "learning-review-20261218-full-v1",
+          "task_id": "learning_review",
+          "date": "2026-12-18",
+          "status": "completed",
+          "completed_at": "2026-12-19T03:02:35+08:00"
+        },
+        {
+          "id": "weekly-review-20261207-20261211-v1",
+          "task_id": "weekly_review",
+          "date": "2026-12-11",
+          "status": "completed",
+          "completed_at": "2026-12-13T03:07:40+08:00"
+        }
+      ],
+      "input_archive_main_sha": "494fef9a045b4c939cda85ecc7184f7c117e4dc0",
+      "prerequisite_report_ids": [
+        "close-review-20261218-market-v1",
+        "close-review-20261218-volume-v1",
+        "close-review-20261218-low-v1",
+        "close-review-20261218-lhb-v1"
+      ],
+      "independent_limitup_report_id": "close-review-20261218-limitup-v1",
+      "comparison_codes": [
+        "603995",
+        "301079",
+        "002256",
+        "000567",
+        "002432",
+        "002320",
+        "000955",
+        "002642",
+        "000586",
+        "002045",
+        "002888",
+        "300050"
+      ],
+      "research_shadow_candidates": [
+        {
+          "code": "603995",
+          "name": "甬金股份",
+          "reference_price": 22.65,
+          "reference_as_of": "2026-12-18T15:00:00+08:00",
+          "formal_buy_signal": false,
+          "buy_order_allowed": false
+        },
+        {
+          "code": "301079",
+          "name": "邵阳液压",
+          "reference_price": 27.94,
+          "reference_as_of": "2026-12-18T15:00:00+08:00",
+          "formal_buy_signal": false,
+          "buy_order_allowed": false
+        }
+      ],
+      "recommendation_ids": [],
+      "formal_candidate_count": 0,
+      "formal_buy_signal_count": 0,
+      "verified_fill_count": 0,
+      "buy_order_allowed": false,
+      "trade_executed": false,
+      "planned_entry_date": "2026-12-21",
+      "earliest_legal_exit_date_if_bought": "2026-12-22",
+      "research_rule_version": "original_rules_preserved_20261218_five_dimensions",
+      "automatic_weight_updates": false,
+      "evidence_report_id": "close-review-20261218-market-v1"
+    },
+    {
+      "id": "close-review-20261217-fixed-exits-20261218-v1",
+      "date": "2026-12-17",
+      "market_date": "2026-12-17",
+      "task_id": "learning_review",
+      "track": "market_review",
+      "run_id": "close-review-20261217-fixed-exits-20261218-v1-run",
+      "title": "12月17日历史补证｜8冻结样本次日六时点退出观察",
+      "summary": "新增8条48根原始分钟，6条价量全核验、2条量差排除；固定六时点及早/尾盘分层，不推断最优退出或成交。",
+      "body": "研究交易日：2026-12-17｜发布时间：北京时间 2026-12-19 06:22（UTC+8）\n  \n这是12月17日原冻结报价→12月18日六个固定退出价点的历史探索补证，不是新候选或实际卖出记录。若17日当时真实买入，最早18日可退出；没有订单/成交证据，不能追认成交。统一比较09:45/10:00/10:30/14:00/14:40/15:00，不逐股挑选历史最优价。\n\n|原时段/组别|代码|原报价|09:45%|10:00%|10:30%|14:00%|14:40%|15:00%|核验|\n|---|---|---|---|---|---|---|---|---|---|\n|early_pair/momentum_control|603893|240.01|1.367|0.450|2.004|-1.479|-2.933|-2.071|量差排除|\n|early_pair/momentum_control|300493|12.62|-1.426|-1.743|-1.109|-3.962|-4.517|-4.279|OHLCV全吻合|\n|early_pair/low_chase|603986|228.34|-0.101|-0.201|-0.499|-1.550|-1.870|-1.410|量差排除|\n|early_pair/low_chase|301486|138.87|-0.605|-0.065|-2.319|-5.271|-5.977|-5.710|OHLCV全吻合|\n|late_pair/momentum_control|300903|70.4|-3.196|-1.889|-2.841|-7.017|-6.932|-5.653|OHLCV全吻合|\n|late_pair/momentum_control|300369|15.07|-1.062|-0.597|-3.451|-5.640|-6.038|-5.707|OHLCV全吻合|\n|late_pair/low_chase|301008|32.33|0.093|-1.144|-1.052|-6.248|-6.062|-6.124|OHLCV全吻合|\n|late_pair/low_chase|300466|7.28|-1.511|-0.687|-1.511|-4.121|-4.258|-4.396|OHLCV全吻合|\n\n8条全部保留，严格OHLCV组6条、独立信号日1个。瑞芯微603893、兆易603986价格OHLC一致，但分钟量分别少16600/47200股，原因未核实，排除出严格组，不补量。完整价点和48根原始分钟、原报价ID/时间在 close-review-20261218-market-v1.evidence_archive。\n\n严格6条09:45正价格比例1/6、均值-1.285%；收盘正0/6、均值-5.312%、最差-6.124%。分层早盘V2/旧动量有效N各1，尾盘各2；尾盘V2 09:45均值-0.709%、收盘-5.260%，旧动量为-2.129%/-5.680%。它们不是相同证券的成交对照，不能推断因果优势或最优退出时段。\n\n本轮增加了同T学习原收盘复核以外的固定时段证据，保留负样本、缺失和不可成交；前瞻预注册沿用六时点、两时段、两版本，至少跨20个独立信号日并记录真实限价/停牌/成交与费用后再评价。没有匹配样本、样本外和实际可成交证据不晋级，不自动卖出、调权或交易；真实胜率/净收益N/A。",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "report_type": "historical_followup",
+      "published_at": "2026-12-19T06:22:19+08:00",
+      "recorded_at": "2026-12-19T06:22:19+08:00",
+      "target_date": "2026-12-18",
+      "market_data_cutoff_at": "2026-12-18T15:00:00+08:00",
+      "sources": [
+        "close-review-20261218-market-v1.evidence_archive",
+        "learning-review-20261218-full-v1",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-performance?slot=early_pair",
+        "https://robin-stock-api-production.up.railway.app/api/intraday-performance?slot=late_pair"
+      ],
+      "evidence_report_id": "close-review-20261218-market-v1",
+      "fixed_exit_points": [
+        "09:45",
+        "10:00",
+        "10:30",
+        "14:00",
+        "14:40",
+        "15:00"
+      ],
+      "observations": [
+        {
+          "slot": "early_pair",
+          "cohort": "momentum_control",
+          "code": "603893",
+          "signal_quote": 240.01,
+          "target_date": "2026-12-18",
+          "fixed_point_price_changes_pct": [
+            1.367,
+            0.45,
+            2.004,
+            -1.479,
+            -2.933,
+            -2.071
+          ],
+          "strict_ohlcv_match": false,
+          "minute_volume_shortfall_shares": 16600,
+          "executed_trade": false
+        },
+        {
+          "slot": "early_pair",
+          "cohort": "momentum_control",
+          "code": "300493",
+          "signal_quote": 12.62,
+          "target_date": "2026-12-18",
+          "fixed_point_price_changes_pct": [
+            -1.426,
+            -1.743,
+            -1.109,
+            -3.962,
+            -4.517,
+            -4.279
+          ],
+          "strict_ohlcv_match": true,
+          "minute_volume_shortfall_shares": 0,
+          "executed_trade": false
+        },
+        {
+          "slot": "early_pair",
+          "cohort": "low_chase",
+          "code": "603986",
+          "signal_quote": 228.34,
+          "target_date": "2026-12-18",
+          "fixed_point_price_changes_pct": [
+            -0.101,
+            -0.201,
+            -0.499,
+            -1.55,
+            -1.87,
+            -1.41
+          ],
+          "strict_ohlcv_match": false,
+          "minute_volume_shortfall_shares": 47200,
+          "executed_trade": false
+        },
+        {
+          "slot": "early_pair",
+          "cohort": "low_chase",
+          "code": "301486",
+          "signal_quote": 138.87,
+          "target_date": "2026-12-18",
+          "fixed_point_price_changes_pct": [
+            -0.605,
+            -0.065,
+            -2.319,
+            -5.271,
+            -5.977,
+            -5.71
+          ],
+          "strict_ohlcv_match": true,
+          "minute_volume_shortfall_shares": 0,
+          "executed_trade": false
+        },
+        {
+          "slot": "late_pair",
+          "cohort": "momentum_control",
+          "code": "300903",
+          "signal_quote": 70.4,
+          "target_date": "2026-12-18",
+          "fixed_point_price_changes_pct": [
+            -3.196,
+            -1.889,
+            -2.841,
+            -7.017,
+            -6.932,
+            -5.653
+          ],
+          "strict_ohlcv_match": true,
+          "minute_volume_shortfall_shares": 0,
+          "executed_trade": false
+        },
+        {
+          "slot": "late_pair",
+          "cohort": "momentum_control",
+          "code": "300369",
+          "signal_quote": 15.07,
+          "target_date": "2026-12-18",
+          "fixed_point_price_changes_pct": [
+            -1.062,
+            -0.597,
+            -3.451,
+            -5.64,
+            -6.038,
+            -5.707
+          ],
+          "strict_ohlcv_match": true,
+          "minute_volume_shortfall_shares": 0,
+          "executed_trade": false
+        },
+        {
+          "slot": "late_pair",
+          "cohort": "low_chase",
+          "code": "301008",
+          "signal_quote": 32.33,
+          "target_date": "2026-12-18",
+          "fixed_point_price_changes_pct": [
+            0.093,
+            -1.144,
+            -1.052,
+            -6.248,
+            -6.062,
+            -6.124
+          ],
+          "strict_ohlcv_match": true,
+          "minute_volume_shortfall_shares": 0,
+          "executed_trade": false
+        },
+        {
+          "slot": "late_pair",
+          "cohort": "low_chase",
+          "code": "300466",
+          "signal_quote": 7.28,
+          "target_date": "2026-12-18",
+          "fixed_point_price_changes_pct": [
+            -1.511,
+            -0.687,
+            -1.511,
+            -4.121,
+            -4.258,
+            -4.396
+          ],
+          "strict_ohlcv_match": true,
+          "minute_volume_shortfall_shares": 0,
+          "executed_trade": false
+        }
+      ],
+      "strict_ohlcv_eligible_n": 6,
+      "volume_conflict_excluded_n": 2,
+      "distinct_signal_dates": 1,
+      "actual_trade_win_rate_pct": null,
+      "actual_net_return_pct": null,
+      "automatic_weight_updates": false,
+      "buy_order_allowed": false,
+      "verified_fill_count": 0,
+      "recommendation_ids": []
+    }
+  ],
+  "task_runs": [
+    {
+      "id": "close-review-20261218-combined-v1-receipt",
+      "run_id": "close-review-20261218-combined-v1-run",
+      "task_id": "combined_pair",
+      "date": "2026-12-18",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-19T06:22:19+08:00",
+      "completed_at": "2026-12-19T06:22:19+08:00",
+      "recorded_at": "2026-12-19T06:22:19+08:00",
+      "status": "completed",
+      "summary": "四项完整前置与独立打板先归档后综合；甬金/邵阳仅观察，纳入V2、分时段、固定退出、持续性及资金结构，正式0。",
+      "report_ids": [
+        "close-review-20261218-combined-v1"
+      ],
+      "recommendation_ids": [],
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true
+    },
+    {
+      "id": "close-review-20261217-fixed-exits-20261218-v1-receipt",
+      "run_id": "close-review-20261217-fixed-exits-20261218-v1-run",
+      "task_id": "learning_review",
+      "date": "2026-12-17",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-19T06:22:19+08:00",
+      "completed_at": "2026-12-19T06:22:19+08:00",
+      "recorded_at": "2026-12-19T06:22:19+08:00",
+      "status": "completed",
+      "summary": "新增8条48根原始分钟，6条价量全核验、2条量差排除；固定六时点及早/尾盘分层，不推断最优退出或成交。",
+      "report_ids": [
+        "close-review-20261217-fixed-exits-20261218-v1"
+      ],
+      "recommendation_ids": [],
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false
+    }
+  ]
+}
