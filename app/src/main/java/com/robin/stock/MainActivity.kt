@@ -86,6 +86,9 @@ class MainActivity : AppCompatActivity() {
     private var stockReturnTab = 1
     private var researchSection = "daily"
     private var validationSection = "performance"
+    private val pageScrollMemory = PageScrollMemory()
+    private var scrollRestoreListener: View.OnLayoutChangeListener? = null
+    private var scrollRestoreTimeout: Runnable? = null
     private var pageGeneration = 0
     private var minuteGeneration = 0
     private var selectedCode = ""
@@ -226,6 +229,9 @@ class MainActivity : AppCompatActivity() {
         stockReturnTab = savedInstanceState?.getInt("stock_return", 1) ?: 1
         researchSection = savedInstanceState?.getString("research_section") ?: "daily"
         validationSection = savedInstanceState?.getString("validation_section") ?: "performance"
+        val scrollKeys = savedInstanceState?.getStringArrayList("scroll_keys").orEmpty()
+        val scrollValues = savedInstanceState?.getIntegerArrayList("scroll_values").orEmpty()
+        pageScrollMemory.restore(scrollKeys.zip(scrollValues).toMap())
         if (intent.getBooleanExtra("open_research", false)) {
             stockDetailOpen = false; researchSection = "daily"; showTab(2)
         } else showTab(savedInstanceState?.getInt("tab") ?: 0)
@@ -238,9 +244,13 @@ class MainActivity : AppCompatActivity() {
         }
     }
     override fun onSaveInstanceState(outState: Bundle) {
+        pageScrollMemory.rememberCurrent(scroller.scrollY)
+        val savedScroll = pageScrollMemory.snapshot()
         outState.putInt("tab", currentTab); outState.putString("code", selectedCode)
         outState.putBoolean("stock_detail", stockDetailOpen); outState.putInt("stock_return", stockReturnTab)
         outState.putString("research_section", researchSection); outState.putString("validation_section", validationSection)
+        outState.putStringArrayList("scroll_keys", ArrayList(savedScroll.keys))
+        outState.putIntegerArrayList("scroll_values", ArrayList(savedScroll.values))
         super.onSaveInstanceState(outState)
     }
     override fun onResume() {
@@ -449,6 +459,7 @@ class MainActivity : AppCompatActivity() {
         super.onPause()
     }
     override fun onDestroy() {
+        cancelScrollRestore()
         stopSignalFollowUp()
         stopEntryAlertPolling()
         stopHomeAutoRefresh()
@@ -464,6 +475,8 @@ class MainActivity : AppCompatActivity() {
         } else if (currentTab != 0) showTab(0) else super.onBackPressed()
     }
     private fun showTab(index: Int) {
+        pageScrollMemory.rememberCurrent(scroller.scrollY)
+        cancelScrollRestore()
         stopSignalFollowUp()
         stopHomeAutoRefresh()
         stopWatchlistFollowUp()
@@ -478,6 +491,7 @@ class MainActivity : AppCompatActivity() {
         overviewBox = null
         sectorBox = null
         currentTab = index; pageGeneration++; root.removeAllViews(); nav.removeAllViews(); scroller.scrollTo(0, 0)
+        val restoreScrollY = pageScrollMemory.activate(pageScrollKey(index))
         val tabs = listOf("首页", "自选", "研究", "验证")
         tabs.forEachIndexed { i, title ->
             val item = LinearLayout(this).apply {
@@ -501,6 +515,43 @@ class MainActivity : AppCompatActivity() {
             else -> "成功率与收益 · 学习记录 · 历史验证"
         }, 13f).apply { setPadding(0, 0, 0, dp(18)) })
         when (index) { 0 -> home(); 1 -> watchlist(); 2 -> if (stockDetailOpen) minuteCard() else research(); else -> validation() }
+        restoreScrollPosition(restoreScrollY)
+    }
+
+    private fun pageScrollKey(index: Int): String = when (index) {
+        0 -> "home"
+        1 -> "watchlist"
+        2 -> if (stockDetailOpen) "stock:$selectedCode" else "research:$researchSection"
+        else -> "validation:$validationSection"
+    }
+
+    private fun cancelScrollRestore() {
+        scrollRestoreListener?.let { root.removeOnLayoutChangeListener(it) }
+        scrollRestoreTimeout?.let { updateHandler.removeCallbacks(it) }
+        scrollRestoreListener = null
+        scrollRestoreTimeout = null
+    }
+
+    private fun restoreScrollPosition(targetY: Int) {
+        if (targetY <= 0) return
+        lateinit var listener: View.OnLayoutChangeListener
+        lateinit var timeout: Runnable
+        fun settle(force: Boolean) {
+            val maxScroll = (root.height - scroller.height).coerceAtLeast(0)
+            if (!force && maxScroll < targetY) return
+            scroller.scrollTo(0, targetY.coerceAtMost(maxScroll))
+            root.removeOnLayoutChangeListener(listener)
+            updateHandler.removeCallbacks(timeout)
+            if (scrollRestoreListener === listener) scrollRestoreListener = null
+            if (scrollRestoreTimeout === timeout) scrollRestoreTimeout = null
+        }
+        listener = View.OnLayoutChangeListener { _, _, _, _, _, _, _, _, _ -> settle(false) }
+        timeout = Runnable { settle(true) }
+        scrollRestoreListener = listener
+        scrollRestoreTimeout = timeout
+        root.addOnLayoutChangeListener(listener)
+        scroller.post { settle(false) }
+        updateHandler.postDelayed(timeout, 5_000L)
     }
 
     private fun requestAbsolute(url: String): JSONObject {
