@@ -109746,6 +109746,44 @@
       "buy_order_allowed": false,
       "verified_fill_count": 0,
       "recommendation_ids": []
+    },
+    {
+      "id": "apk-polish-20261219-reading-position-0818",
+      "date": "2026-12-19",
+      "market_date": "2026-12-18",
+      "published_at": "2026-12-19T17:01:03+08:00",
+      "recorded_at": "2026-12-19T17:01:03+08:00",
+      "task_id": "apk_polish",
+      "track": "app_development",
+      "run_id": "apk-polish-20261219T214858NZDT",
+      "report_type": "app_polish_release",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "title": "0.8.18周六打磨｜长报告跨栏目保留阅读位置",
+      "summary": "首页、自选、研究/验证各栏目及个股详情分别记住阅读位置；明暗主题导航、固定签名APK、精确SHA部署和生产读回通过。",
+      "body": "研究交易日：2026-12-18｜发布时间：北京时间 2026-12-19 17:01（UTC+8）\n\n本轮为奥克兰周六 APP 自主打磨，不生成休市日行情、盘中信号或新推荐；最近完整A股交易日仍为2026-12-18。\n\n### 实际改进\n\n此前切换首页、自选、研究、验证或研究/验证子栏目时，页面会强制回到顶部，核对长报告后返回容易丢失上下文。0.8.18为首页、自选、研究各栏目、验证各栏目和每只个股详情分别保存本次会话的滚动位置；切回时等待异步内容布局达到原位置后恢复。屏幕旋转或系统重建Activity时也恢复当前会话的位置，负偏移归零，内容缩短时限制在可滚动范围内。\n\n四底栏仍为首页／自选／研究／验证；个股分钟图仍从自选、候选和报告内股票进入。系统明暗主题、离线缓存、本机自选、研究档案、推荐资格、正式风控与不自动交易约束均未改变。\n\n### 测试、版本和签名\n\n版本从0.8.17（versionCode 36）递增为0.8.18（versionCode 37）。新增页面位置记忆单元测试，连同原有单测和debug编译通过；Android API 29模拟器在明亮和暗夜模式下完成研究/验证导航检查。固定签名release构建、钉住证书检查和GitHub Release发布均成功。正式APK文件Robin-Stock-Assistant-0.8.18.apk，大小3130759字节，SHA-256 3d5fa205dadab9747d9f9c5993f7c41eebb4dd9fdb15c159a25a7b7ede28482e；证书SHA-256 0f412fac6317a74fcb1022a6fe4354127d7aa416b82300b50503e33bc02547ff，与仓库固定基线一致。Release标签v0.8.18精确指向a2a96cfc9e413a32a9fbb7a791187d99c8b65efa。\n\n### 发布和生产读回\n\n代码提交a2a96cfc9e413a32a9fbb7a791187d99c8b65efa经Research correctness的T+1、未来数据、价格限制、冻结历史、容器及打包档案校验通过。Railway部署aa09adc0-6138-47c0-8cb4-1ffacc1e3bdc终态SUCCESS，生产/health回读build_commit为同一SHA；/api/tasks和2026-12-18 market_review完整正文均HTTP 200可读。生产市场缓存当时标记partial、sina_partial、100只，未把该局部实时缓存称为全市场；这不影响已归档的12月18日完整收盘研究。\n\n### 更新方式和边界\n\n已安装固定签名0.8.17的手机可在首页点击“检查更新”，应用读取GitHub latest release并校验资产SHA-256后调起Android系统覆盖安装；不要卸载，以保留本机自选。未连接Robin实体手机，因此不能声称已经在真机完成点击安装或实际滚动手感验收；模拟器导航和正式安装包链路已验证。",
+      "sources": [
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/commit/a2a96cfc9e413a32a9fbb7a791187d99c8b65efa",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/50467585642",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/50467585619",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/releases/tag/v0.8.18",
+        "https://robin-stock-api-production.up.railway.app/health",
+        "https://robin-stock-api-production.up.railway.app/api/tasks",
+        "https://robin-stock-api-production.up.railway.app/api/research?task=market_review&date=2026-12-18"
+      ],
+      "app_version": "0.8.18",
+      "version_code": 37,
+      "code_commit": "a2a96cfc9e413a32a9fbb7a791187d99c8b65efa",
+      "android_run_id": 50467585642,
+      "research_run_id": 50467585619,
+      "railway_deployment_id": "aa09adc0-6138-47c0-8cb4-1ffacc1e3bdc",
+      "release_asset_sha256": "3d5fa205dadab9747d9f9c5993f7c41eebb4dd9fdb15c159a25a7b7ede28482e",
+      "release_asset_size_bytes": 3130759,
+      "release_certificate_sha256": "0f412fac6317a74fcb1022a6fe4354127d7aa416b82300b50503e33bc02547ff",
+      "secure_release_published": true,
+      "handset_verified": false,
+      "recommendation_ids": []
     }
   ]
 }

@@ -20580,6 +20580,30 @@
       "recommendation_ids": [],
       "analysis_completed": true,
       "eligible_for_integrated_research": false
+    },
+    {
+      "id": "apk-polish-20261219T214858NZDT-completed",
+      "run_id": "apk-polish-20261219T214858NZDT",
+      "task_id": "apk_polish",
+      "date": "2026-12-19",
+      "trigger": "scheduled",
+      "started_at": "2026-12-19T16:48:58+08:00",
+      "completed_at": "2026-12-19T17:01:03+08:00",
+      "recorded_at": "2026-12-19T17:01:03+08:00",
+      "status": "completed",
+      "summary": "0.8.18完成跨栏目阅读位置恢复；单测、明暗模拟器、固定签名APK、精确SHA部署和生产读回通过，实体手机安装未验证。",
+      "report_ids": [
+        "apk-polish-20261219-reading-position-0818"
+      ],
+      "recommendation_ids": [],
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "sources": [
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/commit/a2a96cfc9e413a32a9fbb7a791187d99c8b65efa",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/50467585642",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/releases/tag/v0.8.18",
+        "https://robin-stock-api-production.up.railway.app/health"
+      ]
     }
   ]
 }
