@@ -20604,6 +20604,44 @@
         "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/releases/tag/v0.8.18",
         "https://robin-stock-api-production.up.railway.app/health"
       ]
+    },
+    {
+      "id": "weekly-review-20261214-20261218-v1-receipt",
+      "run_id": "weekly-review-20261214-20261218-v1",
+      "task_id": "weekly_review",
+      "date": "2026-12-18",
+      "trigger": "scheduled",
+      "started_at": "2026-12-20T03:12:56+08:00",
+      "completed_at": "2026-12-20T03:12:56+08:00",
+      "recorded_at": "2026-12-20T03:12:56+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "五日沪深核验；早尾盘V2与旧动量排序冲突，17个学习事件长周期尾部偏弱；新增41个合格低位旧事件30日成熟反例。",
+      "report_ids": [
+        "weekly-review-20261214-20261218-v1"
+      ],
+      "recommendation_ids": [],
+      "research_coverage": "full_weekly_review"
+    },
+    {
+      "id": "learning-review-20261102-low-position-30d-recovery-v1-receipt",
+      "run_id": "learning-review-20261102-low-position-30d-recovery-v1",
+      "task_id": "learning_review",
+      "date": "2026-11-02",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-20T03:12:56+08:00",
+      "completed_at": "2026-12-20T03:12:56+08:00",
+      "recorded_at": "2026-12-20T03:12:56+08:00",
+      "status": "partial",
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "summary": "原52事件/51证券全部取得12月18日收盘；合格41事件/12日，上涨31.707%、中位-10.293%，31个曾失效，原日仍partial。",
+      "report_ids": [
+        "learning-review-20261102-low-position-30d-recovery-v1"
+      ],
+      "recommendation_ids": [],
+      "research_coverage": "historical_low_position_30d_advance_partial"
     }
   ]
 }
