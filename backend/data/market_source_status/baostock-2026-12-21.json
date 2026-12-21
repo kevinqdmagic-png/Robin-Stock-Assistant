@@ -1,1 +1,1 @@
-{"provider": "baostock", "trade_date": "2026-12-21", "attempted_at": "2026-12-21T08:50:06.801480+00:00", "ok": false, "status": "collection_failed", "reason": "ModuleNotFoundError:No module named 'baostock'"}
+{"provider": "baostock", "trade_date": "2026-12-21", "attempted_at": "2026-12-21T19:43:57.192066+00:00", "ok": true, "status": "verified", "coverage": {"checked": 5227, "verified": 5215, "errors": 12, "coverage_ratio": 0.997704}}
