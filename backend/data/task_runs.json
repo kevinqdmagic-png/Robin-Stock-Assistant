@@ -20721,6 +20721,25 @@
         "https://kanpanbao.vip/review/20261221",
         "https://www.cninfo.com.cn/new/disclosure/stock?orgId=gssz0002045&stockCode=002045"
       ]
+    },
+    {
+      "id": "late_pair-20261222-gh-50842352405",
+      "run_id": "github-actions-50842352405",
+      "task_id": "late_pair",
+      "date": "2026-12-22",
+      "trigger": "scheduled",
+      "started_at": "2026-12-22T00:09:42.258802+08:00",
+      "recorded_at": "2026-12-22T00:09:42.452004+08:00",
+      "status": "waiting",
+      "summary": "GitHub调度检查：非已核验的交易时段，未运行选股；实际检查北京时间 00:09:42。",
+      "report_ids": [],
+      "recommendation_ids": [],
+      "sources": [
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/50842352405"
+      ],
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "reason_code": "not_a_verified_trading_session"
     }
   ]
 }
