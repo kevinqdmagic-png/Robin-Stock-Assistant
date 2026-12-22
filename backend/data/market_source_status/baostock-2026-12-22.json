@@ -1,9 +1,1 @@
-{
-  "provider": "baostock",
-  "trade_date": "2026-12-22",
-  "ok": false,
-  "status": "blocked",
-  "reason": "ModuleNotFoundError: baostock SDK unavailable in this executor; no concurrent login attempted",
-  "attempts": 0,
-  "independent_fallback": "sina_close_snapshot"
-}
+{"provider": "baostock", "trade_date": "2026-12-22", "attempted_at": "2026-12-22T17:27:57.327783+00:00", "ok": true, "status": "verified", "coverage": {"checked": 5227, "verified": 5215, "errors": 12, "coverage_ratio": 0.997704}}
