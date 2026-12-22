@@ -1,0 +1,9 @@
+{
+  "provider": "baostock",
+  "trade_date": "2026-12-22",
+  "ok": false,
+  "status": "blocked",
+  "reason": "ModuleNotFoundError: baostock SDK unavailable in this executor; no concurrent login attempted",
+  "attempts": 0,
+  "independent_fallback": "sina_close_snapshot"
+}
