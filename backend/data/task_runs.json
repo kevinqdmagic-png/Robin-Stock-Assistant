@@ -21872,6 +21872,43 @@
       "analysis_completed": false,
       "eligible_for_integrated_research": false,
       "research_coverage": "historical_universe_partial"
+    },
+    {
+      "id": "learning-review-20261223-full-v1-receipt",
+      "run_id": "learning-review-20261223-full-v1",
+      "task_id": "learning_review",
+      "date": "2026-12-23",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-24T03:03:37+08:00",
+      "completed_at": "2026-12-24T03:03:37+08:00",
+      "recorded_at": "2026-12-24T03:03:37+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "summary": "32条新增到期价格观察；四条12月21日冻结续追T+2；同日期对照和早尾同股复核；无成交或调权。",
+      "report_ids": [
+        "learning-review-20261223-full-v1"
+      ],
+      "recommendation_ids": [],
+      "execution_claim": "published_complete_receipt"
+    },
+    {
+      "id": "learning-review-20261208-frozen-forward-recovery-v1-receipt",
+      "run_id": "learning-review-20261208-frozen-forward-recovery-v1",
+      "task_id": "learning_review",
+      "date": "2026-12-08",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-24T03:03:37+08:00",
+      "completed_at": "2026-12-24T03:03:37+08:00",
+      "recorded_at": "2026-12-24T03:03:37+08:00",
+      "status": "partial",
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "summary": "T+1/2/5/10共16条双源收盘观察补证；历史完整学习交付仍缺，保持partial。",
+      "report_ids": [
+        "learning-review-20261208-frozen-forward-recovery-v1"
+      ],
+      "recommendation_ids": []
     }
   ]
 }
