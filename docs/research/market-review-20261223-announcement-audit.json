@@ -1,0 +1,31 @@
+{
+  "retrieved_at": "2026-12-23T08:53:19+00:00",
+  "source": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+  "query_window": "2026-11-23~2026-12-23",
+  "items": {
+    "603650": {
+      "name": "彤程新材",
+      "ok": true,
+      "count": 4,
+      "flags": [
+        {
+          "title": "彤程新材关于年度预计融资担保进展的公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225702415.PDF"
+        },
+        {
+          "title": "彤程新材关于增加2026年度日常关联交易预计额度及预计2027年1-5月日常关联交易额度的公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225691926.PDF"
+        }
+      ]
+    },
+    "002490": {
+      "name": "山东墨龙",
+      "ok": true,
+      "count": 1,
+      "flags": []
+    }
+  },
+  "limitations": [
+    "精确代码限定窗口；标题仅作风险筛查，不将未读PDF正文写成事实。"
+  ]
+}

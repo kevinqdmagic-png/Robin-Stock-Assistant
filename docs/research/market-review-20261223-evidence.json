@@ -1,0 +1,3319 @@
+{
+  "schema_version": "2026-12-23.v1",
+  "market_date": "2026-12-23",
+  "generated_at": "2026-12-23T16:51:51+08:00",
+  "scope": "Shanghai+Shenzhen; Beijing excluded",
+  "market_scan": {
+    "checked": 5227,
+    "verified": 5214,
+    "advances": 695,
+    "declines": 4478,
+    "flat": 41,
+    "mean_change_pct": -2.2984114807072804,
+    "median_change_pct": -2.394832967849525,
+    "amount_yuan": 1309312420166.45,
+    "previous_amount_yuan": 1433866689377.11,
+    "amount_change_pct": -8.686600374597454,
+    "advance_decline_ratio": 0.15520321572130416
+  },
+  "limit_proxy": {
+    "2026-12-21": {
+      "sealed_all": 115,
+      "touched_all": 161,
+      "down_all": 25,
+      "sealed_nonst": 86,
+      "touched_nonst": 118,
+      "broken_nonst": 32,
+      "down_nonst": 10,
+      "sealed_nonst_rows": [
+        {
+          "code": "600165",
+          "name": "宁科生物",
+          "close": 2.6,
+          "high": 2.6,
+          "low": 2.35,
+          "upper": 2.6,
+          "lower": 2.12,
+          "is_st": false
+        },
+        {
+          "code": "600234",
+          "name": "科新发展",
+          "close": 16.17,
+          "high": 16.17,
+          "low": 15.21,
+          "upper": 16.17,
+          "lower": 13.23,
+          "is_st": false
+        },
+        {
+          "code": "600391",
+          "name": "航发科技",
+          "close": 36.75,
+          "high": 36.75,
+          "low": 33.18,
+          "upper": 36.75,
+          "lower": 30.07,
+          "is_st": false
+        },
+        {
+          "code": "600446",
+          "name": "金证股份",
+          "close": 10.26,
+          "high": 10.26,
+          "low": 9.31,
+          "upper": 10.26,
+          "lower": 8.4,
+          "is_st": false
+        },
+        {
+          "code": "600536",
+          "name": "中国软件",
+          "close": 31.57,
+          "high": 31.57,
+          "low": 28.7,
+          "upper": 31.57,
+          "lower": 25.83,
+          "is_st": false
+        },
+        {
+          "code": "600571",
+          "name": "信雅达",
+          "close": 11.14,
+          "high": 11.14,
+          "low": 10.2,
+          "upper": 11.14,
+          "lower": 9.12,
+          "is_st": false
+        },
+        {
+          "code": "600611",
+          "name": "大众交通",
+          "close": 4.18,
+          "high": 4.18,
+          "low": 4.1,
+          "upper": 4.18,
+          "lower": 3.42,
+          "is_st": false
+        },
+        {
+          "code": "600650",
+          "name": "锦江在线",
+          "close": 10.13,
+          "high": 10.13,
+          "low": 9.86,
+          "upper": 10.13,
+          "lower": 8.29,
+          "is_st": false
+        },
+        {
+          "code": "600797",
+          "name": "浙大网新",
+          "close": 9.45,
+          "high": 9.45,
+          "low": 8.04,
+          "upper": 9.45,
+          "lower": 7.73,
+          "is_st": false
+        },
+        {
+          "code": "600996",
+          "name": "贵广网络",
+          "close": 5.63,
+          "high": 5.63,
+          "low": 5.1,
+          "upper": 5.63,
+          "lower": 4.61,
+          "is_st": false
+        },
+        {
+          "code": "601360",
+          "name": "三六零",
+          "close": 8.76,
+          "high": 8.76,
+          "low": 8.18,
+          "upper": 8.76,
+          "lower": 7.16,
+          "is_st": false
+        },
+        {
+          "code": "601595",
+          "name": "上海电影",
+          "close": 30.26,
+          "high": 30.26,
+          "low": 27.21,
+          "upper": 30.26,
+          "lower": 24.76,
+          "is_st": false
+        },
+        {
+          "code": "603039",
+          "name": "泛微网络",
+          "close": 34.62,
+          "high": 34.62,
+          "low": 31.75,
+          "upper": 34.62,
+          "lower": 28.32,
+          "is_st": false
+        },
+        {
+          "code": "603051",
+          "name": "鹿山新材",
+          "close": 35.39,
+          "high": 35.39,
+          "low": 31.89,
+          "upper": 35.39,
+          "lower": 28.95,
+          "is_st": false
+        },
+        {
+          "code": "603080",
+          "name": "新疆火炬",
+          "close": 33.11,
+          "high": 33.11,
+          "low": 30.31,
+          "upper": 33.11,
+          "lower": 27.09,
+          "is_st": false
+        },
+        {
+          "code": "603108",
+          "name": "润达医疗",
+          "close": 8.05,
+          "high": 8.05,
+          "low": 7.31,
+          "upper": 8.05,
+          "lower": 6.59,
+          "is_st": false
+        },
+        {
+          "code": "603119",
+          "name": "浙江荣泰",
+          "close": 71.82,
+          "high": 71.82,
+          "low": 66.0,
+          "upper": 71.82,
+          "lower": 58.76,
+          "is_st": false
+        },
+        {
+          "code": "603135",
+          "name": "中重科技",
+          "close": 9.72,
+          "high": 9.72,
+          "low": 8.8,
+          "upper": 9.72,
+          "lower": 7.96,
+          "is_st": false
+        },
+        {
+          "code": "603171",
+          "name": "税友股份",
+          "close": 41.59,
+          "high": 41.59,
+          "low": 38.17,
+          "upper": 41.59,
+          "lower": 34.03,
+          "is_st": false
+        },
+        {
+          "code": "603221",
+          "name": "爱丽家居",
+          "close": 15.51,
+          "high": 15.51,
+          "low": 14.1,
+          "upper": 15.51,
+          "lower": 12.69,
+          "is_st": false
+        },
+        {
+          "code": "603232",
+          "name": "格尔软件",
+          "close": 23.01,
+          "high": 23.01,
+          "low": 21.4,
+          "upper": 23.01,
+          "lower": 18.83,
+          "is_st": false
+        },
+        {
+          "code": "603293",
+          "name": "埃泰克",
+          "close": 30.87,
+          "high": 30.87,
+          "low": 27.96,
+          "upper": 30.87,
+          "lower": 25.25,
+          "is_st": false
+        },
+        {
+          "code": "603360",
+          "name": "百傲化学",
+          "close": 13.13,
+          "high": 13.13,
+          "low": 12.05,
+          "upper": 13.13,
+          "lower": 10.75,
+          "is_st": false
+        },
+        {
+          "code": "603578",
+          "name": "三星新材",
+          "close": 9.85,
+          "high": 9.85,
+          "low": 9.1,
+          "upper": 9.85,
+          "lower": 8.06,
+          "is_st": false
+        },
+        {
+          "code": "603712",
+          "name": "七一二",
+          "close": 12.56,
+          "high": 12.56,
+          "low": 11.22,
+          "upper": 12.56,
+          "lower": 10.28,
+          "is_st": false
+        },
+        {
+          "code": "603777",
+          "name": "来伊份",
+          "close": 13.19,
+          "high": 13.19,
+          "low": 11.78,
+          "upper": 13.19,
+          "lower": 10.79,
+          "is_st": false
+        },
+        {
+          "code": "603895",
+          "name": "天永智能",
+          "close": 27.06,
+          "high": 27.06,
+          "low": 24.5,
+          "upper": 27.06,
+          "lower": 22.14,
+          "is_st": false
+        },
+        {
+          "code": "603926",
+          "name": "铁流股份",
+          "close": 27.2,
+          "high": 27.2,
+          "low": 24.66,
+          "upper": 27.2,
+          "lower": 22.26,
+          "is_st": false
+        },
+        {
+          "code": "603955",
+          "name": "灵动股份",
+          "close": 32.52,
+          "high": 32.52,
+          "low": 29.92,
+          "upper": 32.52,
+          "lower": 26.6,
+          "is_st": false
+        },
+        {
+          "code": "603956",
+          "name": "威派格",
+          "close": 7.66,
+          "high": 7.66,
+          "low": 6.9,
+          "upper": 7.66,
+          "lower": 6.26,
+          "is_st": false
+        },
+        {
+          "code": "605118",
+          "name": "力鼎光电",
+          "close": 26.63,
+          "high": 26.63,
+          "low": 25.32,
+          "upper": 26.63,
+          "lower": 21.79,
+          "is_st": false
+        },
+        {
+          "code": "605186",
+          "name": "健麾信息",
+          "close": 21.52,
+          "high": 21.52,
+          "low": 19.61,
+          "upper": 21.52,
+          "lower": 17.6,
+          "is_st": false
+        },
+        {
+          "code": "605289",
+          "name": "罗曼股份",
+          "close": 67.84,
+          "high": 67.84,
+          "low": 61.77,
+          "upper": 67.84,
+          "lower": 55.5,
+          "is_st": false
+        },
+        {
+          "code": "605398",
+          "name": "新炬网络",
+          "close": 23.03,
+          "high": 23.03,
+          "low": 20.8,
+          "upper": 23.03,
+          "lower": 18.85,
+          "is_st": false
+        },
+        {
+          "code": "605488",
+          "name": "福莱新材",
+          "close": 54.96,
+          "high": 54.96,
+          "low": 50.5,
+          "upper": 54.96,
+          "lower": 44.96,
+          "is_st": false
+        },
+        {
+          "code": "605577",
+          "name": "龙版传媒",
+          "close": 17.39,
+          "high": 17.39,
+          "low": 15.5,
+          "upper": 17.39,
+          "lower": 14.23,
+          "is_st": false
+        },
+        {
+          "code": "688023",
+          "name": "安恒信息",
+          "close": 55.66,
+          "high": 55.66,
+          "low": 47.58,
+          "upper": 55.66,
+          "lower": 37.1,
+          "is_st": false
+        },
+        {
+          "code": "688131",
+          "name": "皓元医药",
+          "close": 108.6,
+          "high": 108.6,
+          "low": 90.08,
+          "upper": 108.6,
+          "lower": 72.4,
+          "is_st": false
+        },
+        {
+          "code": "688137",
+          "name": "近岸蛋白",
+          "close": 126.24,
+          "high": 126.24,
+          "low": 99.0,
+          "upper": 126.24,
+          "lower": 84.16,
+          "is_st": false
+        },
+        {
+          "code": "688225",
+          "name": "亚信集团",
+          "close": 17.86,
+          "high": 17.86,
+          "low": 15.37,
+          "upper": 17.86,
+          "lower": 11.9,
+          "is_st": false
+        },
+        {
+          "code": "688489",
+          "name": "三未信安",
+          "close": 55.8,
+          "high": 55.8,
+          "low": 51.58,
+          "upper": 55.8,
+          "lower": 37.2,
+          "is_st": false
+        },
+        {
+          "code": "000058",
+          "name": "深 赛 格",
+          "close": 6.19,
+          "high": 6.19,
+          "low": 5.6,
+          "upper": 6.19,
+          "lower": 5.07,
+          "is_st": false
+        },
+        {
+          "code": "000066",
+          "name": "中国长城",
+          "close": 13.77,
+          "high": 13.77,
+          "low": 12.52,
+          "upper": 13.77,
+          "lower": 11.27,
+          "is_st": false
+        },
+        {
+          "code": "000525",
+          "name": "红太阳",
+          "close": 5.51,
+          "high": 5.51,
+          "low": 4.87,
+          "upper": 5.51,
+          "lower": 4.51,
+          "is_st": false
+        },
+        {
+          "code": "000555",
+          "name": "神州信息",
+          "close": 14.54,
+          "high": 14.54,
+          "low": 13.07,
+          "upper": 14.54,
+          "lower": 11.9,
+          "is_st": false
+        },
+        {
+          "code": "000573",
+          "name": "粤宏远Ａ",
+          "close": 5.58,
+          "high": 5.58,
+          "low": 5.58,
+          "upper": 5.58,
+          "lower": 4.56,
+          "is_st": false
+        },
+        {
+          "code": "000736",
+          "name": "中交发展",
+          "close": 3.98,
+          "high": 3.98,
+          "low": 3.57,
+          "upper": 3.98,
+          "lower": 3.26,
+          "is_st": false
+        },
+        {
+          "code": "000796",
+          "name": "凯撒旅业",
+          "close": 3.72,
+          "high": 3.72,
+          "low": 3.72,
+          "upper": 3.72,
+          "lower": 3.04,
+          "is_st": false
+        },
+        {
+          "code": "000888",
+          "name": "峨眉山Ａ",
+          "close": 16.46,
+          "high": 16.46,
+          "low": 15.62,
+          "upper": 16.46,
+          "lower": 13.46,
+          "is_st": false
+        },
+        {
+          "code": "001220",
+          "name": "世盟股份",
+          "close": 30.04,
+          "high": 30.04,
+          "low": 27.35,
+          "upper": 30.04,
+          "lower": 24.58,
+          "is_st": false
+        },
+        {
+          "code": "001311",
+          "name": "多利科技",
+          "close": 16.7,
+          "high": 16.7,
+          "low": 15.1,
+          "upper": 16.7,
+          "lower": 13.66,
+          "is_st": false
+        },
+        {
+          "code": "001325",
+          "name": "元创股份",
+          "close": 35.86,
+          "high": 35.86,
+          "low": 32.57,
+          "upper": 35.86,
+          "lower": 29.34,
+          "is_st": false
+        },
+        {
+          "code": "001326",
+          "name": "联域股份",
+          "close": 62.8,
+          "high": 62.8,
+          "low": 57.2,
+          "upper": 62.8,
+          "lower": 51.38,
+          "is_st": false
+        },
+        {
+          "code": "002021",
+          "name": "中捷资源",
+          "close": 2.27,
+          "high": 2.27,
+          "low": 2.06,
+          "upper": 2.27,
+          "lower": 1.85,
+          "is_st": false
+        },
+        {
+          "code": "002045",
+          "name": "国光电器",
+          "close": 14.81,
+          "high": 14.81,
+          "low": 13.96,
+          "upper": 14.81,
+          "lower": 12.11,
+          "is_st": false
+        },
+        {
+          "code": "002076",
+          "name": "星光股份",
+          "close": 2.24,
+          "high": 2.24,
+          "low": 2.06,
+          "upper": 2.24,
+          "lower": 1.84,
+          "is_st": false
+        },
+        {
+          "code": "002099",
+          "name": "海翔药业",
+          "close": 6.44,
+          "high": 6.44,
+          "low": 5.81,
+          "upper": 6.44,
+          "lower": 5.27,
+          "is_st": false
+        },
+        {
+          "code": "002104",
+          "name": "恒宝股份",
+          "close": 10.97,
+          "high": 10.97,
+          "low": 10.05,
+          "upper": 10.97,
+          "lower": 8.97,
+          "is_st": false
+        },
+        {
+          "code": "002131",
+          "name": "利欧股份",
+          "close": 4.35,
+          "high": 4.35,
+          "low": 3.94,
+          "upper": 4.35,
+          "lower": 3.56,
+          "is_st": false
+        },
+        {
+          "code": "002139",
+          "name": "拓邦股份",
+          "close": 11.91,
+          "high": 11.91,
+          "low": 10.68,
+          "upper": 11.91,
+          "lower": 9.75,
+          "is_st": false
+        },
+        {
+          "code": "002212",
+          "name": "天融信",
+          "close": 7.55,
+          "high": 7.55,
+          "low": 6.98,
+          "upper": 7.55,
+          "lower": 6.17,
+          "is_st": false
+        },
+        {
+          "code": "002238",
+          "name": "天威视讯",
+          "close": 6.05,
+          "high": 6.05,
+          "low": 5.48,
+          "upper": 6.05,
+          "lower": 4.95,
+          "is_st": false
+        },
+        {
+          "code": "002317",
+          "name": "众生药业",
+          "close": 22.26,
+          "high": 22.26,
+          "low": 20.31,
+          "upper": 22.26,
+          "lower": 18.22,
+          "is_st": false
+        },
+        {
+          "code": "002368",
+          "name": "太极股份",
+          "close": 15.75,
+          "high": 15.75,
+          "low": 15.03,
+          "upper": 15.75,
+          "lower": 12.89,
+          "is_st": false
+        },
+        {
+          "code": "002432",
+          "name": "九安医疗",
+          "close": 69.85,
+          "high": 69.85,
+          "low": 63.9,
+          "upper": 69.85,
+          "lower": 57.15,
+          "is_st": false
+        },
+        {
+          "code": "002439",
+          "name": "启明星辰",
+          "close": 16.49,
+          "high": 16.49,
+          "low": 15.08,
+          "upper": 16.49,
+          "lower": 13.49,
+          "is_st": false
+        },
+        {
+          "code": "002482",
+          "name": "广田集团",
+          "close": 0.97,
+          "high": 0.97,
+          "low": 0.96,
+          "upper": 0.97,
+          "lower": 0.79,
+          "is_st": false
+        },
+        {
+          "code": "002491",
+          "name": "通鼎互联",
+          "close": 14.05,
+          "high": 14.05,
+          "low": 12.73,
+          "upper": 14.05,
+          "lower": 11.49,
+          "is_st": false
+        },
+        {
+          "code": "002506",
+          "name": "协鑫集成",
+          "close": 1.62,
+          "high": 1.62,
+          "low": 1.4,
+          "upper": 1.62,
+          "lower": 1.32,
+          "is_st": false
+        },
+        {
+          "code": "002530",
+          "name": "金财互联",
+          "close": 7.17,
+          "high": 7.17,
+          "low": 6.5,
+          "upper": 7.17,
+          "lower": 5.87,
+          "is_st": false
+        },
+        {
+          "code": "002583",
+          "name": "海能达",
+          "close": 11.28,
+          "high": 11.28,
+          "low": 11.28,
+          "upper": 11.28,
+          "lower": 9.23,
+          "is_st": false
+        },
+        {
+          "code": "002724",
+          "name": "海洋王",
+          "close": 12.75,
+          "high": 12.75,
+          "low": 11.64,
+          "upper": 12.75,
+          "lower": 10.43,
+          "is_st": false
+        },
+        {
+          "code": "002878",
+          "name": "元隆雅图",
+          "close": 12.27,
+          "high": 12.27,
+          "low": 11.18,
+          "upper": 12.27,
+          "lower": 10.04,
+          "is_st": false
+        },
+        {
+          "code": "002903",
+          "name": "宇环数控",
+          "close": 21.26,
+          "high": 21.26,
+          "low": 19.35,
+          "upper": 21.26,
+          "lower": 17.4,
+          "is_st": false
+        },
+        {
+          "code": "002912",
+          "name": "中新赛克",
+          "close": 23.93,
+          "high": 23.93,
+          "low": 21.81,
+          "upper": 23.93,
+          "lower": 19.58,
+          "is_st": false
+        },
+        {
+          "code": "002987",
+          "name": "京北方",
+          "close": 11.97,
+          "high": 11.97,
+          "low": 10.9,
+          "upper": 11.97,
+          "lower": 9.79,
+          "is_st": false
+        },
+        {
+          "code": "003004",
+          "name": "声迅股份",
+          "close": 44.32,
+          "high": 44.32,
+          "low": 40.31,
+          "upper": 44.32,
+          "lower": 36.26,
+          "is_st": false
+        },
+        {
+          "code": "003029",
+          "name": "吉大正元",
+          "close": 23.67,
+          "high": 23.67,
+          "low": 22.55,
+          "upper": 23.67,
+          "lower": 19.37,
+          "is_st": false
+        },
+        {
+          "code": "300229",
+          "name": "拓尔思",
+          "close": 14.64,
+          "high": 14.64,
+          "low": 12.3,
+          "upper": 14.64,
+          "lower": 9.76,
+          "is_st": false
+        },
+        {
+          "code": "300307",
+          "name": "慈星股份",
+          "close": 9.92,
+          "high": 9.92,
+          "low": 8.7,
+          "upper": 9.92,
+          "lower": 6.62,
+          "is_st": false
+        },
+        {
+          "code": "300465",
+          "name": "高伟达",
+          "close": 11.8,
+          "high": 11.8,
+          "low": 9.95,
+          "upper": 11.8,
+          "lower": 7.86,
+          "is_st": false
+        },
+        {
+          "code": "300473",
+          "name": "德尔股份",
+          "close": 59.89,
+          "high": 59.89,
+          "low": 51.0,
+          "upper": 59.89,
+          "lower": 39.93,
+          "is_st": false
+        },
+        {
+          "code": "300674",
+          "name": "宇信科技",
+          "close": 19.52,
+          "high": 19.52,
+          "low": 17.05,
+          "upper": 19.52,
+          "lower": 13.02,
+          "is_st": false
+        },
+        {
+          "code": "300921",
+          "name": "南凌科技",
+          "close": 16.06,
+          "high": 16.06,
+          "low": 13.45,
+          "upper": 16.06,
+          "lower": 10.7,
+          "is_st": false
+        },
+        {
+          "code": "301047",
+          "name": "义翘神州",
+          "close": 103.57,
+          "high": 103.57,
+          "low": 86.42,
+          "upper": 103.57,
+          "lower": 69.05,
+          "is_st": false
+        },
+        {
+          "code": "301080",
+          "name": "百普赛斯",
+          "close": 88.34,
+          "high": 88.34,
+          "low": 73.5,
+          "upper": 88.34,
+          "lower": 58.9,
+          "is_st": false
+        }
+      ],
+      "down_nonst_rows": [
+        {
+          "code": "600606",
+          "name": "绿地控股",
+          "close": 0.88,
+          "high": 0.88,
+          "low": 0.88,
+          "upper": 1.08,
+          "lower": 0.88,
+          "is_st": false
+        },
+        {
+          "code": "603580",
+          "name": "艾艾精工",
+          "close": 50.58,
+          "high": 56.2,
+          "low": 50.58,
+          "upper": 61.82,
+          "lower": 50.58,
+          "is_st": false
+        },
+        {
+          "code": "605255",
+          "name": "天普股份",
+          "close": 41.72,
+          "high": 41.72,
+          "low": 41.72,
+          "upper": 50.99,
+          "lower": 41.72,
+          "is_st": false
+        },
+        {
+          "code": "000656",
+          "name": "金科股份",
+          "close": 0.46,
+          "high": 0.46,
+          "low": 0.46,
+          "upper": 0.56,
+          "lower": 0.46,
+          "is_st": false
+        },
+        {
+          "code": "000926",
+          "name": "福星股份",
+          "close": 0.77,
+          "high": 0.82,
+          "low": 0.77,
+          "upper": 0.95,
+          "lower": 0.77,
+          "is_st": false
+        },
+        {
+          "code": "002146",
+          "name": "荣盛发展",
+          "close": 0.61,
+          "high": 0.61,
+          "low": 0.61,
+          "upper": 0.75,
+          "lower": 0.61,
+          "is_st": false
+        },
+        {
+          "code": "002269",
+          "name": "美邦服饰",
+          "close": 0.84,
+          "high": 0.84,
+          "low": 0.84,
+          "upper": 1.02,
+          "lower": 0.84,
+          "is_st": false
+        },
+        {
+          "code": "002289",
+          "name": "宇顺电子",
+          "close": 23.18,
+          "high": 23.18,
+          "low": 23.18,
+          "upper": 28.34,
+          "lower": 23.18,
+          "is_st": false
+        },
+        {
+          "code": "003010",
+          "name": "若羽臣",
+          "close": 28.94,
+          "high": 30.76,
+          "low": 28.94,
+          "upper": 35.37,
+          "lower": 28.94,
+          "is_st": false
+        },
+        {
+          "code": "301259",
+          "name": "艾布鲁",
+          "close": 9.97,
+          "high": 9.97,
+          "low": 9.97,
+          "upper": 14.95,
+          "lower": 9.97,
+          "is_st": false
+        }
+      ],
+      "definition": "按板块/ST规则与前收盘0.01元四舍五入复算；排除N/C/U；非ST口径单列。属于收盘代理而非交易所事件表。"
+    },
+    "2026-12-22": {
+      "sealed_all": 48,
+      "touched_all": 94,
+      "down_all": 39,
+      "sealed_nonst": 31,
+      "touched_nonst": 62,
+      "broken_nonst": 31,
+      "down_nonst": 23,
+      "sealed_nonst_rows": [
+        {
+          "code": "603069",
+          "name": "海汽集团",
+          "close": 13.37,
+          "high": 13.37,
+          "low": 11.55,
+          "upper": 13.37,
+          "lower": 10.94,
+          "is_st": false
+        },
+        {
+          "code": "603080",
+          "name": "新疆火炬",
+          "close": 36.42,
+          "high": 36.42,
+          "low": 32.8,
+          "upper": 36.42,
+          "lower": 29.8,
+          "is_st": false
+        },
+        {
+          "code": "603178",
+          "name": "圣龙股份",
+          "close": 16.62,
+          "high": 16.62,
+          "low": 15.24,
+          "upper": 16.62,
+          "lower": 13.6,
+          "is_st": false
+        },
+        {
+          "code": "603196",
+          "name": "璞源材料",
+          "close": 16.39,
+          "high": 16.39,
+          "low": 14.62,
+          "upper": 16.39,
+          "lower": 13.41,
+          "is_st": false
+        },
+        {
+          "code": "603293",
+          "name": "埃泰克",
+          "close": 33.96,
+          "high": 33.96,
+          "low": 30.39,
+          "upper": 33.96,
+          "lower": 27.78,
+          "is_st": false
+        },
+        {
+          "code": "603352",
+          "name": "至信股份",
+          "close": 22.87,
+          "high": 22.87,
+          "low": 20.73,
+          "upper": 22.87,
+          "lower": 18.71,
+          "is_st": false
+        },
+        {
+          "code": "603395",
+          "name": "红四方",
+          "close": 20.78,
+          "high": 20.78,
+          "low": 18.64,
+          "upper": 20.78,
+          "lower": 17.0,
+          "is_st": false
+        },
+        {
+          "code": "603677",
+          "name": "奇精机械",
+          "close": 15.4,
+          "high": 15.4,
+          "low": 13.93,
+          "upper": 15.4,
+          "lower": 12.6,
+          "is_st": false
+        },
+        {
+          "code": "603696",
+          "name": "安记食品",
+          "close": 13.76,
+          "high": 13.76,
+          "low": 12.28,
+          "upper": 13.76,
+          "lower": 11.26,
+          "is_st": false
+        },
+        {
+          "code": "603712",
+          "name": "七一二",
+          "close": 13.82,
+          "high": 13.82,
+          "low": 12.84,
+          "upper": 13.82,
+          "lower": 11.3,
+          "is_st": false
+        },
+        {
+          "code": "603719",
+          "name": "良品铺子",
+          "close": 10.13,
+          "high": 10.13,
+          "low": 9.21,
+          "upper": 10.13,
+          "lower": 8.29,
+          "is_st": false
+        },
+        {
+          "code": "603755",
+          "name": "日辰股份",
+          "close": 28.4,
+          "high": 28.4,
+          "low": 25.87,
+          "upper": 28.4,
+          "lower": 23.24,
+          "is_st": false
+        },
+        {
+          "code": "603777",
+          "name": "来伊份",
+          "close": 14.51,
+          "high": 14.51,
+          "low": 13.3,
+          "upper": 14.51,
+          "lower": 11.87,
+          "is_st": false
+        },
+        {
+          "code": "605118",
+          "name": "力鼎光电",
+          "close": 29.29,
+          "high": 29.29,
+          "low": 27.29,
+          "upper": 29.29,
+          "lower": 23.97,
+          "is_st": false
+        },
+        {
+          "code": "000525",
+          "name": "红太阳",
+          "close": 6.06,
+          "high": 6.06,
+          "low": 5.21,
+          "upper": 6.06,
+          "lower": 4.96,
+          "is_st": false
+        },
+        {
+          "code": "000573",
+          "name": "粤宏远Ａ",
+          "close": 6.14,
+          "high": 6.14,
+          "low": 6.14,
+          "upper": 6.14,
+          "lower": 5.02,
+          "is_st": false
+        },
+        {
+          "code": "000736",
+          "name": "中交发展",
+          "close": 4.38,
+          "high": 4.38,
+          "low": 4.37,
+          "upper": 4.38,
+          "lower": 3.58,
+          "is_st": false
+        },
+        {
+          "code": "000795",
+          "name": "英洛华",
+          "close": 9.17,
+          "high": 9.17,
+          "low": 8.33,
+          "upper": 9.17,
+          "lower": 7.51,
+          "is_st": false
+        },
+        {
+          "code": "000796",
+          "name": "凯撒旅业",
+          "close": 4.09,
+          "high": 4.09,
+          "low": 3.92,
+          "upper": 4.09,
+          "lower": 3.35,
+          "is_st": false
+        },
+        {
+          "code": "000908",
+          "name": "石药景峰",
+          "close": 4.94,
+          "high": 4.94,
+          "low": 4.6,
+          "upper": 4.94,
+          "lower": 4.04,
+          "is_st": false
+        },
+        {
+          "code": "000985",
+          "name": "大庆华科",
+          "close": 16.47,
+          "high": 16.47,
+          "low": 14.84,
+          "upper": 16.47,
+          "lower": 13.47,
+          "is_st": false
+        },
+        {
+          "code": "001325",
+          "name": "元创股份",
+          "close": 39.45,
+          "high": 39.45,
+          "low": 36.42,
+          "upper": 39.45,
+          "lower": 32.27,
+          "is_st": false
+        },
+        {
+          "code": "002101",
+          "name": "广东鸿图",
+          "close": 8.01,
+          "high": 8.01,
+          "low": 7.25,
+          "upper": 8.01,
+          "lower": 6.55,
+          "is_st": false
+        },
+        {
+          "code": "002366",
+          "name": "融发核电",
+          "close": 5.47,
+          "high": 5.47,
+          "low": 4.85,
+          "upper": 5.47,
+          "lower": 4.47,
+          "is_st": false
+        },
+        {
+          "code": "002406",
+          "name": "远东传动",
+          "close": 7.11,
+          "high": 7.11,
+          "low": 6.37,
+          "upper": 7.11,
+          "lower": 5.81,
+          "is_st": false
+        },
+        {
+          "code": "002482",
+          "name": "广田集团",
+          "close": 1.07,
+          "high": 1.07,
+          "low": 1.07,
+          "upper": 1.07,
+          "lower": 0.87,
+          "is_st": false
+        },
+        {
+          "code": "002642",
+          "name": "荣联科技",
+          "close": 12.93,
+          "high": 12.93,
+          "low": 11.19,
+          "upper": 12.93,
+          "lower": 10.58,
+          "is_st": false
+        },
+        {
+          "code": "002662",
+          "name": "峰璟股份",
+          "close": 2.77,
+          "high": 2.77,
+          "low": 2.51,
+          "upper": 2.77,
+          "lower": 2.27,
+          "is_st": false
+        },
+        {
+          "code": "002918",
+          "name": "蒙娜丽莎",
+          "close": 9.12,
+          "high": 9.12,
+          "low": 8.23,
+          "upper": 9.12,
+          "lower": 7.46,
+          "is_st": false
+        },
+        {
+          "code": "003026",
+          "name": "中晶科技",
+          "close": 29.02,
+          "high": 29.02,
+          "low": 26.4,
+          "upper": 29.02,
+          "lower": 23.74,
+          "is_st": false
+        },
+        {
+          "code": "301268",
+          "name": "铭利达",
+          "close": 11.04,
+          "high": 11.04,
+          "low": 9.14,
+          "upper": 11.04,
+          "lower": 7.36,
+          "is_st": false
+        }
+      ],
+      "down_nonst_rows": [
+        {
+          "code": "600376",
+          "name": "首开股份",
+          "close": 3.25,
+          "high": 3.71,
+          "low": 3.25,
+          "upper": 3.97,
+          "lower": 3.25,
+          "is_st": false
+        },
+        {
+          "code": "600567",
+          "name": "山鹰国际",
+          "close": 0.71,
+          "high": 0.76,
+          "low": 0.71,
+          "upper": 0.87,
+          "lower": 0.71,
+          "is_st": false
+        },
+        {
+          "code": "600797",
+          "name": "浙大网新",
+          "close": 8.51,
+          "high": 9.32,
+          "low": 8.51,
+          "upper": 10.4,
+          "lower": 8.51,
+          "is_st": false
+        },
+        {
+          "code": "600850",
+          "name": "电科数字",
+          "close": 14.76,
+          "high": 15.8,
+          "low": 14.76,
+          "upper": 18.04,
+          "lower": 14.76,
+          "is_st": false
+        },
+        {
+          "code": "600877",
+          "name": "电科芯片",
+          "close": 13.04,
+          "high": 13.85,
+          "low": 13.04,
+          "upper": 15.94,
+          "lower": 13.04,
+          "is_st": false
+        },
+        {
+          "code": "601777",
+          "name": "千里科技",
+          "close": 6.89,
+          "high": 7.32,
+          "low": 6.89,
+          "upper": 8.43,
+          "lower": 6.89,
+          "is_st": false
+        },
+        {
+          "code": "603030",
+          "name": "全筑股份",
+          "close": 1.89,
+          "high": 2.07,
+          "low": 1.89,
+          "upper": 2.31,
+          "lower": 1.89,
+          "is_st": false
+        },
+        {
+          "code": "603232",
+          "name": "格尔软件",
+          "close": 20.71,
+          "high": 24.48,
+          "low": 20.71,
+          "upper": 25.31,
+          "lower": 20.71,
+          "is_st": false
+        },
+        {
+          "code": "603580",
+          "name": "艾艾精工",
+          "close": 45.52,
+          "high": 50.3,
+          "low": 45.52,
+          "upper": 55.64,
+          "lower": 45.52,
+          "is_st": false
+        },
+        {
+          "code": "605255",
+          "name": "天普股份",
+          "close": 37.55,
+          "high": 37.55,
+          "low": 37.55,
+          "upper": 45.89,
+          "lower": 37.55,
+          "is_st": false
+        },
+        {
+          "code": "000521",
+          "name": "长虹美菱",
+          "close": 4.81,
+          "high": 5.21,
+          "low": 4.81,
+          "upper": 5.87,
+          "lower": 4.81,
+          "is_st": false
+        },
+        {
+          "code": "000555",
+          "name": "神州信息",
+          "close": 13.09,
+          "high": 14.11,
+          "low": 13.09,
+          "upper": 15.99,
+          "lower": 13.09,
+          "is_st": false
+        },
+        {
+          "code": "000586",
+          "name": "汇源通信",
+          "close": 11.35,
+          "high": 11.96,
+          "low": 11.35,
+          "upper": 13.87,
+          "lower": 11.35,
+          "is_st": false
+        },
+        {
+          "code": "000656",
+          "name": "金科股份",
+          "close": 0.41,
+          "high": 0.41,
+          "low": 0.41,
+          "upper": 0.51,
+          "lower": 0.41,
+          "is_st": false
+        },
+        {
+          "code": "000721",
+          "name": "西安饮食",
+          "close": 9.75,
+          "high": 10.94,
+          "low": 9.75,
+          "upper": 11.91,
+          "lower": 9.75,
+          "is_st": false
+        },
+        {
+          "code": "000818",
+          "name": "航锦科技",
+          "close": 11.19,
+          "high": 11.89,
+          "low": 11.19,
+          "upper": 13.67,
+          "lower": 11.19,
+          "is_st": false
+        },
+        {
+          "code": "000926",
+          "name": "福星股份",
+          "close": 0.69,
+          "high": 0.69,
+          "low": 0.69,
+          "upper": 0.85,
+          "lower": 0.69,
+          "is_st": false
+        },
+        {
+          "code": "002017",
+          "name": "东信和平",
+          "close": 17.25,
+          "high": 18.66,
+          "low": 17.25,
+          "upper": 21.09,
+          "lower": 17.25,
+          "is_st": false
+        },
+        {
+          "code": "002045",
+          "name": "国光电器",
+          "close": 13.33,
+          "high": 15.1,
+          "low": 13.33,
+          "upper": 16.29,
+          "lower": 13.33,
+          "is_st": false
+        },
+        {
+          "code": "002146",
+          "name": "荣盛发展",
+          "close": 0.55,
+          "high": 0.55,
+          "low": 0.55,
+          "upper": 0.67,
+          "lower": 0.55,
+          "is_st": false
+        },
+        {
+          "code": "002269",
+          "name": "美邦服饰",
+          "close": 0.76,
+          "high": 0.76,
+          "low": 0.76,
+          "upper": 0.92,
+          "lower": 0.76,
+          "is_st": false
+        },
+        {
+          "code": "002364",
+          "name": "中恒电气",
+          "close": 24.92,
+          "high": 27.12,
+          "low": 24.92,
+          "upper": 30.46,
+          "lower": 24.92,
+          "is_st": false
+        },
+        {
+          "code": "002467",
+          "name": "二六三",
+          "close": 7.41,
+          "high": 7.76,
+          "low": 7.41,
+          "upper": 9.05,
+          "lower": 7.41,
+          "is_st": false
+        }
+      ],
+      "definition": "按板块/ST规则与前收盘0.01元四舍五入复算；排除N/C/U；非ST口径单列。属于收盘代理而非交易所事件表。"
+    },
+    "2026-12-23": {
+      "sealed_all": 39,
+      "touched_all": 72,
+      "down_all": 59,
+      "sealed_nonst": 32,
+      "touched_nonst": 55,
+      "broken_nonst": 23,
+      "down_nonst": 24,
+      "sealed_nonst_rows": [
+        {
+          "code": "600467",
+          "name": "好当家",
+          "close": 3.38,
+          "high": 3.38,
+          "low": 3.07,
+          "upper": 3.38,
+          "lower": 2.76,
+          "is_st": false
+        },
+        {
+          "code": "603122",
+          "name": "合富中国",
+          "close": 10.96,
+          "high": 10.96,
+          "low": 9.55,
+          "upper": 10.96,
+          "lower": 8.96,
+          "is_st": false
+        },
+        {
+          "code": "603221",
+          "name": "爱丽家居",
+          "close": 15.51,
+          "high": 15.51,
+          "low": 14.55,
+          "upper": 15.51,
+          "lower": 12.69,
+          "is_st": false
+        },
+        {
+          "code": "603307",
+          "name": "扬州金泉",
+          "close": 34.43,
+          "high": 34.43,
+          "low": 31.86,
+          "upper": 34.43,
+          "lower": 28.17,
+          "is_st": false
+        },
+        {
+          "code": "603335",
+          "name": "迪生力",
+          "close": 5.92,
+          "high": 5.92,
+          "low": 5.38,
+          "upper": 5.92,
+          "lower": 4.84,
+          "is_st": false
+        },
+        {
+          "code": "603578",
+          "name": "三星新材",
+          "close": 10.34,
+          "high": 10.34,
+          "low": 9.38,
+          "upper": 10.34,
+          "lower": 8.46,
+          "is_st": false
+        },
+        {
+          "code": "603696",
+          "name": "安记食品",
+          "close": 15.14,
+          "high": 15.14,
+          "low": 13.5,
+          "upper": 15.14,
+          "lower": 12.38,
+          "is_st": false
+        },
+        {
+          "code": "603880",
+          "name": "南卫股份",
+          "close": 9.47,
+          "high": 9.47,
+          "low": 8.58,
+          "upper": 9.47,
+          "lower": 7.75,
+          "is_st": false
+        },
+        {
+          "code": "605108",
+          "name": "同庆楼",
+          "close": 13.5,
+          "high": 13.5,
+          "low": 12.09,
+          "upper": 13.5,
+          "lower": 11.04,
+          "is_st": false
+        },
+        {
+          "code": "000573",
+          "name": "粤宏远Ａ",
+          "close": 6.75,
+          "high": 6.75,
+          "low": 6.73,
+          "upper": 6.75,
+          "lower": 5.53,
+          "is_st": false
+        },
+        {
+          "code": "000795",
+          "name": "英洛华",
+          "close": 10.09,
+          "high": 10.09,
+          "low": 9.57,
+          "upper": 10.09,
+          "lower": 8.25,
+          "is_st": false
+        },
+        {
+          "code": "001278",
+          "name": "一彬科技",
+          "close": 14.85,
+          "high": 14.85,
+          "low": 13.32,
+          "upper": 14.85,
+          "lower": 12.15,
+          "is_st": false
+        },
+        {
+          "code": "001296",
+          "name": "长江材料",
+          "close": 19.01,
+          "high": 19.01,
+          "low": 17.14,
+          "upper": 19.01,
+          "lower": 15.55,
+          "is_st": false
+        },
+        {
+          "code": "002005",
+          "name": "德豪润达",
+          "close": 2.18,
+          "high": 2.18,
+          "low": 2.18,
+          "upper": 2.18,
+          "lower": 1.78,
+          "is_st": false
+        },
+        {
+          "code": "002017",
+          "name": "东信和平",
+          "close": 18.98,
+          "high": 18.98,
+          "low": 16.6,
+          "upper": 18.98,
+          "lower": 15.53,
+          "is_st": false
+        },
+        {
+          "code": "002086",
+          "name": "东方海洋",
+          "close": 6.92,
+          "high": 6.92,
+          "low": 6.4,
+          "upper": 6.92,
+          "lower": 5.66,
+          "is_st": false
+        },
+        {
+          "code": "002101",
+          "name": "广东鸿图",
+          "close": 8.81,
+          "high": 8.81,
+          "low": 8.2,
+          "upper": 8.81,
+          "lower": 7.21,
+          "is_st": false
+        },
+        {
+          "code": "002104",
+          "name": "恒宝股份",
+          "close": 11.1,
+          "high": 11.1,
+          "low": 10.08,
+          "upper": 11.1,
+          "lower": 9.08,
+          "is_st": false
+        },
+        {
+          "code": "002191",
+          "name": "劲嘉股份",
+          "close": 3.61,
+          "high": 3.61,
+          "low": 3.27,
+          "upper": 3.61,
+          "lower": 2.95,
+          "is_st": false
+        },
+        {
+          "code": "002197",
+          "name": "证通电子",
+          "close": 9.72,
+          "high": 9.72,
+          "low": 8.38,
+          "upper": 9.72,
+          "lower": 7.96,
+          "is_st": false
+        },
+        {
+          "code": "002242",
+          "name": "九阳股份",
+          "close": 37.03,
+          "high": 37.03,
+          "low": 33.0,
+          "upper": 37.03,
+          "lower": 30.29,
+          "is_st": false
+        },
+        {
+          "code": "002519",
+          "name": "银河电子",
+          "close": 4.91,
+          "high": 4.91,
+          "low": 4.56,
+          "upper": 4.91,
+          "lower": 4.01,
+          "is_st": false
+        },
+        {
+          "code": "002584",
+          "name": "西陇科学",
+          "close": 8.36,
+          "high": 8.36,
+          "low": 7.56,
+          "upper": 8.36,
+          "lower": 6.84,
+          "is_st": false
+        },
+        {
+          "code": "002696",
+          "name": "百洋股份",
+          "close": 8.35,
+          "high": 8.35,
+          "low": 7.31,
+          "upper": 8.35,
+          "lower": 6.83,
+          "is_st": false
+        },
+        {
+          "code": "002889",
+          "name": "东方嘉盛",
+          "close": 16.41,
+          "high": 16.41,
+          "low": 14.55,
+          "upper": 16.41,
+          "lower": 13.43,
+          "is_st": false
+        },
+        {
+          "code": "002918",
+          "name": "蒙娜丽莎",
+          "close": 10.03,
+          "high": 10.03,
+          "low": 9.8,
+          "upper": 10.03,
+          "lower": 8.21,
+          "is_st": false
+        },
+        {
+          "code": "002969",
+          "name": "嘉美包装",
+          "close": 9.54,
+          "high": 9.54,
+          "low": 9.54,
+          "upper": 9.54,
+          "lower": 7.8,
+          "is_st": false
+        },
+        {
+          "code": "003012",
+          "name": "东鹏控股",
+          "close": 4.71,
+          "high": 4.71,
+          "low": 4.28,
+          "upper": 4.71,
+          "lower": 3.85,
+          "is_st": false
+        },
+        {
+          "code": "003039",
+          "name": "顺控发展",
+          "close": 13.77,
+          "high": 13.77,
+          "low": 12.39,
+          "upper": 13.77,
+          "lower": 11.27,
+          "is_st": false
+        },
+        {
+          "code": "003043",
+          "name": "华亚智能",
+          "close": 45.9,
+          "high": 45.9,
+          "low": 41.75,
+          "upper": 45.9,
+          "lower": 37.56,
+          "is_st": false
+        },
+        {
+          "code": "300056",
+          "name": "中创环保",
+          "close": 11.72,
+          "high": 11.72,
+          "low": 9.7,
+          "upper": 11.72,
+          "lower": 7.82,
+          "is_st": false
+        },
+        {
+          "code": "301655",
+          "name": "绿控传动",
+          "close": 21.38,
+          "high": 21.38,
+          "low": 17.71,
+          "upper": 21.38,
+          "lower": 14.26,
+          "is_st": false
+        }
+      ],
+      "down_nonst_rows": [
+        {
+          "code": "600325",
+          "name": "华发股份",
+          "close": 1.39,
+          "high": 1.53,
+          "low": 1.39,
+          "upper": 1.69,
+          "lower": 1.39,
+          "is_st": false
+        },
+        {
+          "code": "600376",
+          "name": "首开股份",
+          "close": 2.93,
+          "high": 3.15,
+          "low": 2.93,
+          "upper": 3.58,
+          "lower": 2.93,
+          "is_st": false
+        },
+        {
+          "code": "600567",
+          "name": "山鹰国际",
+          "close": 0.64,
+          "high": 0.64,
+          "low": 0.64,
+          "upper": 0.78,
+          "lower": 0.64,
+          "is_st": false
+        },
+        {
+          "code": "600606",
+          "name": "绿地控股",
+          "close": 0.82,
+          "high": 0.86,
+          "low": 0.82,
+          "upper": 1.0,
+          "lower": 0.82,
+          "is_st": false
+        },
+        {
+          "code": "600877",
+          "name": "电科芯片",
+          "close": 11.74,
+          "high": 12.5,
+          "low": 11.74,
+          "upper": 14.34,
+          "lower": 11.74,
+          "is_st": false
+        },
+        {
+          "code": "601777",
+          "name": "千里科技",
+          "close": 6.2,
+          "high": 6.55,
+          "low": 6.2,
+          "upper": 7.58,
+          "lower": 6.2,
+          "is_st": false
+        },
+        {
+          "code": "603163",
+          "name": "圣晖集成",
+          "close": 54.07,
+          "high": 59.0,
+          "low": 54.07,
+          "upper": 66.09,
+          "lower": 54.07,
+          "is_st": false
+        },
+        {
+          "code": "603255",
+          "name": "鼎际得",
+          "close": 23.29,
+          "high": 25.18,
+          "low": 23.29,
+          "upper": 28.47,
+          "lower": 23.29,
+          "is_st": false
+        },
+        {
+          "code": "603261",
+          "name": "立航科技",
+          "close": 48.64,
+          "high": 54.56,
+          "low": 48.64,
+          "upper": 59.44,
+          "lower": 48.64,
+          "is_st": false
+        },
+        {
+          "code": "603580",
+          "name": "艾艾精工",
+          "close": 40.97,
+          "high": 44.65,
+          "low": 40.97,
+          "upper": 50.07,
+          "lower": 40.97,
+          "is_st": false
+        },
+        {
+          "code": "603668",
+          "name": "天马科技",
+          "close": 4.3,
+          "high": 4.91,
+          "low": 4.3,
+          "upper": 5.26,
+          "lower": 4.3,
+          "is_st": false
+        },
+        {
+          "code": "603955",
+          "name": "灵动股份",
+          "close": 31.86,
+          "high": 35.66,
+          "low": 31.86,
+          "upper": 38.94,
+          "lower": 31.86,
+          "is_st": false
+        },
+        {
+          "code": "605255",
+          "name": "天普股份",
+          "close": 33.8,
+          "high": 33.8,
+          "low": 33.8,
+          "upper": 41.31,
+          "lower": 33.8,
+          "is_st": false
+        },
+        {
+          "code": "000572",
+          "name": "海马汽车",
+          "close": 3.2,
+          "high": 3.43,
+          "low": 3.2,
+          "upper": 3.91,
+          "lower": 3.2,
+          "is_st": false
+        },
+        {
+          "code": "000586",
+          "name": "汇源通信",
+          "close": 10.22,
+          "high": 10.88,
+          "low": 10.22,
+          "upper": 12.49,
+          "lower": 10.22,
+          "is_st": false
+        },
+        {
+          "code": "000890",
+          "name": "法尔胜",
+          "close": 4.11,
+          "high": 4.49,
+          "low": 4.11,
+          "upper": 5.03,
+          "lower": 4.11,
+          "is_st": false
+        },
+        {
+          "code": "000926",
+          "name": "福星股份",
+          "close": 0.62,
+          "high": 0.62,
+          "low": 0.62,
+          "upper": 0.76,
+          "lower": 0.62,
+          "is_st": false
+        },
+        {
+          "code": "002036",
+          "name": "联创电子",
+          "close": 3.98,
+          "high": 4.41,
+          "low": 3.98,
+          "upper": 4.86,
+          "lower": 3.98,
+          "is_st": false
+        },
+        {
+          "code": "002045",
+          "name": "国光电器",
+          "close": 12.0,
+          "high": 13.2,
+          "low": 12.0,
+          "upper": 14.66,
+          "lower": 12.0,
+          "is_st": false
+        },
+        {
+          "code": "002146",
+          "name": "荣盛发展",
+          "close": 0.5,
+          "high": 0.5,
+          "low": 0.5,
+          "upper": 0.61,
+          "lower": 0.5,
+          "is_st": false
+        },
+        {
+          "code": "002269",
+          "name": "美邦服饰",
+          "close": 0.68,
+          "high": 0.68,
+          "low": 0.68,
+          "upper": 0.84,
+          "lower": 0.68,
+          "is_st": false
+        },
+        {
+          "code": "002607",
+          "name": "中公教育",
+          "close": 1.25,
+          "high": 1.39,
+          "low": 1.25,
+          "upper": 1.53,
+          "lower": 1.25,
+          "is_st": false
+        },
+        {
+          "code": "002931",
+          "name": "锋龙股份",
+          "close": 50.39,
+          "high": 55.98,
+          "low": 50.39,
+          "upper": 61.59,
+          "lower": 50.39,
+          "is_st": false
+        },
+        {
+          "code": "003013",
+          "name": "地铁设计",
+          "close": 24.44,
+          "high": 27.28,
+          "low": 24.44,
+          "upper": 29.88,
+          "lower": 24.44,
+          "is_st": false
+        }
+      ],
+      "definition": "按板块/ST规则与前收盘0.01元四舍五入复算；排除N/C/U；非ST口径单列。属于收盘代理而非交易所事件表。"
+    }
+  },
+  "observations": [
+    {
+      "code": "sh.603650",
+      "date": "2026-12-23",
+      "name": "彤程新材",
+      "open": 46.0,
+      "high": 50.75,
+      "low": 46.0,
+      "close": 49.51,
+      "preclose": 46.14,
+      "pctChg": 7.30385782401386,
+      "volume": 36525878.0,
+      "amount": 1818414650.0,
+      "volume_unit": "shares",
+      "provider": "sina_close_snapshot",
+      "adjustment": "none",
+      "quote_as_of": "2026-12-23T15:34:59+08:00",
+      "historical_only": true,
+      "code6": "603650",
+      "clv": 0.7389473684210522,
+      "amplitude_pct": 10.294755093194626,
+      "score": 9.566464749240286
+    },
+    {
+      "code": "sz.002490",
+      "date": "2026-12-23",
+      "name": "山东墨龙",
+      "open": 5.65,
+      "high": 6.05,
+      "low": 5.6,
+      "close": 5.94,
+      "preclose": 5.5,
+      "pctChg": 8.000000000000007,
+      "volume": 67348959.0,
+      "amount": 398977429.51,
+      "volume_unit": "shares",
+      "provider": "sina_close_snapshot",
+      "adjustment": "none",
+      "quote_as_of": "2026-12-23T15:35:00+08:00",
+      "historical_only": true,
+      "code6": "002490",
+      "clv": 0.7555555555555569,
+      "amplitude_pct": 8.181818181818185,
+      "score": 9.154532985065563
+    }
+  ],
+  "quote_crosschecks": {
+    "603650": {
+      "sina_close": 49.51,
+      "tencent": {
+        "name": "彤程新材",
+        "code": "603650",
+        "close": 49.51,
+        "previous_close": 46.14,
+        "open": 46.0,
+        "quote_time": "20261223161437",
+        "change": 3.37,
+        "change_pct": 7.3,
+        "high": 50.75,
+        "low": 46.0
+      },
+      "ohlc_exact_match": true
+    },
+    "002490": {
+      "sina_close": 5.94,
+      "tencent": {
+        "name": "山东墨龙",
+        "code": "002490",
+        "close": 5.94,
+        "previous_close": 5.5,
+        "open": 5.65,
+        "quote_time": "20261223161433",
+        "change": 0.44,
+        "change_pct": 8.0,
+        "high": 6.05,
+        "low": 5.6
+      },
+      "ohlc_exact_match": true
+    }
+  },
+  "continuity": {
+    "retained_codes": [
+      "000573",
+      "000795",
+      "002101",
+      "002918",
+      "603696"
+    ],
+    "three_day_codes": [
+      "000573"
+    ]
+  },
+  "historical_validation": {
+    "source_report_id": "market-review-20261222-close-v1",
+    "scenario": "下行情景触发",
+    "stocks": [
+      {
+        "code": "002368",
+        "name": "太极股份",
+        "anchor": 17.07,
+        "open": 16.62,
+        "high": 18.77,
+        "low": 15.36,
+        "close": 18.36,
+        "close_change_pct": 7.557117750439368,
+        "kept_close": true,
+        "abandon_touched_daily": true,
+        "path_order_unverified": true,
+        "actual_fill_verified": false
+      },
+      {
+        "code": "000700",
+        "name": "模塑科技",
+        "anchor": 19.71,
+        "open": 19.74,
+        "high": 20.52,
+        "low": 19.02,
+        "close": 19.5,
+        "close_change_pct": -1.0654490106544956,
+        "kept_close": false,
+        "abandon_touched_daily": false,
+        "path_order_unverified": true,
+        "actual_fill_verified": false
+      }
+    ]
+  },
+  "sources": {
+    "sina": {
+      "checked": 5227,
+      "verified": 5214,
+      "errors": 13,
+      "coverage_ratio": 0.997513
+    },
+    "baostock": {
+      "provider": "baostock",
+      "trade_date": "2026-12-23",
+      "ok": false,
+      "status": "blocked",
+      "reason": "ModuleNotFoundError: baostock SDK unavailable in this executor; no concurrent login attempted",
+      "attempts": 0,
+      "independent_fallback": "sina_close_snapshot"
+    },
+    "tencent_url": "https://qt.gtimg.cn/q=sh000001,sz399001,sz399006,sh000688,sh603650,sz002490",
+    "eastmoney": {
+      "top_url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&fs=m%3A90%2Bt%3A2&fltt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf104%2Cf105%2Cf124&fid=f3&po=1",
+      "bottom_url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&fs=m%3A90%2Bt%3A2&fltt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf104%2Cf105%2Cf124&fid=f3&po=0",
+      "top": [
+        {
+          "f2": 688.42,
+          "f3": 3.51,
+          "f6": 1257140816.0,
+          "f12": "BK1514",
+          "f14": "水产养殖",
+          "f104": 2,
+          "f105": 1,
+          "f124": 1798011597
+        },
+        {
+          "f2": 3891.55,
+          "f3": 3.5,
+          "f6": 1909786749.0,
+          "f12": "BK1443",
+          "f14": "橡胶助剂",
+          "f104": 1,
+          "f105": 1,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1378.57,
+          "f3": 2.92,
+          "f6": 1818903883.0,
+          "f12": "BK1559",
+          "f14": "餐饮",
+          "f104": 3,
+          "f105": 1,
+          "f124": 1798011597
+        },
+        {
+          "f2": 427.57,
+          "f3": 1.68,
+          "f6": 61079202.0,
+          "f12": "BK1356",
+          "f14": "其他饰品",
+          "f104": 1,
+          "f105": 1,
+          "f124": 1798011597
+        },
+        {
+          "f2": 974.52,
+          "f3": 1.53,
+          "f6": 1520607555.0,
+          "f12": "BK1260",
+          "f14": "渔业",
+          "f104": 3,
+          "f105": 3,
+          "f124": 1798011597
+        },
+        {
+          "f2": 498.34,
+          "f3": 1.51,
+          "f6": 113730639.0,
+          "f12": "BK1347",
+          "f14": "纺织鞋类制造",
+          "f104": 1,
+          "f105": 0,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1728.64,
+          "f3": 1.4,
+          "f6": 8435861564.0,
+          "f12": "BK1609",
+          "f14": "城商行Ⅲ",
+          "f104": 15,
+          "f105": 0,
+          "f124": 1798011597
+        },
+        {
+          "f2": 3724.67,
+          "f3": 1.22,
+          "f6": 11500836177.0,
+          "f12": "BK1611",
+          "f14": "国有大型银行Ⅲ",
+          "f104": 6,
+          "f105": 0,
+          "f124": 1798011597
+        },
+        {
+          "f2": 4604.07,
+          "f3": 1.18,
+          "f6": 33770766571.0,
+          "f12": "BK1283",
+          "f14": "银行",
+          "f104": 40,
+          "f105": 0,
+          "f124": 1798011597
+        },
+        {
+          "f2": 4604.07,
+          "f3": 1.18,
+          "f6": 33770766571.0,
+          "f12": "BK0475",
+          "f14": "银行Ⅱ",
+          "f104": 40,
+          "f105": 0,
+          "f124": 1798011597
+        },
+        {
+          "f2": 2590.56,
+          "f3": 1.13,
+          "f6": 11647233588.0,
+          "f12": "BK1610",
+          "f14": "股份制银行Ⅲ",
+          "f104": 9,
+          "f105": 0,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1309.18,
+          "f3": 1.12,
+          "f6": 5318339248.0,
+          "f12": "BK1358",
+          "f14": "保险Ⅲ",
+          "f104": 5,
+          "f105": 0,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1309.18,
+          "f3": 1.12,
+          "f6": 5318339248.0,
+          "f12": "BK0474",
+          "f14": "保险Ⅱ",
+          "f104": 5,
+          "f105": 0,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1661.71,
+          "f3": 0.89,
+          "f6": 2503910035.0,
+          "f12": "BK1481",
+          "f14": "港口",
+          "f104": 13,
+          "f105": 4,
+          "f124": 1798011597
+        },
+        {
+          "f2": 491.35,
+          "f3": 0.84,
+          "f6": 2186835240.0,
+          "f12": "BK1612",
+          "f14": "农商行Ⅲ",
+          "f104": 10,
+          "f105": 0,
+          "f124": 1798011597
+        },
+        {
+          "f2": 2375.7,
+          "f3": 0.7,
+          "f6": 470435560.0,
+          "f12": "BK1532",
+          "f14": "金属包装",
+          "f104": 2,
+          "f105": 5,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1217.73,
+          "f3": 0.56,
+          "f6": 1033467976.0,
+          "f12": "BK1538",
+          "f14": "瓷砖地板",
+          "f104": 3,
+          "f105": 8,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1865.31,
+          "f3": 0.45,
+          "f6": 1379737318.0,
+          "f12": "BK1449",
+          "f14": "冰洗",
+          "f104": 5,
+          "f105": 2,
+          "f124": 1798011597
+        },
+        {
+          "f2": 3261.21,
+          "f3": 0.43,
+          "f6": 5345220984.0,
+          "f12": "BK1239",
+          "f14": "白色家电",
+          "f104": 8,
+          "f105": 3,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1023.2,
+          "f3": 0.42,
+          "f6": 1893483285.0,
+          "f12": "BK1623",
+          "f14": "钼",
+          "f104": 2,
+          "f105": 1,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1099.86,
+          "f3": 0.39,
+          "f6": 2164458708.0,
+          "f12": "BK1587",
+          "f14": "电信运营商",
+          "f104": 2,
+          "f105": 0,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1417.68,
+          "f3": 0.39,
+          "f6": 1489611416.0,
+          "f12": "BK1485",
+          "f14": "铁路运输",
+          "f104": 3,
+          "f105": 1,
+          "f124": 1798011597
+        },
+        {
+          "f2": 15368.77,
+          "f3": 0.38,
+          "f6": 3965483665.0,
+          "f12": "BK1450",
+          "f14": "空调",
+          "f104": 3,
+          "f105": 1,
+          "f124": 1798011597
+        },
+        {
+          "f2": 5392.53,
+          "f3": 0.36,
+          "f6": 1199909233.0,
+          "f12": "BK1489",
+          "f14": "快递",
+          "f104": 3,
+          "f105": 1,
+          "f124": 1798011597
+        },
+        {
+          "f2": 2744.07,
+          "f3": 0.32,
+          "f6": 1498692406.0,
+          "f12": "BK1483",
+          "f14": "高速公路",
+          "f104": 16,
+          "f105": 5,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1381.86,
+          "f3": 0.22,
+          "f6": 603006589.0,
+          "f12": "BK1573",
+          "f14": "油田服务",
+          "f104": 4,
+          "f105": 2,
+          "f124": 1798011597
+        },
+        {
+          "f2": 3339.65,
+          "f3": 0.19,
+          "f6": 3412619417.0,
+          "f12": "BK1569",
+          "f14": "炼油化工",
+          "f104": 7,
+          "f105": 2,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1460.18,
+          "f3": 0.17,
+          "f6": 1925081377.0,
+          "f12": "BK1491",
+          "f14": "端到端供应链服务",
+          "f104": 2,
+          "f105": 6,
+          "f124": 1798011597
+        },
+        {
+          "f2": 824.13,
+          "f3": 0.11,
+          "f6": 200327257.0,
+          "f12": "BK1548",
+          "f14": "综合电商",
+          "f104": 1,
+          "f105": 1,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1588.13,
+          "f3": 0.09,
+          "f6": 1966259517.0,
+          "f12": "BK1275",
+          "f14": "油服工程",
+          "f104": 6,
+          "f105": 5,
+          "f124": 1798011597
+        },
+        {
+          "f2": 11926.52,
+          "f3": 0.03,
+          "f6": 8177202016.0,
+          "f12": "BK0450",
+          "f14": "航运港口",
+          "f104": 19,
+          "f105": 18,
+          "f124": 1798011597
+        },
+        {
+          "f2": 5804.02,
+          "f3": 0.0,
+          "f6": 336778400.0,
+          "f12": "BK1372",
+          "f14": "冶钢辅料",
+          "f104": 2,
+          "f105": 2,
+          "f124": 1798011597
+        },
+        {
+          "f2": 8398.77,
+          "f3": -0.01,
+          "f6": 4062770708.0,
+          "f12": "BK0421",
+          "f14": "铁路公路",
+          "f104": 22,
+          "f105": 11,
+          "f124": 1798011597
+        },
+        {
+          "f2": 3861.51,
+          "f3": -0.02,
+          "f6": 6159809742.0,
+          "f12": "BK1393",
+          "f14": "工程机械整机",
+          "f104": 12,
+          "f105": 10,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1504.98,
+          "f3": -0.07,
+          "f6": 1363252928.0,
+          "f12": "BK1572",
+          "f14": "油气及炼化工程",
+          "f104": 2,
+          "f105": 3,
+          "f124": 1798011597
+        },
+        {
+          "f2": 4924.78,
+          "f3": -0.07,
+          "f6": 3165407622.0,
+          "f12": "BK1576",
+          "f14": "调味发酵品Ⅲ",
+          "f104": 5,
+          "f105": 10,
+          "f124": 1798011597
+        },
+        {
+          "f2": 4924.78,
+          "f3": -0.07,
+          "f6": 3165407622.0,
+          "f12": "BK1278",
+          "f14": "调味发酵品Ⅱ",
+          "f104": 5,
+          "f105": 10,
+          "f124": 1798011597
+        },
+        {
+          "f2": 2368.9,
+          "f3": -0.08,
+          "f6": 6690547016.0,
+          "f12": "BK1493",
+          "f14": "动力煤",
+          "f104": 10,
+          "f105": 7,
+          "f124": 1798011597
+        },
+        {
+          "f2": 2158.27,
+          "f3": -0.14,
+          "f6": 2405661511.0,
+          "f12": "BK1271",
+          "f14": "酒店餐饮",
+          "f104": 3,
+          "f105": 6,
+          "f124": 1798011597
+        },
+        {
+          "f2": 728.5,
+          "f3": -0.16,
+          "f6": 118427026.0,
+          "f12": "BK1469",
+          "f14": "涂料",
+          "f104": 1,
+          "f105": 1,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1919.51,
+          "f3": -0.18,
+          "f6": 1800700469.0,
+          "f12": "BK1306",
+          "f14": "蓄电池及其他电池",
+          "f104": 4,
+          "f105": 5,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1944.15,
+          "f3": -0.25,
+          "f6": 168512007.0,
+          "f12": "BK1568",
+          "f14": "人力资源服务",
+          "f104": 1,
+          "f105": 2,
+          "f124": 1798011597
+        },
+        {
+          "f2": 2343.28,
+          "f3": -0.26,
+          "f6": 5969227809.0,
+          "f12": "BK1457",
+          "f14": "厨房小家电",
+          "f104": 4,
+          "f105": 7,
+          "f124": 1798011597
+        },
+        {
+          "f2": 3942.01,
+          "f3": -0.28,
+          "f6": 2178062481.0,
+          "f12": "BK1453",
+          "f14": "彩电",
+          "f104": 1,
+          "f105": 2,
+          "f124": 1798011597
+        },
+        {
+          "f2": 3071.78,
+          "f3": -0.36,
+          "f6": 555567249.0,
+          "f12": "BK1365",
+          "f14": "租赁",
+          "f104": 2,
+          "f105": 1,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1760.32,
+          "f3": -0.36,
+          "f6": 1787758986.0,
+          "f12": "BK1434",
+          "f14": "钾肥",
+          "f104": 2,
+          "f105": 2,
+          "f124": 1798011597
+        },
+        {
+          "f2": 631.63,
+          "f3": -0.37,
+          "f6": 1554935825.0,
+          "f12": "BK1300",
+          "f14": "院线",
+          "f104": 1,
+          "f105": 4,
+          "f124": 1798011597
+        },
+        {
+          "f2": 2323.73,
+          "f3": -0.39,
+          "f6": 19898579386.0,
+          "f12": "BK1210",
+          "f14": "交通运输",
+          "f104": 58,
+          "f105": 73,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1344.09,
+          "f3": -0.41,
+          "f6": 620017856.0,
+          "f12": "BK1452",
+          "f14": "卫浴电器",
+          "f104": 1,
+          "f105": 2,
+          "f124": 1798011597
+        },
+        {
+          "f2": 3976.16,
+          "f3": -0.42,
+          "f6": 5162443050.0,
+          "f12": "BK1380",
+          "f14": "水力发电",
+          "f104": 6,
+          "f105": 5,
+          "f124": 1798011597
+        }
+      ],
+      "bottom": [
+        {
+          "f2": 681.69,
+          "f3": -6.13,
+          "f6": 281991153.0,
+          "f12": "BK1510",
+          "f14": "其他养殖",
+          "f104": 0,
+          "f105": 3,
+          "f124": 1798011597
+        },
+        {
+          "f2": 16127.56,
+          "f3": -5.3,
+          "f6": 11198273359.0,
+          "f12": "BK1592",
+          "f14": "通信线缆及配套",
+          "f104": 0,
+          "f105": 14,
+          "f124": 1798011597
+        },
+        {
+          "f2": 934.38,
+          "f3": -5.1,
+          "f6": 365385729.0,
+          "f12": "BK1321",
+          "f14": "火电设备",
+          "f104": 0,
+          "f105": 3,
+          "f124": 1798011597
+        },
+        {
+          "f2": 3067.22,
+          "f3": -4.83,
+          "f6": 1388856129.0,
+          "f12": "BK1598",
+          "f14": "疫苗",
+          "f104": 0,
+          "f105": 11,
+          "f124": 1798011597
+        },
+        {
+          "f2": 799.79,
+          "f3": -4.81,
+          "f6": 124735717.0,
+          "f12": "BK1556",
+          "f14": "教育运营及其他",
+          "f104": 0,
+          "f105": 1,
+          "f124": 1798011597
+        },
+        {
+          "f2": 699.78,
+          "f3": -4.79,
+          "f6": 171341111.0,
+          "f12": "BK1458",
+          "f14": "个护小家电",
+          "f104": 0,
+          "f105": 4,
+          "f124": 1798011597
+        },
+        {
+          "f2": 9564.56,
+          "f3": -4.7,
+          "f6": 63343050002.0,
+          "f12": "BK1591",
+          "f14": "通信网络设备及器件",
+          "f104": 1,
+          "f105": 38,
+          "f124": 1798011597
+        },
+        {
+          "f2": 4848.28,
+          "f3": -4.67,
+          "f6": 11762862673.0,
+          "f12": "BK1330",
+          "f14": "模拟芯片设计",
+          "f104": 0,
+          "f105": 37,
+          "f124": 1798011597
+        },
+        {
+          "f2": 8959.3,
+          "f3": -4.54,
+          "f6": 45404572386.0,
+          "f12": "BK1340",
+          "f14": "印制电路板",
+          "f104": 0,
+          "f105": 47,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1826.54,
+          "f3": -4.47,
+          "f6": 915184408.0,
+          "f12": "BK1546",
+          "f14": "电商服务",
+          "f104": 0,
+          "f105": 8,
+          "f124": 1798011597
+        },
+        {
+          "f2": 2447.69,
+          "f3": -4.3,
+          "f6": 1073899227.0,
+          "f12": "BK1473",
+          "f14": "园林工程",
+          "f104": 1,
+          "f105": 9,
+          "f124": 1798011597
+        },
+        {
+          "f2": 4016.78,
+          "f3": -4.28,
+          "f6": 1450292006.0,
+          "f12": "BK1557",
+          "f14": "培训教育",
+          "f104": 2,
+          "f105": 10,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1163.67,
+          "f3": -4.26,
+          "f6": 1938481674.0,
+          "f12": "BK1391",
+          "f14": "综合环境治理",
+          "f104": 0,
+          "f105": 20,
+          "f124": 1798011597
+        },
+        {
+          "f2": 41649.59,
+          "f3": -4.23,
+          "f6": 52483891829.0,
+          "f12": "BK0459",
+          "f14": "元件",
+          "f104": 0,
+          "f105": 66,
+          "f124": 1798011597
+        },
+        {
+          "f2": 6149.13,
+          "f3": -4.11,
+          "f6": 19449080996.0,
+          "f12": "BK1448",
+          "f14": "横向通用软件",
+          "f104": 2,
+          "f105": 39,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1372.25,
+          "f3": -4.09,
+          "f6": 1049976880.0,
+          "f12": "BK1341",
+          "f14": "房产租赁经纪",
+          "f104": 0,
+          "f105": 2,
+          "f124": 1798011597
+        },
+        {
+          "f2": 517.64,
+          "f3": -3.93,
+          "f6": 1732701303.0,
+          "f12": "BK0740",
+          "f14": "教育",
+          "f104": 2,
+          "f105": 14,
+          "f124": 1798011597
+        },
+        {
+          "f2": 5524.91,
+          "f3": -3.93,
+          "f6": 5560093532.0,
+          "f12": "BK1410",
+          "f14": "其他自动化设备",
+          "f104": 1,
+          "f105": 31,
+          "f124": 1798011597
+        },
+        {
+          "f2": 179.33,
+          "f3": -3.85,
+          "f6": 39268858.0,
+          "f12": "BK1305",
+          "f14": "燃料电池",
+          "f104": 0,
+          "f105": 1,
+          "f124": 1798011597
+        },
+        {
+          "f2": 10491.26,
+          "f3": -3.84,
+          "f6": 28686093044.0,
+          "f12": "BK1338",
+          "f14": "消费电子零部件及组装",
+          "f104": 4,
+          "f105": 81,
+          "f124": 1798011597
+        },
+        {
+          "f2": 17335.21,
+          "f3": -3.83,
+          "f6": 88905392334.0,
+          "f12": "BK0448",
+          "f14": "通信设备",
+          "f104": 7,
+          "f105": 87,
+          "f124": 1798011597
+        },
+        {
+          "f2": 3495.87,
+          "f3": -3.8,
+          "f6": 2185338826.0,
+          "f12": "BK1232",
+          "f14": "航天装备Ⅱ",
+          "f104": 0,
+          "f105": 9,
+          "f124": 1798011597
+        },
+        {
+          "f2": 3495.87,
+          "f3": -3.8,
+          "f6": 2185338826.0,
+          "f12": "BK1385",
+          "f14": "航天装备Ⅲ",
+          "f104": 0,
+          "f105": 9,
+          "f124": 1798011597
+        },
+        {
+          "f2": 2464.8,
+          "f3": -3.78,
+          "f6": 1589126948.0,
+          "f12": "BK1425",
+          "f14": "胶黏剂及胶带",
+          "f104": 0,
+          "f105": 6,
+          "f124": 1798011597
+        },
+        {
+          "f2": 8582.6,
+          "f3": -3.71,
+          "f6": 9373959539.0,
+          "f12": "BK1408",
+          "f14": "机器人",
+          "f104": 0,
+          "f105": 23,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1658.88,
+          "f3": -3.7,
+          "f6": 33381191885.0,
+          "f12": "BK1037",
+          "f14": "消费电子",
+          "f104": 5,
+          "f105": 91,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1382.02,
+          "f3": -3.67,
+          "f6": 6678641520.0,
+          "f12": "BK1346",
+          "f14": "住宅开发",
+          "f104": 4,
+          "f105": 53,
+          "f124": 1798011597
+        },
+        {
+          "f2": 5873.62,
+          "f3": -3.62,
+          "f6": 101654891831.0,
+          "f12": "BK1215",
+          "f14": "通信",
+          "f104": 13,
+          "f105": 122,
+          "f124": 1798011597
+        },
+        {
+          "f2": 2819.08,
+          "f3": -3.61,
+          "f6": 4388451884.0,
+          "f12": "BK1439",
+          "f14": "膜材料",
+          "f104": 2,
+          "f105": 17,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1517.53,
+          "f3": -3.6,
+          "f6": 4332800530.0,
+          "f12": "BK1315",
+          "f14": "光伏电池组件",
+          "f104": 2,
+          "f105": 21,
+          "f124": 1798011597
+        },
+        {
+          "f2": 12530.98,
+          "f3": -3.55,
+          "f6": 6131226628.0,
+          "f12": "BK1409",
+          "f14": "激光设备",
+          "f104": 1,
+          "f105": 11,
+          "f124": 1798011597
+        },
+        {
+          "f2": 2623.11,
+          "f3": -3.55,
+          "f6": 2614386839.0,
+          "f12": "BK1619",
+          "f14": "其他金属新材料",
+          "f104": 0,
+          "f105": 19,
+          "f124": 1798011597
+        },
+        {
+          "f2": 2031.36,
+          "f3": -3.55,
+          "f6": 159966290729.0,
+          "f12": "BK1036",
+          "f14": "半导体",
+          "f104": 10,
+          "f105": 179,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1644.43,
+          "f3": -3.55,
+          "f6": 296700443.0,
+          "f12": "BK1463",
+          "f14": "水泥制品",
+          "f104": 0,
+          "f105": 7,
+          "f124": 1798011597
+        },
+        {
+          "f2": 2585.49,
+          "f3": -3.53,
+          "f6": 1676385179.0,
+          "f12": "BK1477",
+          "f14": "其他专业工程",
+          "f104": 0,
+          "f105": 14,
+          "f124": 1798011597
+        },
+        {
+          "f2": 9070.26,
+          "f3": -3.49,
+          "f6": 28396787970.0,
+          "f12": "BK1237",
+          "f14": "自动化设备",
+          "f104": 3,
+          "f105": 95,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1375.02,
+          "f3": -3.48,
+          "f6": 1044493861.0,
+          "f12": "BK1319",
+          "f14": "硅料硅片",
+          "f104": 0,
+          "f105": 6,
+          "f124": 1798011597
+        },
+        {
+          "f2": 10743.25,
+          "f3": -3.48,
+          "f6": 12527792055.0,
+          "f12": "BK1327",
+          "f14": "分立器件",
+          "f104": 2,
+          "f105": 16,
+          "f124": 1798011597
+        },
+        {
+          "f2": 19155.3,
+          "f3": -3.48,
+          "f6": 61661417444.0,
+          "f12": "BK1331",
+          "f14": "数字芯片设计",
+          "f104": 3,
+          "f105": 53,
+          "f124": 1798011597
+        },
+        {
+          "f2": 8685.91,
+          "f3": -3.46,
+          "f6": 7079319442.0,
+          "f12": "BK1339",
+          "f14": "被动元件",
+          "f104": 0,
+          "f105": 19,
+          "f124": 1798011597
+        },
+        {
+          "f2": 2916.97,
+          "f3": -3.45,
+          "f6": 10303487403.0,
+          "f12": "BK1329",
+          "f14": "集成电路制造",
+          "f104": 0,
+          "f105": 7,
+          "f124": 1798011597
+        },
+        {
+          "f2": 3741.93,
+          "f3": -3.45,
+          "f6": 8663757626.0,
+          "f12": "BK1589",
+          "f14": "通信应用增值服务",
+          "f104": 2,
+          "f105": 20,
+          "f124": 1798011597
+        },
+        {
+          "f2": 9888.71,
+          "f3": -3.44,
+          "f6": 297534067907.0,
+          "f12": "BK1201",
+          "f14": "电子",
+          "f104": 35,
+          "f105": 488,
+          "f124": 1798011597
+        },
+        {
+          "f2": 6324.56,
+          "f3": -3.44,
+          "f6": 10215463750.0,
+          "f12": "BK1328",
+          "f14": "集成电路封测",
+          "f104": 0,
+          "f105": 14,
+          "f124": 1798011597
+        },
+        {
+          "f2": 5037.37,
+          "f3": -3.42,
+          "f6": 2071186242.0,
+          "f12": "BK1317",
+          "f14": "光伏加工设备",
+          "f104": 0,
+          "f105": 11,
+          "f124": 1798011597
+        },
+        {
+          "f2": 9347.49,
+          "f3": -3.41,
+          "f6": 21136285167.0,
+          "f12": "BK1325",
+          "f14": "半导体材料",
+          "f104": 2,
+          "f105": 27,
+          "f124": 1798011597
+        },
+        {
+          "f2": 1874.66,
+          "f3": -3.38,
+          "f6": 714380989.0,
+          "f12": "BK1406",
+          "f14": "印刷包装机械",
+          "f104": 0,
+          "f105": 12,
+          "f124": 1798011597
+        },
+        {
+          "f2": 969.21,
+          "f3": -3.37,
+          "f6": 1096716175.0,
+          "f12": "BK1536",
+          "f14": "综合包装",
+          "f104": 0,
+          "f105": 7,
+          "f124": 1798011597
+        },
+        {
+          "f2": 11124.81,
+          "f3": -3.36,
+          "f6": 7590094683.0,
+          "f12": "BK1223",
+          "f14": "其他电子Ⅱ",
+          "f104": 1,
+          "f105": 32,
+          "f124": 1798011597
+        },
+        {
+          "f2": 11124.81,
+          "f3": -3.36,
+          "f6": 7590094683.0,
+          "f12": "BK1336",
+          "f14": "其他电子Ⅲ",
+          "f104": 1,
+          "f105": 32,
+          "f124": 1798011597
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "13 frozen codes have no validated same-day close",
+    "limit statistics are close-price proxies, not official event rows",
+    "no tick/order/auction evidence",
+    "announcement PDFs not individually read"
+  ],
+  "rule_version": "market_review_close_v11_shsz_verified_denominator",
+  "snapshot_archive": {
+    "path": "docs/research/market-review-20261223-sina-full-compact.json.gz",
+    "sha256_uncompressed": "7bf8062fc863d710382029e1dfc60e88d56c18a286715a746756514596809196",
+    "bytes": 432774
+  },
+  "announcement_audit": {
+    "path": "docs/research/market-review-20261223-announcement-audit.json",
+    "retrieved_at": "2026-12-23T08:53:19+00:00",
+    "source": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+    "query_window": "2026-11-23~2026-12-23",
+    "items": {
+      "603650": {
+        "name": "彤程新材",
+        "ok": true,
+        "count": 4,
+        "flags": [
+          {
+            "title": "彤程新材关于年度预计融资担保进展的公告",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225702415.PDF"
+          },
+          {
+            "title": "彤程新材关于增加2026年度日常关联交易预计额度及预计2027年1-5月日常关联交易额度的公告",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225691926.PDF"
+          }
+        ]
+      },
+      "002490": {
+        "name": "山东墨龙",
+        "ok": true,
+        "count": 1,
+        "flags": []
+      }
+    },
+    "limitations": [
+      "精确代码限定窗口；标题仅作风险筛查，不将未读PDF正文写成事实。"
+    ]
+  }
+}
