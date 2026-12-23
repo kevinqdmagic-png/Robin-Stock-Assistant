@@ -21514,6 +21514,60 @@
       "analysis_completed": false,
       "eligible_for_integrated_research": false,
       "reason_code": "not_a_verified_trading_session"
+    },
+    {
+      "id": "market-review-20261223-close-v1-receipt",
+      "run_id": "market-review-20261223-close-v1",
+      "task_id": "market_review",
+      "date": "2026-12-23",
+      "trigger": "scheduled",
+      "started_at": "2026-12-23T16:51:51+08:00",
+      "completed_at": "2026-12-23T16:51:51+08:00",
+      "recorded_at": "2026-12-23T16:51:51+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "summary": "沪深5214/5227；上涨695/下跌4478；非ST复算封板32、炸板23、跌停24。",
+      "report_ids": [
+        "market-review-20261223-close-v1"
+      ],
+      "recommendation_ids": [],
+      "sources": [
+        "docs/research/market-review-20261223-evidence.json",
+        "docs/research/market-review-20261223-sina-full-compact.json.gz",
+        "backend/data/market_source_status/baostock-2026-12-23.json",
+        "https://qt.gtimg.cn/q=sh000001,sz399001,sz399006,sh000688,sh603650,sz002490",
+        "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&fs=m%3A90%2Bt%3A2&fltt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf104%2Cf105%2Cf124&fid=f3&po=1",
+        "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&fs=m%3A90%2Bt%3A2&fltt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf104%2Cf105%2Cf124&fid=f3&po=0",
+        "docs/research/market-review-20261223-announcement-audit.json"
+      ]
+    },
+    {
+      "id": "market-review-20261222-scenario-validation-20261223-v1-receipt",
+      "run_id": "market-review-20261222-scenario-validation-20261223-v1",
+      "task_id": "market_review",
+      "date": "2026-12-22",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-23T16:51:51+08:00",
+      "completed_at": "2026-12-23T16:51:51+08:00",
+      "recorded_at": "2026-12-23T16:51:51+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "下行情景触发；仅价格观察。",
+      "report_ids": [
+        "market-review-20261222-scenario-validation-20261223-v1"
+      ],
+      "recommendation_ids": [],
+      "sources": [
+        "docs/research/market-review-20261223-evidence.json",
+        "docs/research/market-review-20261223-sina-full-compact.json.gz",
+        "backend/data/market_source_status/baostock-2026-12-23.json",
+        "https://qt.gtimg.cn/q=sh000001,sz399001,sz399006,sh000688,sh603650,sz002490",
+        "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&fs=m%3A90%2Bt%3A2&fltt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf104%2Cf105%2Cf124&fid=f3&po=1",
+        "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&fs=m%3A90%2Bt%3A2&fltt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf104%2Cf105%2Cf124&fid=f3&po=0",
+        "docs/research/market-review-20261223-announcement-audit.json"
+      ]
     }
   ]
 }
