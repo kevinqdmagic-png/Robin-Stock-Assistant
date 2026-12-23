@@ -21568,6 +21568,25 @@
         "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&fs=m%3A90%2Bt%3A2&fltt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf104%2Cf105%2Cf124&fid=f3&po=0",
         "docs/research/market-review-20261223-announcement-audit.json"
       ]
+    },
+    {
+      "id": "late_pair-20261223-gh-51353998993",
+      "run_id": "github-actions-51353998993",
+      "task_id": "late_pair",
+      "date": "2026-12-23",
+      "trigger": "scheduled",
+      "started_at": "2026-12-23T22:18:34.930944+08:00",
+      "recorded_at": "2026-12-23T22:18:35.261611+08:00",
+      "status": "waiting",
+      "summary": "GitHub调度检查：非已核验的交易时段，未运行选股；实际检查北京时间 22:18:34。",
+      "report_ids": [],
+      "recommendation_ids": [],
+      "sources": [
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/51353998993"
+      ],
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "reason_code": "not_a_verified_trading_session"
     }
   ]
 }
