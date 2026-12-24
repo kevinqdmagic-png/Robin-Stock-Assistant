@@ -22519,6 +22519,43 @@
       "analysis_completed": false,
       "eligible_for_integrated_research": false,
       "research_coverage": "historical_universe_partial"
+    },
+    {
+      "id": "learning-review-20261224-full-v1-receipt",
+      "run_id": "learning-review-20261224-full-v1",
+      "task_id": "learning_review",
+      "date": "2026-12-24",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-25T03:07:09+08:00",
+      "completed_at": "2026-12-25T03:07:09+08:00",
+      "recorded_at": "2026-12-25T03:07:09+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "summary": "32条新到期结果；同日对照与早尾同股复核；无成交净收益或调权。",
+      "report_ids": [
+        "learning-review-20261224-full-v1"
+      ],
+      "recommendation_ids": [],
+      "execution_claim": "published_complete_receipt"
+    },
+    {
+      "id": "learning-review-20261208-full-path-supplement-v1-receipt",
+      "run_id": "learning-review-20261208-full-path-supplement-v1",
+      "task_id": "learning_review",
+      "date": "2026-12-08",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-25T03:07:09+08:00",
+      "completed_at": "2026-12-25T03:07:09+08:00",
+      "recorded_at": "2026-12-25T03:07:09+08:00",
+      "status": "partial",
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "summary": "四条原观察补齐40条日线；历史全模块仍partial。",
+      "report_ids": [
+        "learning-review-20261208-full-path-supplement-v1"
+      ],
+      "recommendation_ids": []
     }
   ]
 }
