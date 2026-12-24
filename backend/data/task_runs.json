@@ -21994,6 +21994,68 @@
         "https://push2ex.eastmoney.com/getTopicZTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261224",
         "https://push2ex.eastmoney.com/getTopicZBPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261224"
       ]
+    },
+    {
+      "id": "volume-price-20261224-close-v1-receipt",
+      "run_id": "volume-price-20261224-close-v1",
+      "task_id": "volume_price",
+      "date": "2026-12-24",
+      "trigger": "scheduled",
+      "started_at": "2026-12-24T18:23:20+08:00",
+      "completed_at": "2026-12-24T18:25:59+08:00",
+      "recorded_at": "2026-12-24T18:25:59+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "summary": "沪深5213/5228，广池有效120/120，深池28，合格分钟28/28",
+      "report_ids": [
+        "volume-price-20261224-close-v1"
+      ],
+      "recommendation_ids": [],
+      "sources": [
+        "docs/research/volume-price-20261224-evidence.json.gz",
+        "docs/research/market-review-20261224-sina-full-compact.json.gz",
+        "backend/data/market_source_status/baostock-2026-12-24.json",
+        "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml",
+        "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_vp=/CN_MarketDataService.getKLineData",
+        "https://qt.gtimg.cn/q=",
+        "docs/research/volume-price-20261224-daily-bars-1.json.gz",
+        "docs/research/volume-price-20261224-daily-bars-2.json.gz",
+        "docs/research/volume-price-20261224-daily-bars-3.json.gz",
+        "https://money.finance.sina.com.cn/corp/go.php/vCI_CorpOtherInfo/stockid/001278/menu_num/2.phtml",
+        "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.603667&klt=101&fqt=0&beg=20261224&end=20261224&lmt=100&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57"
+      ]
+    },
+    {
+      "id": "volume-price-20261214-followup-20261224-v1-receipt",
+      "run_id": "volume-price-20261214-followup-20261224-v1",
+      "task_id": "volume_price",
+      "date": "2026-12-14",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-24T18:23:20+08:00",
+      "completed_at": "2026-12-24T18:25:59+08:00",
+      "recorded_at": "2026-12-24T18:25:59+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "追加T+1/T+2/T+5/T+8价格变化与完整区间价格路径；无成交验证。",
+      "report_ids": [
+        "volume-price-20261214-followup-20261224-v1"
+      ],
+      "recommendation_ids": [],
+      "sources": [
+        "docs/research/volume-price-20261214-followup-20261224-evidence.json.gz",
+        "docs/research/volume-price-20261214-samples.json.gz",
+        "docs/research/market-review-20261224-sina-full-compact.json.gz",
+        "backend/data/sina_daily_full/2026-12-15.json",
+        "backend/data/sina_daily_full/2026-12-16.json",
+        "backend/data/sina_daily_full/2026-12-17.json",
+        "backend/data/sina_daily_full/2026-12-18.json",
+        "backend/data/sina_daily_full/2026-12-21.json",
+        "backend/data/sina_daily_full/2026-12-22.json",
+        "backend/data/sina_daily_full/2026-12-23.json"
+      ]
     }
   ]
 }
