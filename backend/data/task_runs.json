@@ -21928,6 +21928,72 @@
       "analysis_completed": false,
       "eligible_for_integrated_research": false,
       "reason_code": "not_a_verified_trading_session"
+    },
+    {
+      "id": "market-review-20261224-close-v1-receipt",
+      "run_id": "market-review-20261224-close-v1",
+      "task_id": "market_review",
+      "date": "2026-12-24",
+      "trigger": "scheduled",
+      "started_at": "2026-12-24T16:48:58+08:00",
+      "completed_at": "2026-12-24T16:50:02+08:00",
+      "recorded_at": "2026-12-24T16:50:02+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "summary": "沪深5213/5228；上涨2717/下跌2271；非ST复算封板63、炸板25、跌停15。",
+      "report_ids": [
+        "market-review-20261224-close-v1"
+      ],
+      "recommendation_ids": [],
+      "sources": [
+        "docs/research/market-review-20261224-evidence.json",
+        "docs/research/market-review-20261224-sina-full-compact.json.gz",
+        "backend/data/market_source_status/baostock-2026-12-24.json",
+        "https://qt.gtimg.cn/q=sh000001,sz399001,sz399006,sh000688,sh603667,sh688836",
+        "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&fs=m%3A90%2Bt%3A2&fltt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf104%2Cf105%2Cf124&fid=f3&po=1",
+        "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&fs=m%3A90%2Bt%3A2&fltt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf104%2Cf105%2Cf124&fid=f3&po=0",
+        "docs/research/market-review-20261224-announcement-audit.json",
+        "https://qt.gtimg.cn/q=sh603650,sz002490",
+        "https://api3.cls.cn/share/subject/1103?os=android&sv=813",
+        "https://fund.eastmoney.com/a/202612243963314698.html",
+        "https://static.cninfo.com.cn/finalpage/2026-12-23/1225739673.PDF",
+        "https://push2ex.eastmoney.com/getTopicZTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261224",
+        "https://push2ex.eastmoney.com/getTopicZBPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261224"
+      ]
+    },
+    {
+      "id": "market-review-20261223-scenario-validation-20261224-v1-receipt",
+      "run_id": "market-review-20261223-scenario-validation-20261224-v1",
+      "task_id": "market_review",
+      "date": "2026-12-23",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-24T16:48:58+08:00",
+      "completed_at": "2026-12-24T16:50:02+08:00",
+      "recorded_at": "2026-12-24T16:50:02+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "缩量修复：原上行量能条件未满足；是否达到‘显著缩量’原文无定量阈值，不追认震荡触发；仅价格观察。",
+      "report_ids": [
+        "market-review-20261223-scenario-validation-20261224-v1"
+      ],
+      "recommendation_ids": [],
+      "sources": [
+        "docs/research/market-review-20261224-evidence.json",
+        "docs/research/market-review-20261224-sina-full-compact.json.gz",
+        "backend/data/market_source_status/baostock-2026-12-24.json",
+        "https://qt.gtimg.cn/q=sh000001,sz399001,sz399006,sh000688,sh603667,sh688836",
+        "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&fs=m%3A90%2Bt%3A2&fltt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf104%2Cf105%2Cf124&fid=f3&po=1",
+        "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&fs=m%3A90%2Bt%3A2&fltt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf104%2Cf105%2Cf124&fid=f3&po=0",
+        "docs/research/market-review-20261224-announcement-audit.json",
+        "https://qt.gtimg.cn/q=sh603650,sz002490",
+        "https://api3.cls.cn/share/subject/1103?os=android&sv=813",
+        "https://fund.eastmoney.com/a/202612243963314698.html",
+        "https://static.cninfo.com.cn/finalpage/2026-12-23/1225739673.PDF",
+        "https://push2ex.eastmoney.com/getTopicZTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261224",
+        "https://push2ex.eastmoney.com/getTopicZBPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261224"
+      ]
     }
   ]
 }
