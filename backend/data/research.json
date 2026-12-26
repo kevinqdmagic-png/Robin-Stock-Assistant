@@ -128279,6 +128279,78 @@
       "date": "2026-12-25",
       "published_at": "2026-12-26T01:48:17+08:00",
       "run_id": "51824337860"
+    },
+    {
+      "id": "apk-polish-20261226-daily-research-0819",
+      "task_id": "apk_polish",
+      "track": "app_development",
+      "date": "2026-12-26",
+      "market_date": "2026-12-25",
+      "title": "0.8.19｜每日成果离线保护与状态区分",
+      "summary": "0.8.19｜每日成果离线保护与状态区分；固定签名发布已验",
+      "body": "研究交易日：2026-12-25｜发布时间：北京时间 2026-12-26 16:46（UTC+8）\n\n周六维护，不新增休市日行情、盘中观察或股票推荐。\n\n0.8.19（构建号38）修复每日成果在在线刷新失败时清空可读报告；离线回退保留当前日期已展开报告，应用级不完整响应也可回退到缓存。区分有报告可读与完整完成，缺价格显示未归档。固定签名、系统明暗主题、首页／自选／研究／验证四入口和本机自选均保留。\n\n固定证书签名校验通过，明暗主题模拟器与单测通过；正式资产 SHA-256 dc07c41ec49dd0ca361b817a0ec8e2b4f3c57e483f33d199a34fa7739309d798，3132123 字节。\n\n本正文记录客户端发布证据；任务中心生产部署以准确SHA和正文/回执实际读回为准。未进行实体手机安装。",
+      "sources": [
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/commit/c4dd55716bb469cc734cea9fba98f872ccc790c5",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/51923309820",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/51923309816",
+        "https://robin-stock-api-production.up.railway.app/health",
+        "https://robin-stock-api-production.up.railway.app/api/daily-results?date=2026-12-25",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/releases/tag/v0.8.19"
+      ],
+      "source_urls": [
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/commit/c4dd55716bb469cc734cea9fba98f872ccc790c5",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/51923309820",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/51923309816",
+        "https://robin-stock-api-production.up.railway.app/health",
+        "https://robin-stock-api-production.up.railway.app/api/daily-results?date=2026-12-25",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/releases/tag/v0.8.19"
+      ],
+      "report_type": "app_polish_release",
+      "status": "completed",
+      "published_at": "2026-12-26T16:46:35+08:00",
+      "recorded_at": "2026-12-26T16:46:35+08:00",
+      "run_id": "apk-polish-20261226-daily-research-0819",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "recommendation_ids": [],
+      "app_version": "0.8.19",
+      "version_code": 38,
+      "code_commit": "c4dd55716bb469cc734cea9fba98f872ccc790c5",
+      "android_run_id": 51923309820,
+      "research_run_id": 51923309816,
+      "secure_release_published": true,
+      "handset_verified": false,
+      "release_asset_sha256": "dc07c41ec49dd0ca361b817a0ec8e2b4f3c57e483f33d199a34fa7739309d798",
+      "release_asset_size_bytes": 3132123
+    },
+    {
+      "id": "market-review-20261225-cross-source-20261226-v1",
+      "task_id": "market_review",
+      "track": "market_review",
+      "date": "2026-12-25",
+      "market_date": "2026-12-25",
+      "title": "12月25日收盘｜BaoStock与新浪独立档案补验",
+      "summary": "12月24日/25日共同证券5213/5216只，OHLC与股数一致；原分母不变。",
+      "body": "研究交易日：2026-12-25｜发布时间：北京时间 2026-12-26 16:46（UTC+8）\n\n周六补验已有收盘复盘，原报告和原冻结不改。以两源同代码逐一核对未复权OHLC和股数：\n\n- 2026-12-24：交集 5213 只；OHLC及成交量不一致计数 0。\n- 2026-12-25：交集 5216 只；OHLC及成交量不一致计数 0。\n\n12月25日包围范围只差 BaoStock 多收录的 688815；[上交所上市公告](https://www.sse.com.cn/disclosure/announcement/listing/ipo/c/c_20261224_10842047.shtml)证实为当日上市，未加入既有冻结或生成推荐。只验证重叠分母，未追认全市场或更改原宽度。维科技术两源日线股数相同，不替代其分钟成交量证据。",
+      "sources": [
+        "docs/research/market-review-20261225-cross-source-20261226.json",
+        "https://www.sse.com.cn/disclosure/announcement/listing/ipo/c/c_20261224_10842047.shtml",
+        "backend/data/baostock/2026-12-24.json",
+        "docs/research/market-review-20261224-sina-full-compact.json.gz",
+        "backend/data/baostock/2026-12-25.json",
+        "docs/research/market-review-20261225-sina-full-compact.json.gz"
+      ],
+      "source_urls": [
+        "https://www.sse.com.cn/disclosure/announcement/listing/ipo/c/c_20261224_10842047.shtml"
+      ],
+      "report_type": "historical_validation",
+      "status": "completed",
+      "published_at": "2026-12-26T16:46:35+08:00",
+      "recorded_at": "2026-12-26T16:46:35+08:00",
+      "run_id": "market-review-20261225-cross-source-20261226-v1",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "recommendation_ids": []
     }
   ]
 }

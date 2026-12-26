@@ -23031,6 +23031,58 @@
       "analysis_completed": false,
       "eligible_for_integrated_research": false,
       "research_coverage": "historical_universe_partial"
+    },
+    {
+      "id": "apk-polish-20261226-daily-research-0819-receipt",
+      "task_id": "apk_polish",
+      "date": "2026-12-26",
+      "run_id": "apk-polish-20261226-daily-research-0819",
+      "trigger": "scheduled",
+      "started_at": "2026-12-26T16:40:04+08:00",
+      "recorded_at": "2026-12-26T16:46:35+08:00",
+      "completed_at": "2026-12-26T16:46:35+08:00",
+      "status": "completed",
+      "summary": "0.8.19｜每日成果离线保护与状态区分；固定签名发布已验",
+      "report_ids": [
+        "apk-polish-20261226-daily-research-0819"
+      ],
+      "sources": [
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/commit/c4dd55716bb469cc734cea9fba98f872ccc790c5",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/51923309820",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/51923309816",
+        "https://robin-stock-api-production.up.railway.app/health",
+        "https://robin-stock-api-production.up.railway.app/api/daily-results?date=2026-12-25",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/releases/tag/v0.8.19"
+      ],
+      "recommendation_ids": [],
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false
+    },
+    {
+      "id": "market-review-20261225-cross-source-20261226-v1-receipt",
+      "task_id": "market_review",
+      "date": "2026-12-25",
+      "run_id": "market-review-20261225-cross-source-20261226-v1",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-26T16:40:04+08:00",
+      "recorded_at": "2026-12-26T16:46:35+08:00",
+      "completed_at": "2026-12-26T16:46:35+08:00",
+      "status": "completed",
+      "summary": "12月24日/25日共同证券5213/5216只，OHLC与股数一致；原分母不变。",
+      "report_ids": [
+        "market-review-20261225-cross-source-20261226-v1"
+      ],
+      "sources": [
+        "docs/research/market-review-20261225-cross-source-20261226.json",
+        "https://www.sse.com.cn/disclosure/announcement/listing/ipo/c/c_20261224_10842047.shtml",
+        "backend/data/baostock/2026-12-24.json",
+        "docs/research/market-review-20261224-sina-full-compact.json.gz",
+        "backend/data/baostock/2026-12-25.json",
+        "docs/research/market-review-20261225-sina-full-compact.json.gz"
+      ],
+      "recommendation_ids": [],
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false
     }
   ]
 }
