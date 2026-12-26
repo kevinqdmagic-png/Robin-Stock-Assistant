@@ -192,17 +192,21 @@ class MainActivity : AppCompatActivity() {
             return JSONObject(conn.inputStream.bufferedReader().use { it.readText() })
         } finally { conn.disconnect() }
     }
-    private fun fetch(path: String, result: (JSONObject?, String?) -> Unit) {
+    private fun fetch(path: String, accept: ((JSONObject) -> Boolean)? = null, result: (JSONObject?, String?) -> Unit) {
         val generation = pageGeneration
         executor.execute {
             val data = runCatching {
                 request(path).also {
+                    if (accept != null && !accept(it)) error("服务器未返回可用正文或成果清单")
                     if (it.optBoolean("ok") && (path.startsWith("/api/research") || path.startsWith("/api/daily-results") || path.startsWith("/api/recommendations?") || path.startsWith("/api/tasks") || path.startsWith("/api/task-runs") || path.endsWith("/research")))
                         prefs.edit().putString("cache:$path", it.toString()).apply()
                 }
             }.recoverCatching {
                 val cached = prefs.getString("cache:$path", null) ?: throw it
-                JSONObject(cached).put("_offline", true)
+                JSONObject(cached).also { document ->
+                    if (accept != null && !accept(document)) throw it
+                    document.put("_offline", true)
+                }
             }
             runOnUiThread {
                 if (!isDestroyed && generation == pageGeneration) result(data.getOrNull(), data.exceptionOrNull()?.message)
@@ -1667,24 +1671,36 @@ class MainActivity : AppCompatActivity() {
         val rows = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         panel.addView(status)
         panel.addView(rows)
-        val states = mapOf("completed" to "已完成", "partial" to "部分完成", "blocked" to "待补证",
-            "failed" to "执行失败", "missing" to "待补做", "waiting" to "等待执行", "unverified" to "待核验")
+        val refresh = action("刷新每日成果") { }
+        var displayedDate: String? = null
         fun load() {
-            fetch("/api/daily-results?limit=7") { data, error ->
-                rows.removeAllViews()
+            refresh.isEnabled = false
+            status.text = displayedDate?.let { "正在刷新… 暂保留 $it 成果。" } ?: "正在读取最近交易日成果…"
+            fetch("/api/daily-results?limit=7", accept = {
+                DailyResearchPresentation.validList(it.optBoolean("ok"), it.optString("date_cn"), it.optJSONArray("items") != null)
+            }) { data, error ->
+                refresh.isEnabled = true
                 if (data == null || !data.optBoolean("ok")) {
-                    status.text = "每日成果暂不可用，请刷新重试。" + (error?.let { "\n$it" } ?: "")
+                    status.text = (displayedDate?.let { "在线刷新失败，保留 $it 的上次成果。请重试。" }
+                        ?: "每日成果暂不可用，请刷新重试。") + (error?.let { "\n$it" } ?: "")
                     return@fetch
                 }
-                status.text = (if (data.optBoolean("_offline")) "离线缓存 · " else "") +
-                    data.optString("date_cn") + " · 已发布 " + data.optInt("published_count") +
+                val date = data.optString("date_cn")
+                val offline = data.optBoolean("_offline")
+                status.text = (if (offline) "在线刷新失败 · 离线缓存\n" else "") +
+                    date + " · 已发布 " + data.optInt("published_count") +
                     "/" + data.optInt("total") + " 项 · 完整完成 " + data.optInt("completed_count") + " 项\n" +
                     "沪深股票研究；部分成果和待补做项目分别保留。"
+                // Cached copies of the currently displayed date should not close an open report.
+                if (offline && date == displayedDate) return@fetch
+                displayedDate = date
+                rows.removeAllViews()
                 val items = data.optJSONArray("items") ?: JSONArray()
                 for (i in 0 until items.length()) {
                     val row = items.optJSONObject(i) ?: continue
                     rows.addView(label(row.optString("title") + " · " +
-                        (states[row.optString("status")] ?: "待核验"), 15f, true))
+                        DailyResearchPresentation.state(row.optString("status"), row.optBoolean("published"),
+                            row.optBoolean("full_research_completed")), 15f, true))
                     val publishedAt = row.optString("published_at_cn").ifBlank {
                         ResearchCandidatePresentation.beijingTime(row.optString("published_at")).orEmpty()
                     }
@@ -1718,7 +1734,7 @@ class MainActivity : AppCompatActivity() {
                         val referenceAt = candidate.optString("reference_as_of_cn").ifBlank {
                             ResearchCandidatePresentation.beijingTime(candidate.optString("reference_as_of")).orEmpty()
                         }
-                        val price = candidate.opt("reference_price")?.toString().orEmpty()
+                        val price = if (candidate.isNull("reference_price")) "" else candidate.optString("reference_price")
                         candidateCard.addView(label("参考价：" + (price.ifBlank { "未归档" }) +
                             if (referenceAt.isNotBlank()) "｜北京时间 " + referenceAt.replace("T", " ") + "（UTC+8）" else "｜参考时点未归档", 12f))
                         val trigger = candidate.optString("trigger_condition")
@@ -1748,7 +1764,7 @@ class MainActivity : AppCompatActivity() {
                                 toggle.text = if (details.visibility == View.VISIBLE) "收起全文" else "阅读全文"
                             } else {
                                 toggle.isEnabled = false
-                                fetch(row.optString("detail_path")) { result, _ ->
+                                fetch(row.optString("detail_path"), accept = { it.optBoolean("ok") && it.optJSONObject("report") != null }) { result, _ ->
                                     toggle.isEnabled = true
                                     val report = result?.optJSONObject("report")
                                     details.removeAllViews()
@@ -1756,6 +1772,7 @@ class MainActivity : AppCompatActivity() {
                                         details.addView(label("报告暂时无法读取，点击重试。", 12f))
                                     } else {
                                         loaded = true
+                                        if (result?.optBoolean("_offline") == true) details.addView(label("在线读取失败 · 离线报告正文", 11f))
                                         details.addView(label(report.optString("title"), 16f, true))
                                         details.addView(label("发布于 " + report.optString("published_at"), 11f))
                                         details.addView(label(report.optString("body").replace("\\n", "\n"), 14f).apply {
@@ -1772,7 +1789,8 @@ class MainActivity : AppCompatActivity() {
                 }
             }
         }
-        panel.addView(action("刷新每日成果") { load() })
+        refresh.setOnClickListener { load() }
+        panel.addView(refresh)
         load()
     }
 
