@@ -23083,6 +23083,43 @@
       "recommendation_ids": [],
       "analysis_completed": true,
       "eligible_for_integrated_research": false
+    },
+    {
+      "id": "weekly-review-20261221-20261225-v1-receipt",
+      "run_id": "weekly-review-20261221-20261225-v1",
+      "task_id": "weekly_review",
+      "date": "2026-12-25",
+      "trigger": "scheduled",
+      "started_at": "2026-12-27T03:07:31+08:00",
+      "completed_at": "2026-12-27T03:07:31+08:00",
+      "recorded_at": "2026-12-27T03:07:31+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "153条周内到期观察，五日跨源核验、同股早尾和失败尾部，累积门槛与下一周预注册。",
+      "report_ids": [
+        "weekly-review-20261221-20261225-v1"
+      ],
+      "recommendation_ids": [],
+      "research_coverage": "full_weekly_review"
+    },
+    {
+      "id": "learning-review-20261223-t2-path-supplement-v1-receipt",
+      "run_id": "learning-review-20261223-t2-path-supplement-v1",
+      "task_id": "learning_review",
+      "date": "2026-12-23",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-27T03:07:31+08:00",
+      "completed_at": "2026-12-27T03:07:31+08:00",
+      "recorded_at": "2026-12-27T03:07:31+08:00",
+      "status": "partial",
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "summary": "四条原影子观察双日路径补证，保持partial。",
+      "report_ids": [
+        "learning-review-20261223-t2-path-supplement-v1"
+      ],
+      "recommendation_ids": []
     }
   ]
 }
