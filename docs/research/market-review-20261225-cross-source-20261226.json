@@ -1,0 +1,91 @@
+{
+  "recorded_at": "2026-12-26T16:46:35+08:00",
+  "comparisons": [
+    {
+      "trade_date": "2026-12-24",
+      "paths": [
+        "backend/data/baostock/2026-12-24.json",
+        "docs/research/market-review-20261224-sina-full-compact.json.gz"
+      ],
+      "coverage": {
+        "baostock": {
+          "checked": 5228,
+          "verified": 5213,
+          "errors": 15,
+          "coverage_ratio": 0.997131
+        },
+        "sina": {
+          "checked": 5228,
+          "verified": 5213,
+          "errors": 15,
+          "coverage_ratio": 0.997131
+        }
+      },
+      "common_count": 5213,
+      "different_codes_by_field": {
+        "open": [],
+        "high": [],
+        "low": [],
+        "close": [],
+        "volume": []
+      },
+      "bao_only": [],
+      "sina_only": [],
+      "price_unit": "CNY",
+      "volume_unit": "shares"
+    },
+    {
+      "trade_date": "2026-12-25",
+      "paths": [
+        "backend/data/baostock/2026-12-25.json",
+        "docs/research/market-review-20261225-sina-full-compact.json.gz"
+      ],
+      "coverage": {
+        "baostock": {
+          "checked": 5229,
+          "verified": 5217,
+          "errors": 12,
+          "coverage_ratio": 0.997705
+        },
+        "sina": {
+          "checked": 5228,
+          "verified": 5216,
+          "errors": 12,
+          "coverage_ratio": 0.997705
+        }
+      },
+      "common_count": 5216,
+      "different_codes_by_field": {
+        "open": [],
+        "high": [],
+        "low": [],
+        "close": [],
+        "volume": []
+      },
+      "bao_only": [
+        {
+          "code": "sh.688815",
+          "date": "2026-12-25",
+          "open": 322.0,
+          "high": 329.0,
+          "low": 258.9,
+          "close": 263.5,
+          "volume": 19353991.0,
+          "amount": 5501062566.03,
+          "provider": "baostock",
+          "adjustment": "none",
+          "volume_unit": "shares",
+          "preclose": "88.7000",
+          "turn": "75.687100",
+          "pctChg": "197.068800",
+          "tradestatus": "1",
+          "isST": "0"
+        }
+      ],
+      "sina_only": [],
+      "price_unit": "CNY",
+      "volume_unit": "shares"
+    }
+  ],
+  "sole_ipo_source": "https://www.sse.com.cn/disclosure/announcement/listing/ipo/c/c_20261224_10842047.shtml"
+}
