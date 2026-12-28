@@ -23442,6 +23442,25 @@
         "docs/research/dragon-tiger-20261228-evidence.json.gz"
       ],
       "recommendation_ids": []
+    },
+    {
+      "id": "late_pair-20261229-gh-52344890091",
+      "run_id": "github-actions-52344890091",
+      "task_id": "late_pair",
+      "date": "2026-12-29",
+      "trigger": "scheduled",
+      "started_at": "2026-12-29T01:13:14.173383+08:00",
+      "recorded_at": "2026-12-29T01:13:14.527133+08:00",
+      "status": "waiting",
+      "summary": "GitHub调度检查：非已核验的交易时段，未运行选股；实际检查北京时间 01:13:14。",
+      "report_ids": [],
+      "recommendation_ids": [],
+      "sources": [
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/52344890091"
+      ],
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "reason_code": "not_a_verified_trading_session"
     }
   ]
 }
