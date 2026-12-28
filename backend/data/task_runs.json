@@ -23461,6 +23461,43 @@
       "analysis_completed": false,
       "eligible_for_integrated_research": false,
       "reason_code": "not_a_verified_trading_session"
+    },
+    {
+      "id": "learning-review-20261228-full-v1-receipt",
+      "run_id": "learning-review-20261228-full-v1",
+      "task_id": "learning_review",
+      "date": "2026-12-28",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-29T03:01:45+08:00",
+      "completed_at": "2026-12-29T03:01:45+08:00",
+      "recorded_at": "2026-12-29T03:01:45+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "summary": "32条到期；早尾独立对照，同股差与弱市反例；不调权。",
+      "report_ids": [
+        "learning-review-20261228-full-v1"
+      ],
+      "recommendation_ids": [],
+      "execution_claim": "published_complete_receipt"
+    },
+    {
+      "id": "learning-review-20261225-t1-window-recovery-v1-receipt",
+      "run_id": "learning-review-20261225-t1-window-recovery-v1",
+      "task_id": "learning_review",
+      "date": "2026-12-25",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-29T03:01:45+08:00",
+      "completed_at": "2026-12-29T03:01:45+08:00",
+      "recorded_at": "2026-12-29T03:01:45+08:00",
+      "status": "partial",
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "summary": "四条原冻结补次日价格路径，历史全日仍partial。",
+      "report_ids": [
+        "learning-review-20261225-t1-window-recovery-v1"
+      ],
+      "recommendation_ids": []
     }
   ]
 }
