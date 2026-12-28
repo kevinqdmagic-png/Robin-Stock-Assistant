@@ -23186,6 +23186,25 @@
         "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_mr=/CN_MarketDataService.getKLineData?symbol=sz000795&scale=5&ma=no&datalen=48",
         "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_mr=/CN_MarketDataService.getKLineData?symbol=sh688499&scale=5&ma=no&datalen=48"
       ]
+    },
+    {
+      "id": "early_pair-20261228-gh-52260551899",
+      "run_id": "github-actions-52260551899",
+      "task_id": "early_pair",
+      "date": "2026-12-28",
+      "trigger": "scheduled",
+      "started_at": "2026-12-28T16:53:23.931371+08:00",
+      "recorded_at": "2026-12-28T16:53:24.136099+08:00",
+      "status": "waiting",
+      "summary": "GitHub调度检查：非已核验的交易时段，未运行选股；实际检查北京时间 16:53:23。",
+      "report_ids": [],
+      "recommendation_ids": [],
+      "sources": [
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/52260551899"
+      ],
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "reason_code": "not_a_verified_trading_session"
     }
   ]
 }
