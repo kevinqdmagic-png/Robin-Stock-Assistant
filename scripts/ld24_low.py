@@ -171,7 +171,7 @@ def low_compute():
     ag,ae=parallel(chosen,lambda c:ann(chosen[c]),5)
     track,origins,paths=prior_track(cur)
     complete=len(metrics)==120 and all(x.get("current_ohlcv") for x in track)
-    result={"date":T,"coverage":snap["coverage"],"broad_seed":v["keys"],"source_status":{"sina":snap["coverage"],"baostock":get(BAO)},
+    result={"date":T,"coverage":snap["coverage"],"broad_seed":v.get("keys",v.get("broad_codes",[])),"source_status":{"sina":snap["coverage"],"baostock":get(BAO)},
       "screened":screened,"new_samples":selected,"all_pass_codes":[x["code"] for x in candidates],
       "old_tracking":track,"origin_paths":origins,"archive_paths":paths,
       "announcement_audit":{"ok":ag,"errors":ae,"scope":"title flags only"},"status":"completed" if complete else "partial",

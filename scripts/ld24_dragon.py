@@ -13,7 +13,9 @@ from vp24_study import industry
 
 def number(x): return float(str(x or 0).replace(",","").replace("元","").strip())
 def main_seats(payload):
-    if payload.get("dateTx")!=T or "交易日期:2026年12月24日" not in "".join(payload.get("fileContents",[])):
+    native_date=date.fromisoformat(T)
+    display=f"交易日期:{native_date.year}年{native_date.month}月{native_date.day}日"
+    if payload.get("dateTx")!=T or display not in "".join(payload.get("fileContents",[])):
         raise ValueError("SSE main T not verified")
     out=[]; code0=None; side=None; current=None; heading=None
     for ln in payload["fileContents"]:
@@ -29,7 +31,10 @@ def main_seats(payload):
         if z.startswith("卖出营业部名称"): side="sell"
         if current and side:
             m=re.match(r"^\(\d+\)\s+(.+?)\s+([\d,.]+)$",z)
-            if m: current[side].append({"name":m[1],"amount_yuan":number(m[2])})
+            # A following REIT summary can look like a numbered seat line,
+            # but it contains a security code and a percent move, not a seat.
+            if m and not re.match(r"\d{6}\s+.+%",m[1]):
+                current[side].append({"name":m[1],"amount_yuan":number(m[2])})
     return [x for x in out if x["buy"] and x["sell"]]
 
 def sz_seats(doc):
@@ -78,11 +83,13 @@ def reason_kind(v):
         if any(s in v for s in patterns): return key
     return None
 
-def derive():
+def derive(extra_official=()):
     raw=get(OUT); snap,cur=snapshot(); vp=get(VOL)
     vmetrics={m["code"]:m for m in vp["metrics"]}; minute={m["code"]:m for m in vp["deep"]}
     em=raw.get("eastmoney",{}); source_err=dict(raw.get("top_level_errors",{}))
     official=defaultdict(list)
+    for r in extra_official:
+        official[r["code"]].append({**r,"exchange_source":"sse_main_severe"})
     for key,fn in (("sse_main",lambda:main_seats(raw["sse_main"]["payload"])),
         ("sse_star",lambda:parse_star(raw["sse_star"]["payload"],T)),
         ("szse",lambda:sz_seats(raw["szse"]))):
