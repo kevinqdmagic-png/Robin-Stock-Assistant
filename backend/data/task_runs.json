@@ -23120,6 +23120,72 @@
         "learning-review-20261223-t2-path-supplement-v1"
       ],
       "recommendation_ids": []
+    },
+    {
+      "id": "market-review-20261228-close-v1-receipt",
+      "run_id": "market-review-20261228-close-v1",
+      "date": "2026-12-28",
+      "task_id": "market_review",
+      "trigger": "scheduled",
+      "started_at": "2026-12-28T16:49:43+08:00",
+      "completed_at": "2026-12-28T16:50:00+08:00",
+      "recorded_at": "2026-12-28T16:50:00+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "summary": "核验5215/5229；上涨1907下跌3140，沪深成交11344.57亿元；观察2只。",
+      "report_ids": [
+        "market-review-20261228-close-v1"
+      ],
+      "recommendation_ids": [],
+      "sources": [
+        "docs/research/market-review-20261228-evidence.json",
+        "docs/research/market-review-20261228-sina-full-compact.json.gz",
+        "https://hq.sinajs.cn/",
+        "https://qt.gtimg.cn/q=sh000001,sz399001,sz399006,sh000688,sz000795,sh688499,sh601869,sz003006,sz002268,sz002734,sz300548,sh600654,sz002448,sh603123",
+        "https://finance.eastmoney.com/a/202612283965587577.html",
+        "https://finance.eastmoney.com/a/202612283965571777.html",
+        "https://www.sse.com.cn/disclosure/dealinstruc/closed/",
+        "https://www.cls.cn/detail/2574356",
+        "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+        "https://push2ex.eastmoney.com/getTopicZTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261228",
+        "https://push2ex.eastmoney.com/getTopicZBPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261228",
+        "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_mr=/CN_MarketDataService.getKLineData?symbol=sz000795&scale=5&ma=no&datalen=48",
+        "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_mr=/CN_MarketDataService.getKLineData?symbol=sh688499&scale=5&ma=no&datalen=48"
+      ]
+    },
+    {
+      "id": "market-review-20261225-scenario-validation-20261228-v1-receipt",
+      "run_id": "market-review-20261225-scenario-validation-20261228-v1",
+      "date": "2026-12-25",
+      "task_id": "market_review",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-28T16:49:43+08:00",
+      "completed_at": "2026-12-28T16:50:00+08:00",
+      "recorded_at": "2026-12-28T16:50:00+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "原下行情景成立：上证收盘低于3555.59，沪深下跌家数多于上涨家数。",
+      "report_ids": [
+        "market-review-20261225-scenario-validation-20261228-v1"
+      ],
+      "recommendation_ids": [],
+      "sources": [
+        "docs/research/market-review-20261228-evidence.json",
+        "docs/research/market-review-20261228-sina-full-compact.json.gz",
+        "https://hq.sinajs.cn/",
+        "https://qt.gtimg.cn/q=sh000001,sz399001,sz399006,sh000688,sz000795,sh688499,sh601869,sz003006,sz002268,sz002734,sz300548,sh600654,sz002448,sh603123",
+        "https://finance.eastmoney.com/a/202612283965587577.html",
+        "https://finance.eastmoney.com/a/202612283965571777.html",
+        "https://www.sse.com.cn/disclosure/dealinstruc/closed/",
+        "https://www.cls.cn/detail/2574356",
+        "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+        "https://push2ex.eastmoney.com/getTopicZTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261228",
+        "https://push2ex.eastmoney.com/getTopicZBPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261228",
+        "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_mr=/CN_MarketDataService.getKLineData?symbol=sz000795&scale=5&ma=no&datalen=48",
+        "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_mr=/CN_MarketDataService.getKLineData?symbol=sh688499&scale=5&ma=no&datalen=48"
+      ]
     }
   ]
 }
