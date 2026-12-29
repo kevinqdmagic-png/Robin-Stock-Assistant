@@ -24043,6 +24043,74 @@
         "docs/research/dragon-tiger-20261229-evidence.json.gz"
       ],
       "recommendation_ids": []
+    },
+    {
+      "id": "volume-price-20261229-close-v1-receipt",
+      "run_id": "volume-price-20261229-close-v1",
+      "task_id": "volume_price",
+      "date": "2026-12-29",
+      "trigger": "scheduled",
+      "started_at": "2026-12-29T18:33:35+08:00",
+      "completed_at": "2026-12-29T18:33:41+08:00",
+      "recorded_at": "2026-12-29T18:33:41+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "summary": "沪深5216/5229；120广池、28深池，五分钟核验28。",
+      "sources": [
+        "docs/research/volume-price-20261229-evidence.json.gz",
+        "docs/research/market-review-20261229-sina-full-compact.json.gz",
+        "docs/research/volume-price-20261228-followup-20261229-evidence.json.gz",
+        "docs/research/volume-price-20261228-evidence.json.gz",
+        "https://quotes.sina.cn/",
+        "https://money.finance.sina.com.cn/",
+        "https://qt.gtimg.cn/q=sh605255,sz002645,sh603048,sh600734,sz002593,sz300875,sh600135,sz002633,sz300535,sh605566,sh603350,sz002221,sh600533,sz002295,sh601992,sh688256,sz000066,sz003023,sz000903,sz300514,sz300674,sh600444,sz002104,sh688058,sh603897,sh603949,sz301288,sh600105",
+        "docs/research/volume-price-20261229-daily-bars-1.json.gz",
+        "docs/research/volume-price-20261229-daily-bars-2.json.gz",
+        "docs/research/volume-price-20261229-daily-bars-3.json.gz",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.605255&klt=101&fqt=0&beg=20261229&end=20261229&lmt=1&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.605255&klt=5&fqt=0&beg=20261229&end=20261229&lmt=48&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57",
+        "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80107296&gather=1&id=12787361"
+      ],
+      "report_ids": [
+        "volume-price-20261229-close-v1"
+      ],
+      "recommendation_ids": []
+    },
+    {
+      "id": "volume-price-20261228-followup-20261229-v1-receipt",
+      "run_id": "volume-price-20261228-followup-20261229-v1",
+      "task_id": "volume_price",
+      "date": "2026-12-28",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-29T18:33:35+08:00",
+      "completed_at": "2026-12-29T18:33:41+08:00",
+      "recorded_at": "2026-12-29T18:33:41+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "原深池28只，价格复核28只。",
+      "sources": [
+        "docs/research/volume-price-20261229-evidence.json.gz",
+        "docs/research/market-review-20261229-sina-full-compact.json.gz",
+        "docs/research/volume-price-20261228-followup-20261229-evidence.json.gz",
+        "docs/research/volume-price-20261228-evidence.json.gz",
+        "https://quotes.sina.cn/",
+        "https://money.finance.sina.com.cn/",
+        "https://qt.gtimg.cn/q=sh605255,sz002645,sh603048,sh600734,sz002593,sz300875,sh600135,sz002633,sz300535,sh605566,sh603350,sz002221,sh600533,sz002295,sh601992,sh688256,sz000066,sz003023,sz000903,sz300514,sz300674,sh600444,sz002104,sh688058,sh603897,sh603949,sz301288,sh600105",
+        "docs/research/volume-price-20261229-daily-bars-1.json.gz",
+        "docs/research/volume-price-20261229-daily-bars-2.json.gz",
+        "docs/research/volume-price-20261229-daily-bars-3.json.gz",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.605255&klt=101&fqt=0&beg=20261229&end=20261229&lmt=1&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.605255&klt=5&fqt=0&beg=20261229&end=20261229&lmt=48&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57",
+        "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80107296&gather=1&id=12787361"
+      ],
+      "report_ids": [
+        "volume-price-20261228-followup-20261229-v1"
+      ],
+      "recommendation_ids": []
     }
   ]
 }
