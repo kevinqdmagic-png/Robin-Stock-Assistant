@@ -1,0 +1,1 @@
+{"provider": "sina_close_snapshot", "trade_date": "2026-12-29", "coverage": {"checked": 5229, "verified": 5216, "errors": 13, "coverage_ratio": 0.997514}, "retry_policy": "up_to_3_per_batch_sequential_bounded", "progress_path": "backend/data/sina_daily_full/.2026-12-29.progress.json", "ok": true, "status": "verified"}
