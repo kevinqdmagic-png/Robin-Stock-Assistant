@@ -23783,6 +23783,82 @@
       "analysis_completed": false,
       "eligible_for_integrated_research": false,
       "research_coverage": "historical_universe_partial"
+    },
+    {
+      "id": "market-review-20261229-close-v1-receipt",
+      "run_id": "market-review-20261229-close-v1",
+      "date": "2026-12-29",
+      "task_id": "market_review",
+      "trigger": "scheduled",
+      "started_at": "2026-12-29T16:49:19+08:00",
+      "completed_at": "2026-12-29T16:49:43+08:00",
+      "recorded_at": "2026-12-29T16:49:43+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "summary": "核验5216/5229；上涨3312下跌1765，沪深成交11644.38亿元；观察2只。",
+      "report_ids": [
+        "market-review-20261229-close-v1"
+      ],
+      "recommendation_ids": [],
+      "sources": [
+        "docs/research/market-review-20261229-evidence.json",
+        "docs/research/market-review-20261229-sina-full-compact.json.gz",
+        "https://hq.sinajs.cn/",
+        "https://qt.gtimg.cn/q=sh000001,sz399001,sz399006,sh000688,sh601869,sz003006,sz002268,sh688498,sh688776,sz002384,sz002164,sz002611,sh688257,sz002126",
+        "https://www.cnfin.com/yw-lb/detail/20261229/4515217_1.html",
+        "https://www.thepaper.cn/newsDetail_forward_34808620",
+        "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml",
+        "https://api3.cls.cn/share/article/2575613?app=&os=CailianpressWeb&sv=843",
+        "https://agu-app.com/daily/2026-12-29",
+        "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+        "https://push2ex.eastmoney.com/getTopicZTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261229",
+        "https://push2ex.eastmoney.com/getTopicZBPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261229",
+        "https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&fs=m%3A90%2Bt%3A2&fltt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf104%2Cf105%2Cf124&fid=f3&po=1",
+        "https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&fs=m%3A90%2Bt%3A2&fltt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf104%2Cf105%2Cf124&fid=f3&po=0",
+        "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_mr=/CN_MarketDataService.getKLineData?symbol=sh601869&scale=5&ma=no&datalen=48",
+        "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_mr=/CN_MarketDataService.getKLineData?symbol=sz003006&scale=5&ma=no&datalen=48",
+        "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737093.PDF#page=1",
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12786885&stockid=688498"
+      ]
+    },
+    {
+      "id": "market-review-20261228-scenario-validation-20261229-v1-receipt",
+      "run_id": "market-review-20261228-scenario-validation-20261229-v1",
+      "date": "2026-12-28",
+      "task_id": "market_review",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-29T16:49:19+08:00",
+      "completed_at": "2026-12-29T16:49:43+08:00",
+      "recorded_at": "2026-12-29T16:49:43+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "原修复情景：上证日高3568.85、收3562.50对照前高3562.59；盘中越过、收盘未站上前高。成交达到前日水平，宽度改善至涨多；不将盘中越线等同收复。",
+      "report_ids": [
+        "market-review-20261228-scenario-validation-20261229-v1"
+      ],
+      "recommendation_ids": [],
+      "sources": [
+        "docs/research/market-review-20261229-evidence.json",
+        "docs/research/market-review-20261229-sina-full-compact.json.gz",
+        "https://hq.sinajs.cn/",
+        "https://qt.gtimg.cn/q=sh000001,sz399001,sz399006,sh000688,sh601869,sz003006,sz002268,sh688498,sh688776,sz002384,sz002164,sz002611,sh688257,sz002126",
+        "https://www.cnfin.com/yw-lb/detail/20261229/4515217_1.html",
+        "https://www.thepaper.cn/newsDetail_forward_34808620",
+        "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml",
+        "https://api3.cls.cn/share/article/2575613?app=&os=CailianpressWeb&sv=843",
+        "https://agu-app.com/daily/2026-12-29",
+        "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+        "https://push2ex.eastmoney.com/getTopicZTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261229",
+        "https://push2ex.eastmoney.com/getTopicZBPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261229",
+        "https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&fs=m%3A90%2Bt%3A2&fltt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf104%2Cf105%2Cf124&fid=f3&po=1",
+        "https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&fs=m%3A90%2Bt%3A2&fltt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf104%2Cf105%2Cf124&fid=f3&po=0",
+        "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_mr=/CN_MarketDataService.getKLineData?symbol=sh601869&scale=5&ma=no&datalen=48",
+        "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_mr=/CN_MarketDataService.getKLineData?symbol=sz003006&scale=5&ma=no&datalen=48",
+        "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737093.PDF#page=1",
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12786885&stockid=688498"
+      ]
     }
   ]
 }
