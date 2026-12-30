@@ -25149,6 +25149,43 @@
       "analysis_completed": false,
       "eligible_for_integrated_research": false,
       "research_coverage": "historical_universe_partial"
+    },
+    {
+      "id": "learning-review-20261230-full-v1-receipt",
+      "run_id": "learning-review-20261230-full-v1",
+      "task_id": "learning_review",
+      "date": "2026-12-30",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-31T03:05:50+08:00",
+      "completed_at": "2026-12-31T03:05:50+08:00",
+      "recorded_at": "2026-12-31T03:05:50+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "summary": "32条到期观察，早尾对照、不调权。",
+      "report_ids": [
+        "learning-review-20261230-full-v1"
+      ],
+      "recommendation_ids": [],
+      "execution_claim": "published_complete_receipt"
+    },
+    {
+      "id": "learning-review-20261228-t2-path-recovery-v1-receipt",
+      "run_id": "learning-review-20261228-t2-path-recovery-v1",
+      "task_id": "learning_review",
+      "date": "2026-12-28",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-31T03:05:50+08:00",
+      "completed_at": "2026-12-31T03:05:50+08:00",
+      "recorded_at": "2026-12-31T03:05:50+08:00",
+      "status": "partial",
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "summary": "四条原冻结补双日路径；此补证partial。",
+      "report_ids": [
+        "learning-review-20261228-t2-path-recovery-v1"
+      ],
+      "recommendation_ids": []
     }
   ]
 }
