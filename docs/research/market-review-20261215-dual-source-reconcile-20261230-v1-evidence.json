@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-15",
+  "metrics": [
+    {
+      "provider": "baostock",
+      "checked": 5227,
+      "verified": 5219,
+      "errors": 8,
+      "coverage_ratio": 0.998469,
+      "comparable": 5219,
+      "excluded_invalid": [],
+      "up": 2034,
+      "down": 3032,
+      "flat": 153,
+      "median_pct": -0.3674219228413933,
+      "amount_yuan": 1351404477904.59
+    },
+    {
+      "provider": "sina_close_snapshot",
+      "checked": 5227,
+      "verified": 5220,
+      "errors": 7,
+      "coverage_ratio": 0.998661,
+      "comparable": 5219,
+      "excluded_invalid": [
+        "sh.603359"
+      ],
+      "up": 2034,
+      "down": 3032,
+      "flat": 153,
+      "median_pct": -0.3674219228413933,
+      "amount_yuan": 1351404477911.34
+    }
+  ],
+  "intersection": 5219,
+  "matching": {
+    "open": 5219,
+    "high": 5219,
+    "low": 5219,
+    "close": 5219,
+    "volume": 5219,
+    "preclose": 5219
+  },
+  "differing_close": [],
+  "index_closes": [
+    3627.56,
+    10771.87,
+    2329.16
+  ],
+  "news": "https://www.cnfin.com/yw-lb/detail/20261215/4509236_1.html"
+}
