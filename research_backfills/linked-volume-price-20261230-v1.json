@@ -1,0 +1,223 @@
+{
+  "research": [
+    {
+      "id": "volume-price-20261230-close-v1",
+      "date": "2026-12-30",
+      "market_date": "2026-12-30",
+      "task_id": "volume_price",
+      "track": "volume_price",
+      "title": "12月30日沪深量价：深池全样本验证与反例",
+      "summary": "沪深5217/5229；120广池、28深池，五分钟核验28。",
+      "body": "研究交易日：2026-12-30｜发布时间：北京时间 2026-12-30 18:25（UTC+8）\n\n量价档案结论：完整研究。原筛选观察 0 只，结构对照 2 只；两类不可互换，未用旧名单补数。\n\n## **东华能源（002221）**\n\n结构对照观察，未入原观察组、不是最终双标或正式买点：涨幅超原区间。2026-12-30 15:00 未复权收盘 **2.95 元**，RV5/10/20 **3.91/5.59/6.77**，换手 10.37%，CLV 1.000；严格五分钟顺序满足。同业活跃样本1/1上涨，同业样本不足，不认作共振；公告风险标题：[关于股东部分股份解除质押的公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225749615.PDF)、[股票交易异常波动公告](https://static.cninfo.com.cn/finalpage/2026-12-29/1225749614.PDF)，不从标题推断正文；[异动公告全文镜像](https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80107296&gather=1&id=12787361)披露子公司1.70亿元逾期贷款通过授信重检、拟办理转贷，不能视为已经清偿。\n\n2026-12-31 先观察回踩守住 **2.59** 元，再观察放量站稳 **2.95** 元且板块同步；高开超过3%不追。跌破低点不收回、放量滞涨或板块转弱即放弃。若 2026-12-31 实际买入，最早 2027-01-04 退出；跌停、停牌及排队可能无法成交。\n\n## **滨海能源（000695）**\n\n结构对照观察，未入原观察组、不是最终双标或正式买点：涨幅超原区间。2026-12-30 15:00 未复权收盘 **11.40 元**，RV5/10/20 **2.86/4.12/6.00**，换手 12.78%，CLV 1.000；严格五分钟顺序满足。同业活跃样本0/0上涨，同业样本不足，不认作共振；公告风险标题：[关于子公司融资及相关担保的进展公告](https://static.cninfo.com.cn/finalpage/2026-12-30/1225753332.PDF)、[关于子公司融资及相关担保的进展公告](https://static.cninfo.com.cn/finalpage/2026-12-02/1225700216.PDF)，不从标题推断正文。\n\n2026-12-31 先观察回踩守住 **9.95** 元，再观察放量站稳 **11.40** 元且板块同步；高开超过3%不追。跌破低点不收回、放量滞涨或板块转弱即放弃。若 2026-12-31 实际买入，最早 2027-01-04 退出；跌停、停牌及排队可能无法成交。\n\n### 广域发现与逐股验证\n\n- 只覆盖沪深。复用新浪不可变逐股日线 **5217/5229**，与2026-12-29配对5214只；上涨/下跌 1304/3838。日线未复权、量为股、金额为元。冻结120广池，历史核验120/120；深池28只中五分钟 **28/28**、腾讯同日OHLC与换手 **28/28**、行业分类 **28/28**。\n- RV5/10/20 等于当日成交量÷此前5/10/20个完整交易日均量，不是盘中量比。CLV=(收−低)/(高−低)，平幅不适用。20/60/120日位置为各窗口高低区间中的收盘位置。假突破定义为上破前20日高但收回；缩量回踩代理要求前一日突破、今日触及并收回原突破位且比前日缩量。同业统计排除该股、只取冻结广池；复用35条既有行业分类，不是复用旧日表现。\n- v9修复代理：RV20≥1.2、CLV≥0.70、14:00前出现日低且收盘较日低修复≥2%。**10/28**；其中再要求后续三根低点均高于日低、再之后收盘突破三根最高价，严格顺序 **6/10**。严格顺序样本中，突破柱成交量超过承接三柱均量 **2/6**；不把价格顺序自动当作放量或逐笔成交。\n- 风险反例：高位爆量滞涨/长上影 5、假突破 8、放量下跌 5，组间可重叠。正式买点确认0只，原因是D日竞价、承接和最终综合均未发生；不是市场确定没有机会。\n\n|股票|结构与反例|RV5/10/20|位置20/60/120%|换手%|CLV|下/上影%|日低时点/修复%|五分钟状态|同业上涨/样本|\n|---|---|---|---|---:|---:|---|---|---|---|\n|汇金通 603577|低位首次放量/推进代理|9.35/10.58/8.85|66.7/25.4/20.2|6.16|0.632|0.42/3.88|09:35:00/6.69|未触发|0/0|\n|东华能源 002221|低位首次放量/推进代理 / 日线分歧转强代理|3.91/5.59/6.77|29.3/14.9/13.5|10.37|1.000|0.00/0.00|09:35:00/13.90|严格顺序|1/1|\n|理工光科 300557|低位首次放量/推进代理 / 放量突破 / 日线分歧转强代理|7.56/7.45/6.31|84.7/48.5/26.3|7.03|0.829|0.51/2.83|09:35:00/13.77|严格顺序|2/3|\n|滨海能源 000695|低位首次放量/推进代理 / 放量突破 / 日线分歧转强代理|2.86/4.12/6.00|100.0/54.8/34.6|12.78|1.000|3.47/0.00|09:55:00/14.57|严格顺序|0/0|\n|中南股份 000717|低位首次放量/推进代理 / 日线分歧转强代理|3.53/4.66/5.29|100.0/35.1/28.2|3.26|1.000|0.59/0.00|09:35:00/10.65|v9修复代理|0/0|\n|石大胜华 603026|低位首次放量/推进代理 / 放量突破 / 日线分歧转强代理|2.65/3.90/4.40|100.0/41.2/27.0|9.40|1.000|0.34/0.00|09:55:00/10.39|严格顺序|0/1|\n|远信工业 301053|放量突破 / 日线分歧转强代理|2.71/4.19/5.93|98.9/64.6/41.3|17.60|0.975|0.00/0.50|09:35:00/19.66|严格顺序|0/0|\n|科恒股份 300340|放量突破 / 日线分歧转强代理|2.15/3.80/5.75|86.3/72.1/72.1|23.83|0.713|2.44/5.93|09:35:00/15.07|严格顺序|0/0|\n|中粮科工 301058|放量突破|7.68/5.70/5.32|62.3/38.5/29.0|3.27|0.473|0.27/3.91|09:35:00/3.48|未触发|0/0|\n|中国一重 601106|放量突破 / 日线分歧转强代理|5.22/5.29/4.91|100.0/66.7/42.0|2.70|1.000|0.38/0.00|09:35:00/10.38|v9修复代理|0/0|\n|英洛华 000795|放量下跌 / 高位爆量滞涨/长上影风险 / 假突破|1.22/2.17/3.95|81.6/83.0/83.0|22.40|0.211|2.05/5.90|10:05:00/2.12|未触发|0/0|\n|天融信 002212|放量突破 / 高位爆量滞涨/长上影风险|3.52/3.33/3.58|83.8/87.0/87.0|47.87|0.183|1.85/2.54|13:50:00/1.86|未触发|3/4|\n|秦川机床 000837|放量下跌 / 高位爆量滞涨/长上影风险 / 假突破|1.39/2.12/3.27|82.7/84.3/84.3|20.78|0.154|1.49/1.68|10:10:00/1.60|未触发|0/0|\n|中国交建 601800|高位爆量滞涨/长上影风险 / 假突破|3.30/2.94/2.50|80.0/80.0/80.0|0.94|0.457|0.77/3.87|09:35:00/3.24|未触发|0/1|\n|三六零 601360|高位爆量滞涨/长上影风险 / 假突破|1.37/1.76/2.33|77.1/82.4/82.4|6.44|0.192|1.10/6.29|09:35:00/1.52|未触发|4/5|\n|宿迁联盛 603065|放量下跌|5.70/6.41/5.72|27.6/16.8/6.5|7.44|0.279|3.48/2.75|11:10:00/3.72|未触发|1/1|\n|星网宇达 002829|放量下跌 / 假突破|5.23/4.53/4.32|47.8/16.2/11.2|12.71|0.055|0.52/6.14|14:50:00/0.54|未触发|0/0|\n|惠达卫浴 603385|放量下跌|4.40/4.72/4.06|13.8/8.6/6.9|3.69|0.173|2.18/8.74|14:40:00/2.24|未触发|0/0|\n|药明康德 603259|缩量上涨|1.02/0.94/0.77|87.7/67.7/73.1|0.80|0.846|2.12/0.56|09:35:00/3.16|未触发|0/0|\n|北方华创 002371|缩量上涨|0.95/0.84/0.70|24.8/23.7/9.0|0.98|0.771|0.17/0.87|11:00:00/2.95|未触发|0/0|\n|中芯国际 688981|缩量上涨|0.79/0.78/0.67|6.8/30.9/17.1|1.29|0.592|0.11/1.20|09:35:00/1.77|未触发|1/5|\n|南 京 港 002040|活跃量价对照 / 假突破|8.42/9.03/7.59|61.5/34.4/19.0|6.67|0.519|0.54/5.01|09:35:00/5.44|未触发|0/0|\n|中铁装配 300374|活跃量价对照|9.60/7.50/6.64|86.3/55.4/39.6|10.78|1.000|0.00/0.00|09:35:00/17.01|v9修复代理|0/0|\n|中成股份 000151|活跃量价对照|7.06/5.83/4.38|82.0/40.3/37.5|9.43|1.000|0.60/0.00|09:35:00/8.05|v9修复代理|0/0|\n|日科化学 300214|活跃量价对照|4.73/4.27/3.74|44.4/15.1/7.6|8.21|0.583|3.86/7.73|10:15:00/11.11|未触发|5/5|\n|中建环能 300425|活跃量价对照|3.35/3.87/3.70|35.6/13.2/13.1|2.74|0.303|0.33/7.59|09:35:00/3.30|未触发|2/2|\n|迪森股份 300335|活跃量价对照 / 假突破|3.07/3.66/3.58|46.4/24.3/21.6|9.74|0.140|1.44/5.04|14:45:00/1.41|未触发|2/2|\n|中机认检 301508|活跃量价对照 / 假突破|3.70/3.13/3.35|66.5/55.0/55.0|1.37|0.484|0.27/3.64|09:35:00/3.44|未触发|0/0|\n\n### 独立来源与缺口\n\n- BaoStock 无同T日线或五分钟归档；未登录、未并发请求。新浪历史五分钟要求48个正确时点且全日OHLC和量对齐，仍不是逐笔，也不重造盘中冻结。历史日线错误：无；分钟错误：无；腾讯请求错误：无。\n- 东财 603577 日线：1根，换算量单位为股；{'ohlc_max_diff': 0.0, 'volume_shares_diff': 47.0, 'amount_yuan_diff': 0.0}\n- 东财 603577 五分钟：48根，换算量单位为股；未作整池核验\n- 今日原筛选观察0只，结构对照2只。历史12月29日冻结深池的T+1结果见 volume-price-20261229-followup-20261230-v1；缺失、失败与未触发全保留，不自动调权。\n",
+      "report_type": "full_daily_research",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "recorded_at": "2026-12-30T18:25:49+08:00",
+      "published_at": "2026-12-30T18:25:49+08:00",
+      "sources": [
+        "docs/research/volume-price-20261230-evidence.json.gz",
+        "docs/research/market-review-20261230-sina-full-compact.json.gz",
+        "docs/research/volume-price-20261229-followup-20261230-evidence.json.gz",
+        "docs/research/volume-price-20261229-evidence.json.gz",
+        "https://quotes.sina.cn/",
+        "https://money.finance.sina.com.cn/",
+        "https://qt.gtimg.cn/q=sh603577,sz002221,sz300557,sz000695,sz000717,sh603026,sz301053,sz300340,sz301058,sh601106,sz000795,sz002212,sz000837,sh601800,sh601360,sh603065,sz002829,sh603385,sh603259,sz002371,sh688981,sz002040,sz300374,sz000151,sz300214,sz300425,sz300335,sz301508",
+        "docs/research/volume-price-20261230-daily-bars-1.json.gz",
+        "docs/research/volume-price-20261230-daily-bars-2.json.gz",
+        "docs/research/volume-price-20261230-daily-bars-3.json.gz",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.603577&klt=101&fqt=0&beg=20261230&end=20261230&lmt=1&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.603577&klt=5&fqt=0&beg=20261230&end=20261230&lmt=48&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57",
+        "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80107296&gather=1&id=12787361"
+      ],
+      "source_urls": [
+        "https://quotes.sina.cn/",
+        "https://money.finance.sina.com.cn/",
+        "https://qt.gtimg.cn/q=sh603577,sz002221,sz300557,sz000695,sz000717,sh603026,sz301053,sz300340,sz301058,sh601106,sz000795,sz002212,sz000837,sh601800,sh601360,sh603065,sz002829,sh603385,sh603259,sz002371,sh688981,sz002040,sz300374,sz000151,sz300214,sz300425,sz300335,sz301508",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.603577&klt=101&fqt=0&beg=20261230&end=20261230&lmt=1&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.603577&klt=5&fqt=0&beg=20261230&end=20261230&lmt=48&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57",
+        "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80107296&gather=1&id=12787361"
+      ],
+      "recommendation_ids": [],
+      "formal_candidate_count": 0,
+      "verified_fill_count": 0,
+      "actual_trade_win_rate_pct": null,
+      "actual_net_return_pct": null,
+      "buy_order_allowed": false,
+      "model_weights_updated": false,
+      "run_id": "volume-price-20261230-close-v1"
+    },
+    {
+      "id": "volume-price-20261229-followup-20261230-v1",
+      "date": "2026-12-29",
+      "market_date": "2026-12-29",
+      "task_id": "volume_price",
+      "track": "volume_price",
+      "title": "12月29日冻结量价深池的12月30日T+1补验",
+      "summary": "原深池28只，价格复核28只。",
+      "body": "研究交易日：2026-12-29｜发布时间：北京时间 2026-12-30 18:25（UTC+8）\n\n2026-12-30 跨日追加，基准冻结不变。T+1 样本 28 只，市况为沪深较前日放量、下跌家数占优，静态锚点为2026-12-29 15:00未复权收盘。分组允许重叠，只比较同一 T+1 期限。\n\n|原冻结组|正价格变化/可核|独立日期|均值/中位%|正变化均值/负变化均值%|日低对锚点均值/最差%|缺失|\n|---|---:|---:|---:|---:|---:|---:|\n|全深池|10/28|1|-0.72/-1.13|5.00/-3.90|-4.59/-10.00|0|\n|v9修复代理|8/13|1|2.16/2.03|4.70/-1.89|-3.51/-9.90|0|\n|其中严格顺序|5/8|1|2.09/2.46|4.55/-2.02|-3.09/-8.49|0|\n|高量低CLV或放量下跌对照|4/6|1|3.24/2.93|6.65/-3.59|-4.89/-9.90|0|\n\n保存全部样本的OHLC和冻结触发/放弃价触及；无竞价/分钟先后和实盘成交证据，不可成交数量待核，不能将最低价当作可以实现的退出。真实胜率与净收益留空。T+2/T+5/T+10分别待到期，不和T+1混算。\n",
+      "report_type": "validation_supplement",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "recorded_at": "2026-12-30T18:25:49+08:00",
+      "published_at": "2026-12-30T18:25:49+08:00",
+      "sources": [
+        "docs/research/volume-price-20261230-evidence.json.gz",
+        "docs/research/market-review-20261230-sina-full-compact.json.gz",
+        "docs/research/volume-price-20261229-followup-20261230-evidence.json.gz",
+        "docs/research/volume-price-20261229-evidence.json.gz",
+        "https://quotes.sina.cn/",
+        "https://money.finance.sina.com.cn/",
+        "https://qt.gtimg.cn/q=sh603577,sz002221,sz300557,sz000695,sz000717,sh603026,sz301053,sz300340,sz301058,sh601106,sz000795,sz002212,sz000837,sh601800,sh601360,sh603065,sz002829,sh603385,sh603259,sz002371,sh688981,sz002040,sz300374,sz000151,sz300214,sz300425,sz300335,sz301508",
+        "docs/research/volume-price-20261230-daily-bars-1.json.gz",
+        "docs/research/volume-price-20261230-daily-bars-2.json.gz",
+        "docs/research/volume-price-20261230-daily-bars-3.json.gz",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.603577&klt=101&fqt=0&beg=20261230&end=20261230&lmt=1&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.603577&klt=5&fqt=0&beg=20261230&end=20261230&lmt=48&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57",
+        "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80107296&gather=1&id=12787361"
+      ],
+      "source_urls": [
+        "https://quotes.sina.cn/",
+        "https://money.finance.sina.com.cn/",
+        "https://qt.gtimg.cn/q=sh603577,sz002221,sz300557,sz000695,sz000717,sh603026,sz301053,sz300340,sz301058,sh601106,sz000795,sz002212,sz000837,sh601800,sh601360,sh603065,sz002829,sh603385,sh603259,sz002371,sh688981,sz002040,sz300374,sz000151,sz300214,sz300425,sz300335,sz301508",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.603577&klt=101&fqt=0&beg=20261230&end=20261230&lmt=1&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.603577&klt=5&fqt=0&beg=20261230&end=20261230&lmt=48&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57",
+        "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80107296&gather=1&id=12787361"
+      ],
+      "recommendation_ids": [],
+      "formal_candidate_count": 0,
+      "verified_fill_count": 0,
+      "actual_trade_win_rate_pct": null,
+      "actual_net_return_pct": null,
+      "buy_order_allowed": false,
+      "model_weights_updated": false,
+      "run_id": "volume-price-20261229-followup-20261230-v1"
+    },
+    {
+      "date": "2026-12-28",
+      "task_id": "volume_price",
+      "run_id": "volume-price-20261228-minute-reconcile-20261230-v1",
+      "recorded_at": "2026-12-30T18:25:58+08:00",
+      "status": "completed",
+      "summary": "三峡新材历史分钟缺项已按原容差对账；原报告不变。",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "recommendation_ids": [],
+      "sources": [
+        "docs/research/volume-price-20261228-evidence.json.gz",
+        "docs/research/market-review-20261228-sina-full-compact.json.gz",
+        "docs/research/volume-price-20261228-minute-reconcile-20261230-v1-evidence.json.gz",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600293&klt=5&fqt=0&beg=20261228&end=20261228&lmt=48&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57"
+      ],
+      "id": "volume-price-20261228-minute-reconcile-20261230-v1",
+      "track": "volume_price",
+      "market_date": "2026-12-28",
+      "title": "12月28日三峡新材分钟量对账补证",
+      "body": "研究交易日：2026-12-28｜发布时间：北京时间 2026-12-30 18:25（UTC+8）\n\n## **三峡新材（600293）**\n\n历史数据补证，不是新观察或买点。原日线以12月28日15:00收盘 3.38 元为参考，原冻结不变。\n\n原新浪五分钟与日线量差超容差，东财、腾讯初查未取得可核替代。今日重新按原日期请求东财：48根，48个规定时点均一致，OHLC与日线一致；五分钟合计272,227,900股，差0.0759%（日线272,021,464股）。按原0.1%量差门槛，通过；接口无错误。\n\n只追加该证据，不改原冻结、原报告或模拟触发，不推断逐笔、真实成交或收益。该历史补证不替代原日完整栏目。\n",
+      "published_at": "2026-12-30T18:25:58+08:00",
+      "report_type": "historical_validation",
+      "source_urls": [
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600293&klt=5&fqt=0&beg=20261228&end=20261228&lmt=48&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57"
+      ]
+    }
+  ],
+  "task_runs": [
+    {
+      "id": "volume-price-20261230-close-v1-receipt",
+      "run_id": "volume-price-20261230-close-v1",
+      "task_id": "volume_price",
+      "date": "2026-12-30",
+      "trigger": "scheduled",
+      "started_at": "2026-12-30T18:25:43+08:00",
+      "completed_at": "2026-12-30T18:25:49+08:00",
+      "recorded_at": "2026-12-30T18:25:49+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "summary": "沪深5217/5229；120广池、28深池，五分钟核验28。",
+      "sources": [
+        "docs/research/volume-price-20261230-evidence.json.gz",
+        "docs/research/market-review-20261230-sina-full-compact.json.gz",
+        "docs/research/volume-price-20261229-followup-20261230-evidence.json.gz",
+        "docs/research/volume-price-20261229-evidence.json.gz",
+        "https://quotes.sina.cn/",
+        "https://money.finance.sina.com.cn/",
+        "https://qt.gtimg.cn/q=sh603577,sz002221,sz300557,sz000695,sz000717,sh603026,sz301053,sz300340,sz301058,sh601106,sz000795,sz002212,sz000837,sh601800,sh601360,sh603065,sz002829,sh603385,sh603259,sz002371,sh688981,sz002040,sz300374,sz000151,sz300214,sz300425,sz300335,sz301508",
+        "docs/research/volume-price-20261230-daily-bars-1.json.gz",
+        "docs/research/volume-price-20261230-daily-bars-2.json.gz",
+        "docs/research/volume-price-20261230-daily-bars-3.json.gz",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.603577&klt=101&fqt=0&beg=20261230&end=20261230&lmt=1&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.603577&klt=5&fqt=0&beg=20261230&end=20261230&lmt=48&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57",
+        "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80107296&gather=1&id=12787361"
+      ],
+      "report_ids": [
+        "volume-price-20261230-close-v1"
+      ],
+      "recommendation_ids": []
+    },
+    {
+      "id": "volume-price-20261229-followup-20261230-v1-receipt",
+      "run_id": "volume-price-20261229-followup-20261230-v1",
+      "task_id": "volume_price",
+      "date": "2026-12-29",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-30T18:25:43+08:00",
+      "completed_at": "2026-12-30T18:25:49+08:00",
+      "recorded_at": "2026-12-30T18:25:49+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "原深池28只，价格复核28只。",
+      "sources": [
+        "docs/research/volume-price-20261230-evidence.json.gz",
+        "docs/research/market-review-20261230-sina-full-compact.json.gz",
+        "docs/research/volume-price-20261229-followup-20261230-evidence.json.gz",
+        "docs/research/volume-price-20261229-evidence.json.gz",
+        "https://quotes.sina.cn/",
+        "https://money.finance.sina.com.cn/",
+        "https://qt.gtimg.cn/q=sh603577,sz002221,sz300557,sz000695,sz000717,sh603026,sz301053,sz300340,sz301058,sh601106,sz000795,sz002212,sz000837,sh601800,sh601360,sh603065,sz002829,sh603385,sh603259,sz002371,sh688981,sz002040,sz300374,sz000151,sz300214,sz300425,sz300335,sz301508",
+        "docs/research/volume-price-20261230-daily-bars-1.json.gz",
+        "docs/research/volume-price-20261230-daily-bars-2.json.gz",
+        "docs/research/volume-price-20261230-daily-bars-3.json.gz",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.603577&klt=101&fqt=0&beg=20261230&end=20261230&lmt=1&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.603577&klt=5&fqt=0&beg=20261230&end=20261230&lmt=48&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57",
+        "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80107296&gather=1&id=12787361"
+      ],
+      "report_ids": [
+        "volume-price-20261229-followup-20261230-v1"
+      ],
+      "recommendation_ids": []
+    },
+    {
+      "date": "2026-12-28",
+      "task_id": "volume_price",
+      "run_id": "volume-price-20261228-minute-reconcile-20261230-v1",
+      "recorded_at": "2026-12-30T18:25:58+08:00",
+      "status": "completed",
+      "summary": "三峡新材历史分钟缺项已按原容差对账；原报告不变。",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "recommendation_ids": [],
+      "sources": [
+        "docs/research/volume-price-20261228-evidence.json.gz",
+        "docs/research/market-review-20261228-sina-full-compact.json.gz",
+        "docs/research/volume-price-20261228-minute-reconcile-20261230-v1-evidence.json.gz",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.600293&klt=5&fqt=0&beg=20261228&end=20261228&lmt=48&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57"
+      ],
+      "id": "volume-price-20261228-minute-reconcile-20261230-v1-receipt",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-30T18:25:58+08:00",
+      "completed_at": "2026-12-30T18:25:58+08:00",
+      "report_ids": [
+        "volume-price-20261228-minute-reconcile-20261230-v1"
+      ]
+    }
+  ]
+}
