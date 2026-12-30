@@ -24471,6 +24471,106 @@
       "analysis_completed": false,
       "eligible_for_integrated_research": false,
       "reason_code": "not_a_verified_trading_session"
+    },
+    {
+      "id": "market-review-20261230-close-v1-receipt",
+      "run_id": "market-review-20261230-close-v1",
+      "date": "2026-12-30",
+      "task_id": "market_review",
+      "trigger": "scheduled",
+      "started_at": "2026-12-30T16:48:22+08:00",
+      "completed_at": "2026-12-30T16:48:42+08:00",
+      "recorded_at": "2026-12-30T16:48:42+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": true,
+      "summary": "核验5217/5229；上涨1304下跌3838，沪深成交12500.51亿元；观察2只。",
+      "report_ids": [
+        "market-review-20261230-close-v1"
+      ],
+      "recommendation_ids": [],
+      "sources": [
+        "docs/research/market-review-20261230-evidence.json",
+        "docs/research/market-review-20261230-sina-full-compact.json.gz",
+        "https://hq.sinajs.cn/",
+        "https://qt.gtimg.cn/q=sh000001,sz399001,sz399006,sh000688,sz002268,sh688498,sz002709,sz002594,sz300073,sz300750,sz000938,sh601872,sh600026,sh603162",
+        "https://fund.eastmoney.com/a/202612303967931454.html",
+        "https://finance.eastmoney.com/a/202612303967966046.html",
+        "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20261224_10842072.shtml",
+        "https://www.cls.cn/detail/2577037",
+        "https://agu-app.com/daily/2026-12-30",
+        "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+        "https://push2ex.eastmoney.com/getTopicZTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261230",
+        "https://push2ex.eastmoney.com/getTopicZBPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261230",
+        "https://push2ex.eastmoney.com/getTopicZTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261229",
+        "https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&fs=m%3A90%2Bt%3A2&fltt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf104%2Cf105%2Cf124&fid=f3&po=1",
+        "https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&fs=m%3A90%2Bt%3A2&fltt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf104%2Cf105%2Cf124&fid=f3&po=0",
+        "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_mr=/CN_MarketDataService.getKLineData?symbol=sz002268&scale=5&ma=no&datalen=48",
+        "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_mr=/CN_MarketDataService.getKLineData?symbol=sh688498&scale=5&ma=no&datalen=48",
+        "https://static.cninfo.com.cn/finalpage/2026-12-12/1225720529.PDF#page=1"
+      ]
+    },
+    {
+      "id": "market-review-20261229-scenario-validation-20261230-v1-receipt",
+      "run_id": "market-review-20261229-scenario-validation-20261230-v1",
+      "date": "2026-12-29",
+      "task_id": "market_review",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-30T16:48:22+08:00",
+      "completed_at": "2026-12-30T16:48:42+08:00",
+      "recorded_at": "2026-12-30T16:48:42+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "原修复情景：上证日高3591.59、收3583.57对照前高3568.85；盘中越过、收盘站上前高。成交达到前日水平，宽度转为跌多。指数、成交和宽度需同时验证，不能只因沪指站上就判定全面修复。",
+      "report_ids": [
+        "market-review-20261229-scenario-validation-20261230-v1"
+      ],
+      "recommendation_ids": [],
+      "sources": [
+        "docs/research/market-review-20261230-evidence.json",
+        "docs/research/market-review-20261230-sina-full-compact.json.gz",
+        "https://hq.sinajs.cn/",
+        "https://qt.gtimg.cn/q=sh000001,sz399001,sz399006,sh000688,sz002268,sh688498,sz002709,sz002594,sz300073,sz300750,sz000938,sh601872,sh600026,sh603162",
+        "https://fund.eastmoney.com/a/202612303967931454.html",
+        "https://finance.eastmoney.com/a/202612303967966046.html",
+        "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20261224_10842072.shtml",
+        "https://www.cls.cn/detail/2577037",
+        "https://agu-app.com/daily/2026-12-30",
+        "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+        "https://push2ex.eastmoney.com/getTopicZTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261230",
+        "https://push2ex.eastmoney.com/getTopicZBPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261230",
+        "https://push2ex.eastmoney.com/getTopicZTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261229",
+        "https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&fs=m%3A90%2Bt%3A2&fltt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf104%2Cf105%2Cf124&fid=f3&po=1",
+        "https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&fs=m%3A90%2Bt%3A2&fltt=2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf104%2Cf105%2Cf124&fid=f3&po=0",
+        "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_mr=/CN_MarketDataService.getKLineData?symbol=sz002268&scale=5&ma=no&datalen=48",
+        "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_mr=/CN_MarketDataService.getKLineData?symbol=sh688498&scale=5&ma=no&datalen=48",
+        "https://static.cninfo.com.cn/finalpage/2026-12-12/1225720529.PDF#page=1"
+      ]
+    },
+    {
+      "task_id": "market_review",
+      "date": "2026-12-15",
+      "recorded_at": "2026-12-30T16:49:05+08:00",
+      "status": "partial",
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "summary": "12月15日沪深双源复算与指数补证，纠正原宽度措辞，完整复盘仍欠。",
+      "run_id": "market-review-20261215-dual-source-reconcile-20261230-v1",
+      "sources": [
+        "backend/data/baostock/2026-12-15.json",
+        "backend/data/sina_daily_full/2026-12-15.json",
+        "https://www.cnfin.com/yw-lb/detail/20261215/4509236_1.html",
+        "docs/research/market-review-20261215-dual-source-reconcile-20261230-v1-evidence.json"
+      ],
+      "recommendation_ids": [],
+      "id": "market-review-20261215-dual-source-reconcile-20261230-v1-receipt",
+      "trigger": "manual_backfill",
+      "started_at": "2026-12-30T16:49:05+08:00",
+      "completed_at": "2026-12-30T16:49:05+08:00",
+      "report_ids": [
+        "market-review-20261215-dual-source-reconcile-20261230-v1"
+      ]
     }
   ]
 }
