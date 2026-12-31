@@ -25186,6 +25186,25 @@
         "learning-review-20261228-t2-path-recovery-v1"
       ],
       "recommendation_ids": []
+    },
+    {
+      "id": "early_pair-20261231-gh-52932898043",
+      "run_id": "github-actions-52932898043",
+      "task_id": "early_pair",
+      "date": "2026-12-31",
+      "trigger": "scheduled",
+      "started_at": "2026-12-31T16:39:15.510831+08:00",
+      "recorded_at": "2026-12-31T16:39:15.815547+08:00",
+      "status": "waiting",
+      "summary": "GitHub调度检查：非已核验的交易时段，未运行选股；实际检查北京时间 16:39:15。",
+      "report_ids": [],
+      "recommendation_ids": [],
+      "sources": [
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/52932898043"
+      ],
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "reason_code": "not_a_verified_trading_session"
     }
   ]
 }
