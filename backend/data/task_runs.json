@@ -26211,6 +26211,96 @@
         "backend/data/baostock/2026-12-31.json",
         "docs/research/market-review-20261231-sina-full-compact.json.gz"
       ]
+    },
+    {
+      "task_id": "low_position",
+      "run_id": "low-position-20261231-holiday-reconcile-20270101-v1",
+      "date": "2026-12-31",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "recommendation_ids": [],
+      "sources": [
+        "docs/research/low-position-20261231-holiday-reconcile-20270101-v1-evidence.json.gz",
+        "docs/research/low-position-20261231-holiday-reconcile-20270101-v1.md",
+        "docs/research/low-position-20261231-close-v1.md",
+        "docs/research/low-position-20261231-evidence.json.gz",
+        "docs/research/volume-price-20261231-holiday-reconcile-20270101-v1-evidence.json.gz",
+        "backend/data/baostock/2026-12-31.json",
+        "docs/research/market-review-20261231-sina-full-compact.json.gz",
+        "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20261224_10842072.shtml",
+        "https://www.szse.cn/disclosure/notice/t20261223_624535.html"
+      ],
+      "summary": "低位研究补证｜冻结全样本与破线反例",
+      "recorded_at": "2027-01-01T18:40:03.794897+08:00",
+      "id": "low-position-20261231-holiday-reconcile-20270101-v1-receipt",
+      "trigger": "manual_backfill",
+      "report_ids": [
+        "low-position-20261231-holiday-reconcile-20270101-v1"
+      ],
+      "started_at": "2027-01-01T18:40:03.794897+08:00",
+      "completed_at": "2027-01-01T18:40:03.794897+08:00"
+    },
+    {
+      "task_id": "dragon_tiger",
+      "run_id": "dragon-tiger-20261231-holiday-reconcile-20270101-v1",
+      "date": "2026-12-31",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "recommendation_ids": [],
+      "sources": [
+        "docs/research/dragon-tiger-20261231-holiday-reconcile-20270101-v1-evidence.json.gz",
+        "docs/research/dragon-tiger-20261231-holiday-reconcile-20270101-v1.md",
+        "docs/research/dragon-tiger-20261231-close-v1.md",
+        "docs/research/dragon-tiger-20261231-evidence.json.gz",
+        "docs/research/low-dragon-20261231-lhb-raw.json.gz",
+        "docs/research/dragon-tiger-20261231-sse-category.json.gz",
+        "backend/data/baostock/2026-12-31.json",
+        "docs/research/market-review-20261231-sina-full-compact.json.gz",
+        "docs/research/volume-price-20261231-holiday-reconcile-20270101-v1-evidence.json.gz",
+        "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20261224_10842072.shtml",
+        "https://www.szse.cn/disclosure/notice/t20261223_624535.html",
+        "https://static.cninfo.com.cn/finalpage/2026-12-23/1225738649.PDF",
+        "https://static.cninfo.com.cn/finalpage/2026-12-18/1225732101.PDF"
+      ],
+      "summary": "龙虎榜研究补证｜90事件与单日反例",
+      "recorded_at": "2027-01-01T18:40:03.794897+08:00",
+      "id": "dragon-tiger-20261231-holiday-reconcile-20270101-v1-receipt",
+      "trigger": "manual_backfill",
+      "report_ids": [
+        "dragon-tiger-20261231-holiday-reconcile-20270101-v1"
+      ],
+      "started_at": "2027-01-01T18:40:03.794897+08:00",
+      "completed_at": "2027-01-01T18:40:03.794897+08:00"
+    },
+    {
+      "task_id": "dragon_tiger",
+      "run_id": "dragon-tiger-20261230-suspension-confirmed-20270101-v1",
+      "date": "2026-12-30",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "recommendation_ids": [],
+      "sources": [
+        "docs/research/dragon-tiger-20261230-suspension-confirmed-20270101-v1-evidence.json.gz",
+        "docs/research/dragon-tiger-20261230-suspension-confirmed-20270101-v1.md",
+        "docs/research/dragon-tiger-20261230-followup-20261231-evidence.json.gz",
+        "docs/research/dragon-tiger-20261229-t2-20261231-evidence.json.gz",
+        "backend/data/baostock/2026-12-31.json",
+        "docs/research/market-review-20261231-sina-full-compact.json.gz",
+        "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-31/692B3AD95E-6282B56AD05245D25B8CE9EFCD903DBE.PDF",
+        "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12796087&stockid=688066"
+      ],
+      "summary": "龙虎榜历史欠项｜确认*ST航图停牌，保留全样本分母",
+      "recorded_at": "2027-01-01T18:40:03.794897+08:00",
+      "id": "dragon-tiger-20261230-suspension-confirmed-20270101-v1-receipt",
+      "trigger": "manual_backfill",
+      "report_ids": [
+        "dragon-tiger-20261230-suspension-confirmed-20270101-v1"
+      ],
+      "started_at": "2027-01-01T18:40:03.794897+08:00",
+      "completed_at": "2027-01-01T18:40:03.794897+08:00"
     }
   ]
 }
