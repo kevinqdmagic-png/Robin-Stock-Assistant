@@ -1,0 +1,575 @@
+{
+  "trade_date": "2026-12-31",
+  "observation_date": "2027-01-04",
+  "checked_at": "2027-01-01T16:51:06+08:00",
+  "original": "docs/research/market-review-20261231-close-v1.md",
+  "BaoStock": {
+    "path": "backend/data/baostock/2026-12-31.json",
+    "prior_path": "backend/data/baostock/2026-12-30.json",
+    "checked": 5230,
+    "verified": 5219,
+    "missing": [
+      {
+        "code": "sh.600180",
+        "reason": "missing_suspended_or_invalid_bulk_bar"
+      },
+      {
+        "code": "sh.603213",
+        "reason": "missing_suspended_or_invalid_bulk_bar"
+      },
+      {
+        "code": "sh.603359",
+        "reason": "missing_suspended_or_invalid_bulk_bar"
+      },
+      {
+        "code": "sh.688066",
+        "reason": "missing_suspended_or_invalid_bulk_bar"
+      },
+      {
+        "code": "sh.688121",
+        "reason": "missing_suspended_or_invalid_bulk_bar"
+      },
+      {
+        "code": "sh.688496",
+        "reason": "missing_suspended_or_invalid_bulk_bar"
+      },
+      {
+        "code": "sz.000656",
+        "reason": "missing_suspended_or_invalid_bulk_bar"
+      },
+      {
+        "code": "sz.000679",
+        "reason": "missing_suspended_or_invalid_bulk_bar"
+      },
+      {
+        "code": "sz.000826",
+        "reason": "missing_suspended_or_invalid_bulk_bar"
+      },
+      {
+        "code": "sz.002717",
+        "reason": "missing_suspended_or_invalid_bulk_bar"
+      },
+      {
+        "code": "sz.002731",
+        "reason": "missing_suspended_or_invalid_bulk_bar"
+      }
+    ],
+    "advances": 4433,
+    "declines": 683,
+    "flat": 103,
+    "amount_cny": 1309180931390.4,
+    "paired_with_previous": 5216,
+    "matched_amount_change_pct": 4.533550489315852,
+    "archive_only": true
+  },
+  "comparison": {
+    "sina_path": "docs/research/market-review-20261231-sina-full-compact.json.gz",
+    "overlap": 5218,
+    "mismatched_ohlcv": [],
+    "ipo_exchange_notice": "https://www.szse.cn/aboutus/trends/news/t20261231_624605.html",
+    "only_bao": [
+      {
+        "code": "sz.301698",
+        "date": "2026-12-31",
+        "open": 28.0,
+        "high": 36.3,
+        "low": 24.5,
+        "close": 31.13,
+        "volume": 85821499.0,
+        "amount": 2348742912.8,
+        "provider": "baostock",
+        "adjustment": "none",
+        "volume_unit": "shares",
+        "preclose": "7.2300",
+        "turn": "83.023700",
+        "pctChg": "330.567100",
+        "tradestatus": "1",
+        "isST": "0"
+      }
+    ],
+    "only_sina": []
+  },
+  "eastmoney": {
+    "rejected_order": {
+      "url": "https://push2ex.eastmoney.com/getTopicDTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261231",
+      "rc": 0,
+      "qdate": 20261231,
+      "total": 16,
+      "returned": 0,
+      "raw": {
+        "rc": 0,
+        "rt": 111,
+        "svr": 181669721,
+        "lt": 2,
+        "full": 0,
+        "data": {
+          "tc": 16,
+          "qdate": 20261231,
+          "pool": []
+        }
+      },
+      "valid": false
+    },
+    "accepted_order": {
+      "url": "https://push2ex.eastmoney.com/getTopicDTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fund%3Aasc&date=20261231",
+      "rc": 0,
+      "qdate": 20261231,
+      "total": 16,
+      "returned": 16,
+      "raw": {
+        "rc": 0,
+        "rt": 111,
+        "svr": 181734952,
+        "lt": 2,
+        "full": 0,
+        "data": {
+          "tc": 16,
+          "qdate": 20261231,
+          "pool": [
+            {
+              "c": "605300",
+              "m": 1,
+              "n": "佳禾食品",
+              "p": 8340,
+              "zdp": -10.032362937927246,
+              "amount": 101196338,
+              "ltsz": 3789684298.98,
+              "tshare": 3789684257.2799997,
+              "pe": 82.21206665039062,
+              "hs": 2.650923490524292,
+              "fund": 743928,
+              "lbt": 150000,
+              "fba": 547819262,
+              "days": 2,
+              "oc": 66,
+              "hybk": "饮料乳品"
+            },
+            {
+              "c": "002663",
+              "m": 0,
+              "n": "普邦股份",
+              "p": 950,
+              "zdp": -10.377358436584473,
+              "amount": 93140805,
+              "ltsz": 1621760371.0,
+              "tshare": 1637181451.1999998,
+              "pe": -63.09211730957031,
+              "hs": 5.701357364654541,
+              "fund": 1494727,
+              "lbt": 144618,
+              "fba": 51334654,
+              "days": 1,
+              "oc": 8,
+              "hybk": "基础建设"
+            },
+            {
+              "c": "003016",
+              "m": 0,
+              "n": "欣贺股份",
+              "p": 5610,
+              "zdp": -9.951845169067383,
+              "amount": 182072367,
+              "ltsz": 2305052743.6200004,
+              "tshare": 2359126265.76,
+              "pe": 40.68913650512695,
+              "hs": 7.85638952255249,
+              "fund": 2034791,
+              "lbt": 145015,
+              "fba": 273326245,
+              "days": 2,
+              "oc": 5,
+              "hybk": "服装家纺"
+            },
+            {
+              "c": "000797",
+              "m": 0,
+              "n": "中国武夷",
+              "p": 1410,
+              "zdp": -10.191082954406738,
+              "amount": 82083222,
+              "ltsz": 2214509380.89,
+              "tshare": 2214763455.8399997,
+              "pe": -1.954557180404663,
+              "hs": 3.5329830646514893,
+              "fund": 19294930,
+              "lbt": 133603,
+              "fba": 19730881,
+              "days": 1,
+              "oc": 4,
+              "hybk": "房地产开"
+            },
+            {
+              "c": "600383",
+              "m": 1,
+              "n": "金地集团",
+              "p": 1370,
+              "zdp": -9.86842155456543,
+              "amount": 400313296,
+              "ltsz": 6184979493.64,
+              "tshare": 6184979466.240001,
+              "pe": -1.341494083404541,
+              "hs": 6.262112617492676,
+              "fund": 43360043,
+              "lbt": 141058,
+              "fba": 145885089,
+              "days": 1,
+              "oc": 6,
+              "hybk": "房地产开"
+            },
+            {
+              "c": "000926",
+              "m": 0,
+              "n": "福星股份",
+              "p": 330,
+              "zdp": -10.810811042785645,
+              "amount": 1578918,
+              "ltsz": 519159017.85,
+              "tshare": 525678373.44,
+              "pe": -0.13642659783363342,
+              "hs": 0.3041299283504486,
+              "fund": 72466117,
+              "lbt": 92500,
+              "fba": 5262873,
+              "days": 11,
+              "oc": 0,
+              "hybk": "房地产开"
+            },
+            {
+              "c": "002596",
+              "m": 0,
+              "n": "海南瑞泽",
+              "p": 1650,
+              "zdp": -9.836065292358398,
+              "amount": 12055725,
+              "ltsz": 1891841405.85,
+              "tshare": 1893507844.8,
+              "pe": -16.525331497192383,
+              "hs": 0.637248158454895,
+              "fund": 75126430,
+              "lbt": 92500,
+              "fba": 66671715,
+              "days": 2,
+              "oc": 0,
+              "hybk": "水泥"
+            },
+            {
+              "c": "002269",
+              "m": 0,
+              "n": "美邦服饰",
+              "p": 370,
+              "zdp": -9.756096839904785,
+              "amount": 6149770,
+              "ltsz": 867179757.75,
+              "tshare": 929625000.0,
+              "pe": -8.12850284576416,
+              "hs": 0.7091689705848694,
+              "fund": 91735340,
+              "lbt": 92500,
+              "fba": 36968217,
+              "days": 10,
+              "oc": 0,
+              "hybk": "服装家纺"
+            },
+            {
+              "c": "600325",
+              "m": 1,
+              "n": "华发股份",
+              "p": 890,
+              "zdp": -10.1010103225708,
+              "amount": 26750196,
+              "ltsz": 2449415383.2400002,
+              "tshare": 2449415379.68,
+              "pe": -0.2854011356830597,
+              "hs": 1.0921053886413574,
+              "fund": 109226185,
+              "lbt": 92501,
+              "fba": 441576259,
+              "days": 2,
+              "oc": 0,
+              "hybk": "房地产开"
+            },
+            {
+              "c": "603863",
+              "m": 1,
+              "n": "松炀资源",
+              "p": 7640,
+              "zdp": -10.011778831481934,
+              "amount": 3791732,
+              "ltsz": 1563526000.0,
+              "tshare": 1563526000.0,
+              "pe": -30.316682815551758,
+              "hs": 0.2425116002559662,
+              "fund": 143119386,
+              "lbt": 92500,
+              "fba": 35433556,
+              "days": 2,
+              "oc": 0,
+              "hybk": "造纸"
+            },
+            {
+              "c": "002146",
+              "m": 0,
+              "n": "荣盛发展",
+              "p": 270,
+              "zdp": -10.0,
+              "amount": 2367873,
+              "ltsz": 1055883964.7700001,
+              "tshare": 1174004236.8000002,
+              "pe": -0.549167811870575,
+              "hs": 0.2242550402879715,
+              "fund": 151583870,
+              "lbt": 92500,
+              "fba": 16946469,
+              "days": 10,
+              "oc": 0,
+              "hybk": "房地产开"
+            },
+            {
+              "c": "600567",
+              "m": 1,
+              "n": "山鹰国际",
+              "p": 340,
+              "zdp": -10.526315689086914,
+              "amount": 77397498,
+              "ltsz": 2109855756.0400002,
+              "tshare": 2109855779.8400002,
+              "pe": -1.3843859434127808,
+              "hs": 3.6683785915374756,
+              "fund": 178805961,
+              "lbt": 92501,
+              "fba": 2368212574,
+              "days": 8,
+              "oc": 0,
+              "hybk": "造纸"
+            },
+            {
+              "c": "000980",
+              "m": 0,
+              "n": "众泰汽车",
+              "p": 850,
+              "zdp": -9.574468612670898,
+              "amount": 28834635,
+              "ltsz": 4286112963.15,
+              "tshare": 4286165555.2,
+              "pe": 191.19505310058594,
+              "hs": 0.6727455854415894,
+              "fund": 268003177,
+              "lbt": 92500,
+              "fba": 193115495,
+              "days": 3,
+              "oc": 0,
+              "hybk": "乘用车"
+            },
+            {
+              "c": "002086",
+              "m": 0,
+              "n": "东方海洋",
+              "p": 5500,
+              "zdp": -9.983633041381836,
+              "amount": 2789070512,
+              "ltsz": 8695341985.0,
+              "tshare": 10774205728.0,
+              "pe": -118.95362091064453,
+              "hs": 31.784696578979492,
+              "fund": 272623213,
+              "lbt": 141824,
+              "fba": 2839236950,
+              "days": 2,
+              "oc": 8,
+              "hybk": "农产品加"
+            },
+            {
+              "c": "600606",
+              "m": 1,
+              "n": "绿地控股",
+              "p": 540,
+              "zdp": -10.0,
+              "amount": 30099978,
+              "ltsz": 7589277889.56,
+              "tshare": 7589277849.6,
+              "pe": -7.888079643249512,
+              "hs": 0.39661186933517456,
+              "fund": 273661174,
+              "lbt": 92501,
+              "fba": 1053607554,
+              "days": 4,
+              "oc": 0,
+              "hybk": "房地产开"
+            },
+            {
+              "c": "002607",
+              "m": 0,
+              "n": "中公教育",
+              "p": 680,
+              "zdp": -9.333333015441895,
+              "amount": 27016944,
+              "ltsz": 3889671812.0800004,
+              "tshare": 4193831608.32,
+              "pe": 62.823184967041016,
+              "hs": 0.6945815682411194,
+              "fund": 490017182,
+              "lbt": 92500,
+              "fba": 118747040,
+              "days": 7,
+              "oc": 0,
+              "hybk": "教育"
+            }
+          ]
+        }
+      },
+      "valid": true
+    },
+    "shsz_count": 16,
+    "ohlc_check": [
+      {
+        "code": "605300",
+        "name": "佳禾食品",
+        "event_price": 8.34,
+        "bao_close": 8.34,
+        "close_match": true
+      },
+      {
+        "code": "002663",
+        "name": "普邦股份",
+        "event_price": 0.95,
+        "bao_close": 0.95,
+        "close_match": true
+      },
+      {
+        "code": "003016",
+        "name": "欣贺股份",
+        "event_price": 5.61,
+        "bao_close": 5.61,
+        "close_match": true
+      },
+      {
+        "code": "000797",
+        "name": "中国武夷",
+        "event_price": 1.41,
+        "bao_close": 1.41,
+        "close_match": true
+      },
+      {
+        "code": "600383",
+        "name": "金地集团",
+        "event_price": 1.37,
+        "bao_close": 1.37,
+        "close_match": true
+      },
+      {
+        "code": "000926",
+        "name": "福星股份",
+        "event_price": 0.33,
+        "bao_close": 0.33,
+        "close_match": true
+      },
+      {
+        "code": "002596",
+        "name": "海南瑞泽",
+        "event_price": 1.65,
+        "bao_close": 1.65,
+        "close_match": true
+      },
+      {
+        "code": "002269",
+        "name": "美邦服饰",
+        "event_price": 0.37,
+        "bao_close": 0.37,
+        "close_match": true
+      },
+      {
+        "code": "600325",
+        "name": "华发股份",
+        "event_price": 0.89,
+        "bao_close": 0.89,
+        "close_match": true
+      },
+      {
+        "code": "603863",
+        "name": "松炀资源",
+        "event_price": 7.64,
+        "bao_close": 7.64,
+        "close_match": true
+      },
+      {
+        "code": "002146",
+        "name": "荣盛发展",
+        "event_price": 0.27,
+        "bao_close": 0.27,
+        "close_match": true
+      },
+      {
+        "code": "600567",
+        "name": "山鹰国际",
+        "event_price": 0.34,
+        "bao_close": 0.34,
+        "close_match": true
+      },
+      {
+        "code": "000980",
+        "name": "众泰汽车",
+        "event_price": 0.85,
+        "bao_close": 0.85,
+        "close_match": true
+      },
+      {
+        "code": "002086",
+        "name": "东方海洋",
+        "event_price": 5.5,
+        "bao_close": 5.5,
+        "close_match": true
+      },
+      {
+        "code": "600606",
+        "name": "绿地控股",
+        "event_price": 0.54,
+        "bao_close": 0.54,
+        "close_match": true
+      },
+      {
+        "code": "002607",
+        "name": "中公教育",
+        "event_price": 0.68,
+        "bao_close": 0.68,
+        "close_match": true
+      }
+    ],
+    "units": {
+      "c": "证券代码",
+      "p": "成交价，除1000为元",
+      "qdate": "供应商事件日",
+      "tc": "供应商全范围条数"
+    },
+    "proxy_only": [
+      {
+        "code": "000590",
+        "name": "古汉医药",
+        "close": 7.26,
+        "high": 7.4,
+        "low": 7.26,
+        "upper": 8.88,
+        "lower": 7.26,
+        "is_st": false
+      }
+    ],
+    "event_only": []
+  },
+  "announcements": {
+    "601899": {
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741351.PDF#page=1",
+      "document": "临2026-070",
+      "additional_resource_copper_10kt": 580.32,
+      "additional_reserve_copper_10kt": 548.62,
+      "deep_rights_paperwork_in_progress": true
+    },
+    "000888": {
+      "issuer_pdf": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225756052.PDF",
+      "document": "2026-45",
+      "company_text_published": "https://epaper.cs.com.cn/zgzqb/images/2026/12/30/B093/zqB09330.pdf#page=1",
+      "text_mirror": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12792110&stockid=000888",
+      "airport_revenue_effect_not_reliably_measurable": true,
+      "static_pe_as_of_2026_12_28": 50.89,
+      "industry_static_pe": 28.92
+    }
+  }
+}

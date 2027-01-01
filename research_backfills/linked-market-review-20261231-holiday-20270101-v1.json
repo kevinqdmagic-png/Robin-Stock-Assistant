@@ -1,0 +1,157 @@
+{
+  "research": [
+    {
+      "id": "market-review-20261231-holiday-evidence-20270101-v1",
+      "task_id": "market_review",
+      "track": "market_review",
+      "date": "2026-12-31",
+      "market_date": "2026-12-31",
+      "title": "12月31日复盘补证｜跌停池、主备源与公告",
+      "body": "研究交易日：2026-12-31｜发布时间：北京时间 2027-01-01 16:51（UTC+8）\n\n1月1日休市，不另造交易日行情或新增买点。以下增补原12月31日完整报告，不改冻结价格、候选或风控。\n\n## 紫金矿业（601899）｜原观察，不是买点\n\n12月31日15:00未复权收27.05元。1月4日原条件：守24.54元、随后放量站稳27.19元且有色同步；高开超过3%不追，不能收回关键位、放量滞涨或板块转弱放弃。若当日实际买入，最早1月5日卖出，跌停或停牌可能无法成交。[公司公告原文](https://static.cninfo.com.cn/finalpage/2026-12-24/1225741351.PDF#page=1)已取得：巨龙矿区相对2024年新增备案铜资源量580.32万吨、铜储量548.62万吨；部分深部矿业权证仍在办理。备案不等于矿权手续完成、当期产量或利润，不因补核抬高资格。\n\n## 峨眉山A（000888）｜原观察，高波动\n\n12月31日15:00未复权收23.28元。1月4日原条件：守21.53元、随后放量站稳23.68元且旅游板块同步；高开超过3%不追，失守、量增价滞或板块不跟放弃。若当日实际买入，最早1月5日卖出。[公司刊载公告](https://epaper.cs.com.cn/zgzqb/images/2026/12/30/B093/zqB09330.pdf#page=1)说明机场通航对营收和利润影响尚不可可靠测算；12月28日公告采用的静态市盈率50.89倍，行业28.92倍。这个比对有明确时点，不是1月1日新估值。\n\n### 主备源与跌停池补核\n\n- BaoStock 后归档未复权日线5219/5230，沪深上涨4433、下跌683、平103；成交13091.81亿元。与12月30日同代码5216只成交变动+4.53%。和已冻结的新浪名册重叠5218只，OHLCV一致5218只；两源单边覆盖分别1、0只，分母不混用。未登录BaoStock。\n- 仅BaoStock覆盖的301698是[深交所确认当日新上市的宇隆科技](https://www.szse.cn/aboutus/trends/news/t20261231_624605.html)，成交约23.49亿元，解释两源成交差额；仍不纳入原冻结名册的情绪代理和观察组。\n- 东财跌停池原排序fbt:asc返回总数16、实返0；改用fund:asc，供应商载荷16/16项，排除北交所后16只，BaoStock收盘核对16/16。事件池与原日线代理17只分开。它不是逐笔或排队成交数据；不能覆盖官方行情所有差异。\n- 名单差异：古汉医药（000590）收7.26元。未取得供应商为何未纳入的依据，不把差异归因于停牌或除权。\n- 节后仍沿用原指数与宽度情景，不用假期标题替代1月4日竞价、板块宽度与承接。无实际成交、无新正式买点。\n",
+      "summary": "12月31日复盘补证｜跌停池、主备源与公告",
+      "sources": [
+        "docs/research/market-review-20261231-holiday-evidence-20270101-v1-evidence.json",
+        "docs/research/market-review-20261231-close-v1.md",
+        "docs/research/market-review-20261231-evidence.json",
+        "backend/data/baostock/2026-12-31.json",
+        "backend/data/baostock/2026-12-30.json",
+        "docs/research/market-review-20261231-sina-full-compact.json.gz",
+        "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20261224_10842072.shtml",
+        "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741351.PDF#page=1",
+        "https://static.cninfo.com.cn/finalpage/2026-12-30/1225756052.PDF",
+        "https://epaper.cs.com.cn/zgzqb/images/2026/12/30/B093/zqB09330.pdf#page=1",
+        "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12792110&stockid=000888",
+        "https://www.szse.cn/aboutus/trends/news/t20261231_624605.html",
+        "https://push2ex.eastmoney.com/getTopicDTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261231",
+        "https://push2ex.eastmoney.com/getTopicDTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fund%3Aasc&date=20261231"
+      ],
+      "source_urls": [
+        "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20261224_10842072.shtml",
+        "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741351.PDF#page=1",
+        "https://static.cninfo.com.cn/finalpage/2026-12-30/1225756052.PDF",
+        "https://epaper.cs.com.cn/zgzqb/images/2026/12/30/B093/zqB09330.pdf#page=1",
+        "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12792110&stockid=000888",
+        "https://www.szse.cn/aboutus/trends/news/t20261231_624605.html",
+        "https://push2ex.eastmoney.com/getTopicDTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261231",
+        "https://push2ex.eastmoney.com/getTopicDTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fund%3Aasc&date=20261231"
+      ],
+      "report_type": "evidence_supplement",
+      "status": "completed",
+      "published_at": "2027-01-01T16:51:06+08:00",
+      "recorded_at": "2027-01-01T16:51:06+08:00",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "run_id": "market-review-20261231-holiday-evidence-20270101-v1",
+      "recommendation_ids": [],
+      "formal_candidate_count": 0,
+      "verified_fill_count": 0,
+      "actual_trade_win_rate_pct": null,
+      "actual_net_return_pct": null,
+      "buy_order_allowed": false
+    },
+    {
+      "id": "market-review-20261228-t3-20261231-v1",
+      "task_id": "market_review",
+      "track": "market_review",
+      "date": "2026-12-28",
+      "market_date": "2026-12-28",
+      "title": "12月28日冻结观察｜12月31日T+3补证",
+      "body": "研究交易日：2026-12-28｜发布时间：北京时间 2027-01-01 16:51（UTC+8）\n\n补做12月28日原市场观察 T+3 路径，实际追加日2027年1月1日，终点12月31日，保持12月29日原触发线和资格。每只保存T+1至T+3的未复权OHLCV及新浪交叉；本次不确认实际成交或把后来触价回填为入场。\n\n- 长飞光纤（601869），原价224.75、原上/下沿229.78/208.00：T+3 开/高/低/收 218.00/221.65/215.93/220.68元，较原价-1.81%，未触及上沿、未跌破下沿。\n- 百亚股份（003006），原价20.14、原上/下沿20.27/18.36：T+3 开/高/低/收 17.20/17.63/16.34/17.55元，较原价-12.86%，未触及上沿、跌破下沿。\n\n百亚股份在T+1已出现日高触及原上沿且日低跌破下沿，T+2/T+3继续低于失效线；日线不判断T+1先后。另尝试补取12月28日东财跌停池，供应商返回日期20261231，未通过同日校验，保留原缺项。\n\n原计划若12月29日买入，最早12月30日可退出；这只是合法日期，不是可成交证据。严格条件仍需要回踩、量能和板块同步；日高低无法判断同柱先后，不计胜率或净收益。\n",
+      "summary": "12月28日冻结观察｜12月31日T+3补证",
+      "sources": [
+        "docs/research/market-review-20261228-t3-20261231-v1-evidence.json",
+        "docs/research/market-review-20261228-evidence.json",
+        "docs/research/market-review-20261228-scenario-validation-20261229-v1.md",
+        "backend/data/baostock/2026-12-29.json",
+        "docs/research/market-review-20261229-sina-full-compact.json.gz",
+        "backend/data/baostock/2026-12-30.json",
+        "docs/research/market-review-20261230-sina-full-compact.json.gz",
+        "backend/data/baostock/2026-12-31.json",
+        "docs/research/market-review-20261231-sina-full-compact.json.gz",
+        "https://push2ex.eastmoney.com/getTopicDTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fund%3Aasc&date=20261228"
+      ],
+      "source_urls": [
+        "https://push2ex.eastmoney.com/getTopicDTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fund%3Aasc&date=20261228"
+      ],
+      "report_type": "historical_validation",
+      "status": "completed",
+      "published_at": "2027-01-01T16:51:06+08:00",
+      "recorded_at": "2027-01-01T16:51:06+08:00",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "run_id": "market-review-20261228-t3-20261231-v1",
+      "recommendation_ids": [],
+      "formal_candidate_count": 0,
+      "verified_fill_count": 0,
+      "actual_trade_win_rate_pct": null,
+      "actual_net_return_pct": null,
+      "buy_order_allowed": false
+    }
+  ],
+  "task_runs": [
+    {
+      "id": "market-review-20261231-holiday-evidence-20270101-v1-receipt",
+      "run_id": "market-review-20261231-holiday-evidence-20270101-v1",
+      "task_id": "market_review",
+      "date": "2026-12-31",
+      "trigger": "manual_backfill",
+      "started_at": "2027-01-01T16:51:00+08:00",
+      "completed_at": "2027-01-01T16:51:06+08:00",
+      "recorded_at": "2027-01-01T16:51:06+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "12月31日复盘补证｜跌停池、主备源与公告",
+      "report_ids": [
+        "market-review-20261231-holiday-evidence-20270101-v1"
+      ],
+      "recommendation_ids": [],
+      "sources": [
+        "docs/research/market-review-20261231-holiday-evidence-20270101-v1-evidence.json",
+        "docs/research/market-review-20261231-close-v1.md",
+        "docs/research/market-review-20261231-evidence.json",
+        "backend/data/baostock/2026-12-31.json",
+        "backend/data/baostock/2026-12-30.json",
+        "docs/research/market-review-20261231-sina-full-compact.json.gz",
+        "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20261224_10842072.shtml",
+        "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741351.PDF#page=1",
+        "https://static.cninfo.com.cn/finalpage/2026-12-30/1225756052.PDF",
+        "https://epaper.cs.com.cn/zgzqb/images/2026/12/30/B093/zqB09330.pdf#page=1",
+        "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12792110&stockid=000888",
+        "https://www.szse.cn/aboutus/trends/news/t20261231_624605.html",
+        "https://push2ex.eastmoney.com/getTopicDTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261231",
+        "https://push2ex.eastmoney.com/getTopicDTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fund%3Aasc&date=20261231"
+      ]
+    },
+    {
+      "id": "market-review-20261228-t3-20261231-v1-receipt",
+      "run_id": "market-review-20261228-t3-20261231-v1",
+      "task_id": "market_review",
+      "date": "2026-12-28",
+      "trigger": "manual_backfill",
+      "started_at": "2027-01-01T16:51:00+08:00",
+      "completed_at": "2027-01-01T16:51:06+08:00",
+      "recorded_at": "2027-01-01T16:51:06+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "12月28日冻结观察｜12月31日T+3补证",
+      "report_ids": [
+        "market-review-20261228-t3-20261231-v1"
+      ],
+      "recommendation_ids": [],
+      "sources": [
+        "docs/research/market-review-20261228-t3-20261231-v1-evidence.json",
+        "docs/research/market-review-20261228-evidence.json",
+        "docs/research/market-review-20261228-scenario-validation-20261229-v1.md",
+        "backend/data/baostock/2026-12-29.json",
+        "docs/research/market-review-20261229-sina-full-compact.json.gz",
+        "backend/data/baostock/2026-12-30.json",
+        "docs/research/market-review-20261230-sina-full-compact.json.gz",
+        "backend/data/baostock/2026-12-31.json",
+        "docs/research/market-review-20261231-sina-full-compact.json.gz",
+        "https://push2ex.eastmoney.com/getTopicDTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fund%3Aasc&date=20261228"
+      ]
+    }
+  ]
+}
