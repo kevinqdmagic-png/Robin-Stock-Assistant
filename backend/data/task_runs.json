@@ -26079,6 +26079,25 @@
         "docs/research/market-review-20261231-sina-full-compact.json.gz",
         "https://push2ex.eastmoney.com/getTopicDTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fund%3Aasc&date=20261228"
       ]
+    },
+    {
+      "id": "early_pair-20270101-gh-53115990739",
+      "run_id": "github-actions-53115990739",
+      "task_id": "early_pair",
+      "date": "2027-01-01",
+      "trigger": "scheduled",
+      "started_at": "2027-01-01T16:56:31.967264+08:00",
+      "recorded_at": "2027-01-01T16:56:32.251882+08:00",
+      "status": "waiting",
+      "summary": "GitHub调度检查：非已核验的交易时段，未运行选股；实际检查北京时间 16:56:31。",
+      "report_ids": [],
+      "recommendation_ids": [],
+      "sources": [
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/53115990739"
+      ],
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "reason_code": "not_a_verified_trading_session"
     }
   ]
 }
