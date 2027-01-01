@@ -39,7 +39,10 @@ class LearningTests(unittest.TestCase):
         self.assertEqual(nth_session_after(day, 1), date(2026, 9, 28))
         self.assertEqual(nth_session_after(day, 2), date(2026, 9, 29))
         self.assertEqual(nth_session_after(day, 5), date(2026, 10, 9))
-        self.assertIsNone(nth_session_after(date(2026, 12, 30), 5))
+        self.assertEqual(nth_session_after(date(2026, 12, 30), 5), date(2027, 1, 7))
+        self.assertEqual(nth_session_after(date(2026, 12, 25), 5), date(2027, 1, 4))
+        self.assertEqual(nth_session_after(date(2026, 12, 25), 10), date(2027, 1, 11))
+        self.assertIsNone(nth_session_after(date(2027, 12, 30), 5))
 
     def test_observation_proxy_never_claims_trades(self):
         bars = fixture()

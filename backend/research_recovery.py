@@ -30,7 +30,7 @@ def recovery_backlog(since="2026-11-02", offset=0, limit=50, *, documents=None, 
     now = (now or datetime.now(CN)).astimezone(CN)
     start = date.fromisoformat(since)
     latest = latest_completed_session(now)
-    if latest is None or start.year != 2026:
+    if latest is None or is_session(start) is None:
         raise ValueError("recovery_calendar_unverified")
     if offset < 0 or not 1 <= limit <= 200:
         raise ValueError("invalid_pagination")

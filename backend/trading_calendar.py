@@ -10,6 +10,23 @@ CLOSURES_2026 = (
     ("2026-06-19", "2026-06-21"), ("2026-09-25", "2026-09-27"),
     ("2026-10-01", "2026-10-07"),
 )
+# SSE 上证函〔2026〕4229号; SZSE published its matching notice on 2026-12-23.
+CALENDAR_SOURCE_2027 = "https://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_10841920.shtml"
+CLOSURES_2027 = (
+    ("2027-01-01", "2027-01-03"), ("2027-02-05", "2027-02-14"),
+    ("2027-04-03", "2027-04-05"), ("2027-05-01", "2027-05-05"),
+    ("2027-06-09", "2027-06-09"), ("2027-09-15", "2027-09-15"),
+    ("2027-10-01", "2027-10-07"),
+)
+CLOSURES_BY_YEAR = {2026: CLOSURES_2026, 2027: CLOSURES_2027}
+
+
+def is_session(day):
+    closures = CLOSURES_BY_YEAR.get(day.year)
+    if closures is None:
+        return None
+    key = day.isoformat()
+    return day.weekday() < 5 and not any(start <= key <= end for start, end in closures)
 
 
 def session_state(now=None):
@@ -17,9 +34,9 @@ def session_state(now=None):
     day = now.date().isoformat()
     if now.weekday() >= 5:
         return {"date": day, "code": "closed", "label": "周末休市", "is_live": False}
-    if now.year != 2026:
+    if is_session(now.date()) is None:
         return {"date": day, "code": "unknown", "label": "交易日待核验", "is_live": False}
-    if any(start <= day <= end for start, end in CLOSURES_2026):
+    if not is_session(now.date()):
         return {"date": day, "code": "closed", "label": "节假日休市", "is_live": False}
     minutes = now.hour * 60 + now.minute
     if 570 <= minutes < 690 or 780 <= minutes < 900:

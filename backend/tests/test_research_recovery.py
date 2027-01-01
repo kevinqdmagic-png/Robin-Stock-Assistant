@@ -24,6 +24,12 @@ def documents(completed_day=None):
 
 
 class ResearchRecoveryTests(unittest.TestCase):
+    def test_new_year_holiday_preserves_prior_year_obligations(self):
+        now = datetime(2027, 1, 2, 3, tzinfo=CN)
+        result = recovery_backlog("2026-12-31", documents=documents(), now=now)
+        self.assertEqual(result["latest_completed_session"], "2026-12-31")
+        self.assertEqual([r["date"] for r in result["items"]], ["2026-12-31"])
+
     def test_older_missing_work_survives_newer_completion_and_weekend(self):
         data = documents("2026-11-06")
         result = recovery_backlog("2026-11-05", documents=data,

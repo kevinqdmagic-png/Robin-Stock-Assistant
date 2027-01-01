@@ -10,7 +10,7 @@ from statistics import mean, median
 from zoneinfo import ZoneInfo
 
 from analytics import clean_bars
-from trading_calendar import CLOSURES_2026
+from trading_calendar import is_session
 
 CN = ZoneInfo("Asia/Shanghai")
 HORIZONS = (1, 2, 5, 10)
@@ -18,13 +18,6 @@ VERSION = "forward_learning_v1"
 MIN_TRAIN = 24
 MIN_TEST = 12
 MIN_DATES = 20
-
-
-def is_session(day):
-    key = day.isoformat()
-    if day.year != 2026:
-        return None
-    return day.weekday() < 5 and not any(a <= key <= b for a, b in CLOSURES_2026)
 
 
 def nth_session_after(day, n):
@@ -260,7 +253,10 @@ def latest_completed_session(now):
     """Return the latest verified-close session without backdating execution time."""
     now = now.astimezone(CN)
     candidate = now.date()
-    if is_session(candidate) is True and now.time() >= time(15, 15):
+    state = is_session(candidate)
+    if state is None:
+        return None
+    if state and now.time() >= time(15, 15):
         return candidate
     candidate -= timedelta(days=1)
     for _ in range(370):
@@ -276,7 +272,7 @@ def latest_completed_session(now):
 def build_snapshot(recommendations, fetch_daily, *, now, low_position_observations=(),
                    as_of=None):
     now = now.astimezone(CN)
-    if now.year != 2026:
+    if is_session(now.date()) is None:
         return {"status": "calendar_unverified", "date": now.date().isoformat()}
     if as_of is None:
         if is_session(now.date()) is not True:

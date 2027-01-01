@@ -109,7 +109,7 @@ class DeliveryHealthTests(unittest.TestCase):
 
     def test_invalid_market_calendar_does_not_invent_date(self):
         result = build_delivery_health(self.tasks, self.runs, self.reports,
-                                       now=datetime(2027, 2, 2, 10, tzinfo=CN))
+                                       now=datetime(2028, 2, 2, 10, tzinfo=CN))
         self.assertFalse(result["ok"])
         self.assertEqual(result["status"], "calendar_unverified")
 

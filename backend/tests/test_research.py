@@ -113,7 +113,9 @@ class CalendarTests(unittest.TestCase):
         self.assertFalse(session_state(datetime(2026, 10, 10, 10, tzinfo=CN_TZ))["is_live"])
 
     def test_unverified_calendar_fails_closed(self):
-        self.assertEqual(session_state(datetime(2027, 1, 4, 10, tzinfo=CN_TZ))["code"], "unknown")
+        self.assertEqual(session_state(datetime(2027, 1, 1, 10, tzinfo=CN_TZ))["code"], "closed")
+        self.assertEqual(session_state(datetime(2027, 1, 4, 10, tzinfo=CN_TZ))["code"], "trading")
+        self.assertEqual(session_state(datetime(2028, 1, 4, 10, tzinfo=CN_TZ))["code"], "unknown")
 
     def test_incomplete_daily_candle_excluded(self):
         rows = [{"date": "2026-09-29"}, {"date": "2026-09-30"}]
