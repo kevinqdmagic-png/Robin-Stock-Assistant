@@ -26320,6 +26320,24 @@
       "analysis_completed": false,
       "eligible_for_integrated_research": false,
       "reason_code": "not_a_verified_trading_session"
+    },
+    {
+      "id": "learning-review-20261225-four-session-path-v1-receipt",
+      "run_id": "learning-review-20261225-four-session-path-v1",
+      "task_id": "learning_review",
+      "date": "2026-12-25",
+      "trigger": "manual_backfill",
+      "started_at": "2027-01-02T03:05:45+08:00",
+      "completed_at": "2027-01-02T03:05:45+08:00",
+      "recorded_at": "2027-01-02T03:05:45+08:00",
+      "status": "partial",
+      "analysis_completed": false,
+      "eligible_for_integrated_research": false,
+      "summary": "12月25日原冻结八条，补至12月31日四交易日路径；仅价格观察。",
+      "report_ids": [
+        "learning-review-20261225-four-session-path-v1"
+      ],
+      "recommendation_ids": []
     }
   ]
 }
