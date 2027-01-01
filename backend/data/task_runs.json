@@ -26015,6 +26015,70 @@
         "learning-review-20261229-t2-path-recovery-v1"
       ],
       "recommendation_ids": []
+    },
+    {
+      "id": "market-review-20261231-holiday-evidence-20270101-v1-receipt",
+      "run_id": "market-review-20261231-holiday-evidence-20270101-v1",
+      "task_id": "market_review",
+      "date": "2026-12-31",
+      "trigger": "manual_backfill",
+      "started_at": "2027-01-01T16:51:00+08:00",
+      "completed_at": "2027-01-01T16:51:06+08:00",
+      "recorded_at": "2027-01-01T16:51:06+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "12月31日复盘补证｜跌停池、主备源与公告",
+      "report_ids": [
+        "market-review-20261231-holiday-evidence-20270101-v1"
+      ],
+      "recommendation_ids": [],
+      "sources": [
+        "docs/research/market-review-20261231-holiday-evidence-20270101-v1-evidence.json",
+        "docs/research/market-review-20261231-close-v1.md",
+        "docs/research/market-review-20261231-evidence.json",
+        "backend/data/baostock/2026-12-31.json",
+        "backend/data/baostock/2026-12-30.json",
+        "docs/research/market-review-20261231-sina-full-compact.json.gz",
+        "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20261224_10842072.shtml",
+        "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741351.PDF#page=1",
+        "https://static.cninfo.com.cn/finalpage/2026-12-30/1225756052.PDF",
+        "https://epaper.cs.com.cn/zgzqb/images/2026/12/30/B093/zqB09330.pdf#page=1",
+        "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12792110&stockid=000888",
+        "https://www.szse.cn/aboutus/trends/news/t20261231_624605.html",
+        "https://push2ex.eastmoney.com/getTopicDTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt%3Aasc&date=20261231",
+        "https://push2ex.eastmoney.com/getTopicDTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fund%3Aasc&date=20261231"
+      ]
+    },
+    {
+      "id": "market-review-20261228-t3-20261231-v1-receipt",
+      "run_id": "market-review-20261228-t3-20261231-v1",
+      "task_id": "market_review",
+      "date": "2026-12-28",
+      "trigger": "manual_backfill",
+      "started_at": "2027-01-01T16:51:00+08:00",
+      "completed_at": "2027-01-01T16:51:06+08:00",
+      "recorded_at": "2027-01-01T16:51:06+08:00",
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "summary": "12月28日冻结观察｜12月31日T+3补证",
+      "report_ids": [
+        "market-review-20261228-t3-20261231-v1"
+      ],
+      "recommendation_ids": [],
+      "sources": [
+        "docs/research/market-review-20261228-t3-20261231-v1-evidence.json",
+        "docs/research/market-review-20261228-evidence.json",
+        "docs/research/market-review-20261228-scenario-validation-20261229-v1.md",
+        "backend/data/baostock/2026-12-29.json",
+        "docs/research/market-review-20261229-sina-full-compact.json.gz",
+        "backend/data/baostock/2026-12-30.json",
+        "docs/research/market-review-20261230-sina-full-compact.json.gz",
+        "backend/data/baostock/2026-12-31.json",
+        "docs/research/market-review-20261231-sina-full-compact.json.gz",
+        "https://push2ex.eastmoney.com/getTopicDTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fund%3Aasc&date=20261228"
+      ]
     }
   ]
 }
