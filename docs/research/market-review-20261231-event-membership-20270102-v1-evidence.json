@@ -1,0 +1,1943 @@
+{
+  "date": "2026-12-31",
+  "market_coverage": {
+    "bao": {
+      "checked": 5230,
+      "verified": 5219,
+      "errors": 11,
+      "coverage_ratio": 0.997897
+    },
+    "sina": {
+      "checked": 5229,
+      "verified": 5218,
+      "errors": 11,
+      "coverage_ratio": 0.997896
+    }
+  },
+  "membership": {
+    "封板": {
+      "match": 76,
+      "proxy_only": [
+        "688607"
+      ],
+      "event_only": []
+    },
+    "触板未封": {
+      "match": 17,
+      "proxy_only": [
+        "000888",
+        "000923",
+        "600654",
+        "600711",
+        "603025"
+      ],
+      "event_only": [
+        "688607"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "code": "600131",
+      "name": "国网信通",
+      "price_date": "2026-12-31",
+      "upper": 15.22,
+      "ohlcv": {
+        "open": 13.9,
+        "high": 15.22,
+        "low": 13.89,
+        "close": 15.22,
+        "volume": 43665195.0
+      },
+      "preclose": 13.84,
+      "change_pct": 9.97109826589595,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "600135",
+      "name": "乐凯胶片",
+      "price_date": "2026-12-31",
+      "upper": 7.52,
+      "ohlcv": {
+        "open": 6.47,
+        "high": 7.52,
+        "low": 6.31,
+        "close": 7.52,
+        "volume": 53618911.0
+      },
+      "preclose": 6.84,
+      "change_pct": 9.941520467836252,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "600241",
+      "name": "时代万恒",
+      "price_date": "2026-12-31",
+      "upper": 8.39,
+      "ohlcv": {
+        "open": 7.98,
+        "high": 8.39,
+        "low": 7.92,
+        "close": 8.15,
+        "volume": 95481360.0
+      },
+      "preclose": 7.63,
+      "change_pct": 6.815203145478388,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true
+    },
+    {
+      "code": "600362",
+      "name": "江西铜业",
+      "price_date": "2026-12-31",
+      "upper": 31.41,
+      "ohlcv": {
+        "open": 28.41,
+        "high": 31.41,
+        "low": 28.35,
+        "close": 31.28,
+        "volume": 85588037.0
+      },
+      "preclose": 28.55,
+      "change_pct": 9.56217162872155,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true
+    },
+    {
+      "code": "600571",
+      "name": "信雅达",
+      "price_date": "2026-12-31",
+      "upper": 12.79,
+      "ohlcv": {
+        "open": 11.99,
+        "high": 12.79,
+        "low": 11.99,
+        "close": 12.79,
+        "volume": 26048391.0
+      },
+      "preclose": 11.63,
+      "change_pct": 9.974204643164208,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "600588",
+      "name": "用友网络",
+      "price_date": "2026-12-31",
+      "upper": 10.76,
+      "ohlcv": {
+        "open": 9.8,
+        "high": 10.76,
+        "low": 9.74,
+        "close": 10.76,
+        "volume": 124391459.0
+      },
+      "preclose": 9.78,
+      "change_pct": 10.020449897750506,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "600654",
+      "name": "中安科",
+      "price_date": "2026-12-31",
+      "upper": 3.55,
+      "ohlcv": {
+        "open": 3.23,
+        "high": 3.55,
+        "low": 3.09,
+        "close": 3.33,
+        "volume": 406065574.0
+      },
+      "preclose": 3.23,
+      "change_pct": 3.095975232198156,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": false
+    },
+    {
+      "code": "600665",
+      "name": "天地源",
+      "price_date": "2026-12-31",
+      "upper": 3.38,
+      "ohlcv": {
+        "open": 3.29,
+        "high": 3.38,
+        "low": 3.15,
+        "close": 3.3,
+        "volume": 93547060.0
+      },
+      "preclose": 3.07,
+      "change_pct": 7.491856677524433,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true
+    },
+    {
+      "code": "600711",
+      "name": "盛屯矿业",
+      "price_date": "2026-12-31",
+      "upper": 8.32,
+      "ohlcv": {
+        "open": 7.52,
+        "high": 8.32,
+        "low": 7.45,
+        "close": 8.22,
+        "volume": 174319895.0
+      },
+      "preclose": 7.56,
+      "change_pct": 8.730158730158744,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": false
+    },
+    {
+      "code": "600850",
+      "name": "电科数字",
+      "price_date": "2026-12-31",
+      "upper": 18.65,
+      "ohlcv": {
+        "open": 18.63,
+        "high": 18.65,
+        "low": 18.21,
+        "close": 18.65,
+        "volume": 34050299.0
+      },
+      "preclose": 16.95,
+      "change_pct": 10.029498525073732,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "600857",
+      "name": "宁波中百",
+      "price_date": "2026-12-31",
+      "upper": 12.24,
+      "ohlcv": {
+        "open": 11.17,
+        "high": 12.24,
+        "low": 11.17,
+        "close": 12.24,
+        "volume": 9143700.0
+      },
+      "preclose": 11.13,
+      "change_pct": 9.97304582210241,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "600983",
+      "name": "惠而浦",
+      "price_date": "2026-12-31",
+      "upper": 10.82,
+      "ohlcv": {
+        "open": 9.8,
+        "high": 10.82,
+        "low": 9.8,
+        "close": 10.68,
+        "volume": 15054411.0
+      },
+      "preclose": 9.84,
+      "change_pct": 8.536585365853666,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true
+    },
+    {
+      "code": "601068",
+      "name": "中铝国际",
+      "price_date": "2026-12-31",
+      "upper": 4.32,
+      "ohlcv": {
+        "open": 4.32,
+        "high": 4.32,
+        "low": 4.32,
+        "close": 4.32,
+        "volume": 10266249.0
+      },
+      "preclose": 3.93,
+      "change_pct": 9.92366412213741,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "601168",
+      "name": "西部矿业",
+      "price_date": "2026-12-31",
+      "upper": 28.18,
+      "ohlcv": {
+        "open": 25.53,
+        "high": 28.18,
+        "low": 25.53,
+        "close": 28.18,
+        "volume": 83732802.0
+      },
+      "preclose": 25.62,
+      "change_pct": 9.992193598750966,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "601360",
+      "name": "三六零",
+      "price_date": "2026-12-31",
+      "upper": 11.04,
+      "ohlcv": {
+        "open": 10.23,
+        "high": 11.04,
+        "low": 10.1,
+        "close": 11.04,
+        "volume": 382465139.0
+      },
+      "preclose": 10.04,
+      "change_pct": 9.960159362549792,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "603025",
+      "name": "大豪科技",
+      "price_date": "2026-12-31",
+      "upper": 15.86,
+      "ohlcv": {
+        "open": 14.63,
+        "high": 15.86,
+        "low": 14.52,
+        "close": 15.62,
+        "volume": 27907038.0
+      },
+      "preclose": 14.42,
+      "change_pct": 8.32177531206657,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": false
+    },
+    {
+      "code": "603039",
+      "name": "泛微网络",
+      "price_date": "2026-12-31",
+      "upper": 35.97,
+      "ohlcv": {
+        "open": 32.83,
+        "high": 35.97,
+        "low": 32.71,
+        "close": 35.97,
+        "volume": 20439042.0
+      },
+      "preclose": 32.7,
+      "change_pct": 9.999999999999986,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "603040",
+      "name": "新坐标",
+      "price_date": "2026-12-31",
+      "upper": 49.54,
+      "ohlcv": {
+        "open": 45.09,
+        "high": 49.54,
+        "low": 44.1,
+        "close": 49.54,
+        "volume": 11430795.0
+      },
+      "preclose": 45.04,
+      "change_pct": 9.991119005328608,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "603052",
+      "name": "可川科技",
+      "price_date": "2026-12-31",
+      "upper": 31.46,
+      "ohlcv": {
+        "open": 28.59,
+        "high": 31.46,
+        "low": 28.38,
+        "close": 31.46,
+        "volume": 4683079.0
+      },
+      "preclose": 28.6,
+      "change_pct": 9.999999999999986,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "603063",
+      "name": "禾望电气",
+      "price_date": "2026-12-31",
+      "upper": 17.89,
+      "ohlcv": {
+        "open": 16.38,
+        "high": 17.89,
+        "low": 16.3,
+        "close": 17.89,
+        "volume": 19655980.0
+      },
+      "preclose": 16.26,
+      "change_pct": 10.024600246002446,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "603135",
+      "name": "中重科技",
+      "price_date": "2026-12-31",
+      "upper": 10.23,
+      "ohlcv": {
+        "open": 9.21,
+        "high": 10.23,
+        "low": 9.21,
+        "close": 10.0,
+        "volume": 35987804.0
+      },
+      "preclose": 9.3,
+      "change_pct": 7.526881720430101,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true
+    },
+    {
+      "code": "603138",
+      "name": "海量数据",
+      "price_date": "2026-12-31",
+      "upper": 17.41,
+      "ohlcv": {
+        "open": 17.41,
+        "high": 17.41,
+        "low": 17.41,
+        "close": 17.41,
+        "volume": 13266102.0
+      },
+      "preclose": 15.83,
+      "change_pct": 9.981048641819324,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "603232",
+      "name": "格尔软件",
+      "price_date": "2026-12-31",
+      "upper": 28.18,
+      "ohlcv": {
+        "open": 26.24,
+        "high": 28.18,
+        "low": 25.8,
+        "close": 28.18,
+        "volume": 67061008.0
+      },
+      "preclose": 25.62,
+      "change_pct": 9.992193598750966,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "603373",
+      "name": "安邦护卫",
+      "price_date": "2026-12-31",
+      "upper": 37.53,
+      "ohlcv": {
+        "open": 33.95,
+        "high": 37.53,
+        "low": 33.95,
+        "close": 37.53,
+        "volume": 3020400.0
+      },
+      "preclose": 34.12,
+      "change_pct": 9.99413833528724,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "603458",
+      "name": "勘设股份",
+      "price_date": "2026-12-31",
+      "upper": 7.74,
+      "ohlcv": {
+        "open": 7.04,
+        "high": 7.74,
+        "low": 7.04,
+        "close": 7.74,
+        "volume": 19359365.0
+      },
+      "preclose": 7.04,
+      "change_pct": 9.943181818181813,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "603496",
+      "name": "恒为科技",
+      "price_date": "2026-12-31",
+      "upper": 23.49,
+      "ohlcv": {
+        "open": 21.6,
+        "high": 23.49,
+        "low": 21.31,
+        "close": 23.49,
+        "volume": 33351893.0
+      },
+      "preclose": 21.35,
+      "change_pct": 10.023419203747054,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "603626",
+      "name": "科森科技",
+      "price_date": "2026-12-31",
+      "upper": 32.89,
+      "ohlcv": {
+        "open": 29.58,
+        "high": 32.89,
+        "low": 29.26,
+        "close": 32.89,
+        "volume": 37099457.0
+      },
+      "preclose": 29.9,
+      "change_pct": 10.000000000000009,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "603803",
+      "name": "瑞斯康达",
+      "price_date": "2026-12-31",
+      "upper": 8.53,
+      "ohlcv": {
+        "open": 7.8,
+        "high": 8.53,
+        "low": 7.8,
+        "close": 8.53,
+        "volume": 44737442.0
+      },
+      "preclose": 7.75,
+      "change_pct": 10.064516129032253,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "603859",
+      "name": "能科科技",
+      "price_date": "2026-12-31",
+      "upper": 34.17,
+      "ohlcv": {
+        "open": 30.98,
+        "high": 34.17,
+        "low": 30.98,
+        "close": 34.17,
+        "volume": 10342586.0
+      },
+      "preclose": 31.06,
+      "change_pct": 10.01287830006441,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "603912",
+      "name": "佳力图",
+      "price_date": "2026-12-31",
+      "upper": 6.2,
+      "ohlcv": {
+        "open": 5.69,
+        "high": 6.2,
+        "low": 5.63,
+        "close": 6.2,
+        "volume": 16577934.0
+      },
+      "preclose": 5.64,
+      "change_pct": 9.929078014184412,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "603956",
+      "name": "威派格",
+      "price_date": "2026-12-31",
+      "upper": 7.32,
+      "ohlcv": {
+        "open": 6.67,
+        "high": 7.32,
+        "low": 6.65,
+        "close": 7.32,
+        "volume": 31763600.0
+      },
+      "preclose": 6.65,
+      "change_pct": 10.075187969924816,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "603979",
+      "name": "金诚信",
+      "price_date": "2026-12-31",
+      "upper": 49.91,
+      "ohlcv": {
+        "open": 45.18,
+        "high": 49.91,
+        "low": 44.9,
+        "close": 49.91,
+        "volume": 8166567.0
+      },
+      "preclose": 45.37,
+      "change_pct": 10.006612298875917,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "603993",
+      "name": "洛阳钼业",
+      "price_date": "2026-12-31",
+      "upper": 13.38,
+      "ohlcv": {
+        "open": 12.06,
+        "high": 13.38,
+        "low": 11.96,
+        "close": 13.38,
+        "volume": 405461082.0
+      },
+      "preclose": 12.16,
+      "change_pct": 10.032894736842103,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "605133",
+      "name": "嵘泰股份",
+      "price_date": "2026-12-31",
+      "upper": 25.01,
+      "ohlcv": {
+        "open": 22.98,
+        "high": 25.01,
+        "low": 22.95,
+        "close": 25.01,
+        "volume": 11827467.0
+      },
+      "preclose": 22.74,
+      "change_pct": 9.982409850483753,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "605255",
+      "name": "天普股份",
+      "price_date": "2026-12-31",
+      "upper": 32.79,
+      "ohlcv": {
+        "open": 29.31,
+        "high": 32.79,
+        "low": 29.2,
+        "close": 32.79,
+        "volume": 7084190.0
+      },
+      "preclose": 29.81,
+      "change_pct": 9.996645420999673,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "605318",
+      "name": "法狮龙",
+      "price_date": "2026-12-31",
+      "upper": 103.62,
+      "ohlcv": {
+        "open": 95.06,
+        "high": 103.62,
+        "low": 95.06,
+        "close": 103.2,
+        "volume": 6083220.0
+      },
+      "preclose": 94.2,
+      "change_pct": 9.554140127388532,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true
+    },
+    {
+      "code": "605398",
+      "name": "新炬网络",
+      "price_date": "2026-12-31",
+      "upper": 22.99,
+      "ohlcv": {
+        "open": 20.78,
+        "high": 22.99,
+        "low": 20.78,
+        "close": 22.99,
+        "volume": 7993540.0
+      },
+      "preclose": 20.9,
+      "change_pct": 10.000000000000009,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "605566",
+      "name": "福莱蒽特",
+      "price_date": "2026-12-31",
+      "upper": 28.12,
+      "ohlcv": {
+        "open": 25.81,
+        "high": 28.12,
+        "low": 25.05,
+        "close": 28.12,
+        "volume": 9595100.0
+      },
+      "preclose": 25.56,
+      "change_pct": 10.015649452269182,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "688023",
+      "name": "安恒信息",
+      "price_date": "2026-12-31",
+      "upper": 73.19,
+      "ohlcv": {
+        "open": 63.66,
+        "high": 73.19,
+        "low": 62.05,
+        "close": 72.6,
+        "volume": 18301370.0
+      },
+      "preclose": 60.99,
+      "change_pct": 19.03590752582389,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true
+    },
+    {
+      "code": "688030",
+      "name": "山石网科",
+      "price_date": "2026-12-31",
+      "upper": 28.34,
+      "ohlcv": {
+        "open": 23.99,
+        "high": 28.34,
+        "low": 23.2,
+        "close": 28.34,
+        "volume": 29892046.0
+      },
+      "preclose": 23.62,
+      "change_pct": 19.983065198983894,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "688031",
+      "name": "星环科技",
+      "price_date": "2026-12-31",
+      "upper": 66.72,
+      "ohlcv": {
+        "open": 57.84,
+        "high": 66.72,
+        "low": 57.2,
+        "close": 66.72,
+        "volume": 15847240.0
+      },
+      "preclose": 55.6,
+      "change_pct": 19.999999999999996,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "688080",
+      "name": "映翰通",
+      "price_date": "2026-12-31",
+      "upper": 33.73,
+      "ohlcv": {
+        "open": 27.96,
+        "high": 33.73,
+        "low": 27.96,
+        "close": 33.73,
+        "volume": 3583848.0
+      },
+      "preclose": 28.11,
+      "change_pct": 19.992885094272484,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "688132",
+      "name": "邦彦技术",
+      "price_date": "2026-12-31",
+      "upper": 12.96,
+      "ohlcv": {
+        "open": 11.09,
+        "high": 12.96,
+        "low": 11.09,
+        "close": 12.96,
+        "volume": 2896172.0
+      },
+      "preclose": 10.8,
+      "change_pct": 19.999999999999996,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "688158",
+      "name": "优刻得",
+      "price_date": "2026-12-31",
+      "upper": 29.59,
+      "ohlcv": {
+        "open": 24.71,
+        "high": 29.59,
+        "low": 24.71,
+        "close": 29.59,
+        "volume": 45584080.0
+      },
+      "preclose": 24.66,
+      "change_pct": 19.991889699918897,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "688229",
+      "name": "博睿数据",
+      "price_date": "2026-12-31",
+      "upper": 79.88,
+      "ohlcv": {
+        "open": 70.0,
+        "high": 79.88,
+        "low": 68.58,
+        "close": 79.88,
+        "volume": 7291926.0
+      },
+      "preclose": 66.57,
+      "change_pct": 19.993991287366697,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "688262",
+      "name": "国芯科技",
+      "price_date": "2026-12-31",
+      "upper": 37.88,
+      "ohlcv": {
+        "open": 32.46,
+        "high": 37.88,
+        "low": 32.46,
+        "close": 37.88,
+        "volume": 36758345.0
+      },
+      "preclose": 31.57,
+      "change_pct": 19.987329743427317,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "688435",
+      "name": "英方软件",
+      "price_date": "2026-12-31",
+      "upper": 45.6,
+      "ohlcv": {
+        "open": 45.6,
+        "high": 45.6,
+        "low": 45.5,
+        "close": 45.6,
+        "volume": 7334161.0
+      },
+      "preclose": 38.0,
+      "change_pct": 19.999999999999996,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "688561",
+      "name": "奇安信",
+      "price_date": "2026-12-31",
+      "upper": 47.45,
+      "ohlcv": {
+        "open": 39.98,
+        "high": 47.45,
+        "low": 39.19,
+        "close": 47.45,
+        "volume": 69137782.0
+      },
+      "preclose": 39.54,
+      "change_pct": 20.005058168942845,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "688607",
+      "name": "康众科技",
+      "price_date": "2026-12-31",
+      "upper": 42.23,
+      "ohlcv": {
+        "open": 35.35,
+        "high": 42.23,
+        "low": 35.09,
+        "close": 42.23,
+        "volume": 5627187.0
+      },
+      "preclose": 35.19,
+      "change_pct": 20.005683432793408,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true
+    },
+    {
+      "code": "688651",
+      "name": "盛邦安全",
+      "price_date": "2026-12-31",
+      "upper": 43.08,
+      "ohlcv": {
+        "open": 37.45,
+        "high": 43.08,
+        "low": 37.09,
+        "close": 43.08,
+        "volume": 17448272.0
+      },
+      "preclose": 35.9,
+      "change_pct": 19.999999999999996,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "000017",
+      "name": "深中华A",
+      "price_date": "2026-12-31",
+      "upper": 5.37,
+      "ohlcv": {
+        "open": 5.14,
+        "high": 5.37,
+        "low": 4.92,
+        "close": 5.37,
+        "volume": 28800700.0
+      },
+      "preclose": 4.88,
+      "change_pct": 10.040983606557386,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "000020",
+      "name": "深华发Ａ",
+      "price_date": "2026-12-31",
+      "upper": 10.62,
+      "ohlcv": {
+        "open": 10.6,
+        "high": 10.62,
+        "low": 9.8,
+        "close": 10.54,
+        "volume": 30345965.0
+      },
+      "preclose": 9.65,
+      "change_pct": 9.222797927461123,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true
+    },
+    {
+      "code": "000158",
+      "name": "常山北明",
+      "price_date": "2026-12-31",
+      "upper": 16.1,
+      "ohlcv": {
+        "open": 14.75,
+        "high": 16.1,
+        "low": 14.75,
+        "close": 16.1,
+        "volume": 208067142.0
+      },
+      "preclose": 14.64,
+      "change_pct": 9.97267759562841,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "000408",
+      "name": "藏格矿业",
+      "price_date": "2026-12-31",
+      "upper": 70.2,
+      "ohlcv": {
+        "open": 64.09,
+        "high": 70.2,
+        "low": 63.71,
+        "close": 70.2,
+        "volume": 24710818.0
+      },
+      "preclose": 63.82,
+      "change_pct": 9.996866186148544,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "000547",
+      "name": "航天发展",
+      "price_date": "2026-12-31",
+      "upper": 10.66,
+      "ohlcv": {
+        "open": 9.85,
+        "high": 10.66,
+        "low": 9.78,
+        "close": 10.66,
+        "volume": 101913823.0
+      },
+      "preclose": 9.69,
+      "change_pct": 10.010319917440658,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "000573",
+      "name": "粤宏远Ａ",
+      "price_date": "2026-12-31",
+      "upper": 7.82,
+      "ohlcv": {
+        "open": 6.66,
+        "high": 7.82,
+        "low": 6.4,
+        "close": 7.82,
+        "volume": 194713501.0
+      },
+      "preclose": 7.11,
+      "change_pct": 9.985935302391002,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "000700",
+      "name": "模塑科技",
+      "price_date": "2026-12-31",
+      "upper": 20.35,
+      "ohlcv": {
+        "open": 18.26,
+        "high": 20.35,
+        "low": 18.1,
+        "close": 20.35,
+        "volume": 104891511.0
+      },
+      "preclose": 18.5,
+      "change_pct": 10.000000000000009,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "000729",
+      "name": "燕京啤酒",
+      "price_date": "2026-12-31",
+      "upper": 13.89,
+      "ohlcv": {
+        "open": 13.57,
+        "high": 13.89,
+        "low": 13.38,
+        "close": 13.64,
+        "volume": 71454605.0
+      },
+      "preclose": 12.63,
+      "change_pct": 7.996832937450504,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true
+    },
+    {
+      "code": "000737",
+      "name": "北方铜业",
+      "price_date": "2026-12-31",
+      "upper": 10.05,
+      "ohlcv": {
+        "open": 9.09,
+        "high": 10.05,
+        "low": 9.03,
+        "close": 10.05,
+        "volume": 108104741.0
+      },
+      "preclose": 9.14,
+      "change_pct": 9.956236323851208,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "000888",
+      "name": "峨眉山Ａ",
+      "price_date": "2026-12-31",
+      "upper": 23.68,
+      "ohlcv": {
+        "open": 22.7,
+        "high": 23.68,
+        "low": 21.53,
+        "close": 23.28,
+        "volume": 140563142.0
+      },
+      "preclose": 21.53,
+      "change_pct": 8.128193218764522,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": false
+    },
+    {
+      "code": "000890",
+      "name": "法尔胜",
+      "price_date": "2026-12-31",
+      "upper": 3.84,
+      "ohlcv": {
+        "open": 3.79,
+        "high": 3.84,
+        "low": 3.79,
+        "close": 3.84,
+        "volume": 17985605.0
+      },
+      "preclose": 3.49,
+      "change_pct": 10.028653295128919,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "000923",
+      "name": "河钢资源",
+      "price_date": "2026-12-31",
+      "upper": 13.88,
+      "ohlcv": {
+        "open": 12.54,
+        "high": 13.88,
+        "low": 12.51,
+        "close": 13.72,
+        "volume": 32556468.0
+      },
+      "preclose": 12.62,
+      "change_pct": 8.71632329635501,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": false
+    },
+    {
+      "code": "000938",
+      "name": "紫光股份",
+      "price_date": "2026-12-31",
+      "upper": 27.9,
+      "ohlcv": {
+        "open": 25.71,
+        "high": 27.9,
+        "low": 25.6,
+        "close": 27.9,
+        "volume": 148902823.0
+      },
+      "preclose": 25.36,
+      "change_pct": 10.015772870662465,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "000948",
+      "name": "南天信息",
+      "price_date": "2026-12-31",
+      "upper": 16.83,
+      "ohlcv": {
+        "open": 15.38,
+        "high": 16.83,
+        "low": 15.2,
+        "close": 16.83,
+        "volume": 19895840.0
+      },
+      "preclose": 15.3,
+      "change_pct": 9.999999999999986,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "001208",
+      "name": "华菱线缆",
+      "price_date": "2026-12-31",
+      "upper": 11.77,
+      "ohlcv": {
+        "open": 11.19,
+        "high": 11.77,
+        "low": 10.92,
+        "close": 11.77,
+        "volume": 23514058.0
+      },
+      "preclose": 10.7,
+      "change_pct": 10.000000000000009,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "001257",
+      "name": "盛龙股份",
+      "price_date": "2026-12-31",
+      "upper": 20.82,
+      "ohlcv": {
+        "open": 19.22,
+        "high": 20.82,
+        "low": 18.7,
+        "close": 20.82,
+        "volume": 41188279.0
+      },
+      "preclose": 18.93,
+      "change_pct": 9.984152139461177,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "001311",
+      "name": "多利科技",
+      "price_date": "2026-12-31",
+      "upper": 17.47,
+      "ohlcv": {
+        "open": 15.77,
+        "high": 17.47,
+        "low": 15.37,
+        "close": 17.47,
+        "volume": 23373813.0
+      },
+      "preclose": 15.88,
+      "change_pct": 10.012594458438272,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "001326",
+      "name": "联域股份",
+      "price_date": "2026-12-31",
+      "upper": 68.11,
+      "ohlcv": {
+        "open": 60.89,
+        "high": 68.11,
+        "low": 57.5,
+        "close": 68.11,
+        "volume": 4646829.0
+      },
+      "preclose": 61.92,
+      "change_pct": 9.996770025839785,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "002048",
+      "name": "宁波华翔",
+      "price_date": "2026-12-31",
+      "upper": 22.86,
+      "ohlcv": {
+        "open": 20.4,
+        "high": 22.86,
+        "low": 20.39,
+        "close": 22.86,
+        "volume": 49703856.0
+      },
+      "preclose": 20.78,
+      "change_pct": 10.00962463907602,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "002116",
+      "name": "中国海诚",
+      "price_date": "2026-12-31",
+      "upper": 7.35,
+      "ohlcv": {
+        "open": 7.34,
+        "high": 7.35,
+        "low": 7.03,
+        "close": 7.16,
+        "volume": 48558764.0
+      },
+      "preclose": 6.68,
+      "change_pct": 7.185628742514982,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true
+    },
+    {
+      "code": "002164",
+      "name": "宁波东力",
+      "price_date": "2026-12-31",
+      "upper": 28.58,
+      "ohlcv": {
+        "open": 25.41,
+        "high": 28.58,
+        "low": 24.87,
+        "close": 28.58,
+        "volume": 63837910.0
+      },
+      "preclose": 25.98,
+      "change_pct": 10.007698229407236,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "002178",
+      "name": "延华智能",
+      "price_date": "2026-12-31",
+      "upper": 4.27,
+      "ohlcv": {
+        "open": 3.89,
+        "high": 4.27,
+        "low": 3.89,
+        "close": 4.27,
+        "volume": 36648680.0
+      },
+      "preclose": 3.88,
+      "change_pct": 10.051546391752563,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "002197",
+      "name": "证通电子",
+      "price_date": "2026-12-31",
+      "upper": 8.64,
+      "ohlcv": {
+        "open": 8.01,
+        "high": 8.64,
+        "low": 8.01,
+        "close": 8.64,
+        "volume": 44978351.0
+      },
+      "preclose": 7.85,
+      "change_pct": 10.063694267515944,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "002212",
+      "name": "天融信",
+      "price_date": "2026-12-31",
+      "upper": 11.47,
+      "ohlcv": {
+        "open": 10.8,
+        "high": 11.47,
+        "low": 10.64,
+        "close": 11.47,
+        "volume": 393616656.0
+      },
+      "preclose": 10.43,
+      "change_pct": 9.971236816874418,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "002253",
+      "name": "川大智胜",
+      "price_date": "2026-12-31",
+      "upper": 7.43,
+      "ohlcv": {
+        "open": 6.7,
+        "high": 7.43,
+        "low": 6.7,
+        "close": 7.43,
+        "volume": 11737956.0
+      },
+      "preclose": 6.75,
+      "change_pct": 10.07407407407408,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "002292",
+      "name": "奥飞娱乐",
+      "price_date": "2026-12-31",
+      "upper": 8.91,
+      "ohlcv": {
+        "open": 8.15,
+        "high": 8.91,
+        "low": 7.96,
+        "close": 8.91,
+        "volume": 150152988.0
+      },
+      "preclose": 8.1,
+      "change_pct": 10.000000000000009,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "002338",
+      "name": "奥普光电",
+      "price_date": "2026-12-31",
+      "upper": 48.85,
+      "ohlcv": {
+        "open": 44.8,
+        "high": 48.85,
+        "low": 44.2,
+        "close": 48.85,
+        "volume": 14525193.0
+      },
+      "preclose": 44.41,
+      "change_pct": 9.997748254897566,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "002343",
+      "name": "慈文传媒",
+      "price_date": "2026-12-31",
+      "upper": 5.42,
+      "ohlcv": {
+        "open": 5.13,
+        "high": 5.42,
+        "low": 5.0,
+        "close": 5.42,
+        "volume": 52202017.0
+      },
+      "preclose": 4.93,
+      "change_pct": 9.93914807302232,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "002380",
+      "name": "科远智慧",
+      "price_date": "2026-12-31",
+      "upper": 28.31,
+      "ohlcv": {
+        "open": 25.64,
+        "high": 28.31,
+        "low": 25.64,
+        "close": 28.31,
+        "volume": 12133031.0
+      },
+      "preclose": 25.74,
+      "change_pct": 9.984459984459981,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "002529",
+      "name": "海源复材",
+      "price_date": "2026-12-31",
+      "upper": 4.6,
+      "ohlcv": {
+        "open": 4.38,
+        "high": 4.6,
+        "low": 4.23,
+        "close": 4.32,
+        "volume": 17584457.0
+      },
+      "preclose": 4.18,
+      "change_pct": 3.349282296650724,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true
+    },
+    {
+      "code": "002708",
+      "name": "光洋股份",
+      "price_date": "2026-12-31",
+      "upper": 33.91,
+      "ohlcv": {
+        "open": 30.13,
+        "high": 33.91,
+        "low": 29.99,
+        "close": 33.5,
+        "volume": 80833116.0
+      },
+      "preclose": 30.83,
+      "change_pct": 8.660395718456048,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true
+    },
+    {
+      "code": "002723",
+      "name": "小崧股份",
+      "price_date": "2026-12-31",
+      "upper": 8.21,
+      "ohlcv": {
+        "open": 7.66,
+        "high": 8.21,
+        "low": 7.48,
+        "close": 7.8,
+        "volume": 17391700.0
+      },
+      "preclose": 7.46,
+      "change_pct": 4.557640750670244,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true
+    },
+    {
+      "code": "002827",
+      "name": "高争民爆",
+      "price_date": "2026-12-31",
+      "upper": 51.01,
+      "ohlcv": {
+        "open": 46.32,
+        "high": 51.01,
+        "low": 46.15,
+        "close": 51.01,
+        "volume": 8609605.0
+      },
+      "preclose": 46.37,
+      "change_pct": 10.006469700237218,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "002853",
+      "name": "皮阿诺",
+      "price_date": "2026-12-31",
+      "upper": 20.2,
+      "ohlcv": {
+        "open": 18.76,
+        "high": 20.2,
+        "low": 18.48,
+        "close": 20.2,
+        "volume": 2746388.0
+      },
+      "preclose": 18.36,
+      "change_pct": 10.02178649237473,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "002869",
+      "name": "金溢科技",
+      "price_date": "2026-12-31",
+      "upper": 14.63,
+      "ohlcv": {
+        "open": 13.42,
+        "high": 14.63,
+        "low": 13.35,
+        "close": 14.63,
+        "volume": 6694646.0
+      },
+      "preclose": 13.3,
+      "change_pct": 10.000000000000009,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "002870",
+      "name": "香山股份",
+      "price_date": "2026-12-31",
+      "upper": 34.91,
+      "ohlcv": {
+        "open": 31.65,
+        "high": 34.91,
+        "low": 31.4,
+        "close": 34.8,
+        "volume": 4981325.0
+      },
+      "preclose": 31.74,
+      "change_pct": 9.640831758034029,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true
+    },
+    {
+      "code": "002912",
+      "name": "中新赛克",
+      "price_date": "2026-12-31",
+      "upper": 31.28,
+      "ohlcv": {
+        "open": 31.28,
+        "high": 31.28,
+        "low": 31.28,
+        "close": 31.28,
+        "volume": 4599716.0
+      },
+      "preclose": 28.44,
+      "change_pct": 9.985935302391002,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "002949",
+      "name": "华阳国际",
+      "price_date": "2026-12-31",
+      "upper": 10.38,
+      "ohlcv": {
+        "open": 9.45,
+        "high": 10.38,
+        "low": 9.41,
+        "close": 9.75,
+        "volume": 10087717.0
+      },
+      "preclose": 9.44,
+      "change_pct": 3.2838983050847537,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true
+    },
+    {
+      "code": "002987",
+      "name": "京北方",
+      "price_date": "2026-12-31",
+      "upper": 13.99,
+      "ohlcv": {
+        "open": 13.99,
+        "high": 13.99,
+        "low": 13.99,
+        "close": 13.99,
+        "volume": 17629049.0
+      },
+      "preclose": 12.72,
+      "change_pct": 9.984276729559749,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "003029",
+      "name": "吉大正元",
+      "price_date": "2026-12-31",
+      "upper": 31.42,
+      "ohlcv": {
+        "open": 31.4,
+        "high": 31.42,
+        "low": 29.78,
+        "close": 31.42,
+        "volume": 30150567.0
+      },
+      "preclose": 28.56,
+      "change_pct": 10.014005602240905,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "003033",
+      "name": "征和工业",
+      "price_date": "2026-12-31",
+      "upper": 93.4,
+      "ohlcv": {
+        "open": 83.24,
+        "high": 93.4,
+        "low": 82.88,
+        "close": 93.4,
+        "volume": 4855700.0
+      },
+      "preclose": 84.91,
+      "change_pct": 9.998822282416686,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "003040",
+      "name": "楚天龙",
+      "price_date": "2026-12-31",
+      "upper": 14.72,
+      "ohlcv": {
+        "open": 13.53,
+        "high": 14.72,
+        "low": 13.45,
+        "close": 14.72,
+        "volume": 45048144.0
+      },
+      "preclose": 13.38,
+      "change_pct": 10.01494768310911,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "300017",
+      "name": "网宿科技",
+      "price_date": "2026-12-31",
+      "upper": 23.41,
+      "ohlcv": {
+        "open": 20.23,
+        "high": 23.41,
+        "low": 19.76,
+        "close": 23.41,
+        "volume": 267531946.0
+      },
+      "preclose": 19.51,
+      "change_pct": 19.989748846745247,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "300302",
+      "name": "同有科技",
+      "price_date": "2026-12-31",
+      "upper": 24.02,
+      "ohlcv": {
+        "open": 20.8,
+        "high": 24.02,
+        "low": 20.66,
+        "close": 24.02,
+        "volume": 58554584.0
+      },
+      "preclose": 20.02,
+      "change_pct": 19.980019980019968,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "300354",
+      "name": "东华测试",
+      "price_date": "2026-12-31",
+      "upper": 30.9,
+      "ohlcv": {
+        "open": 25.75,
+        "high": 30.9,
+        "low": 25.6,
+        "close": 29.55,
+        "volume": 14906560.0
+      },
+      "preclose": 25.75,
+      "change_pct": 14.75728155339806,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true
+    },
+    {
+      "code": "300768",
+      "name": "迪普科技",
+      "price_date": "2026-12-31",
+      "upper": 25.13,
+      "ohlcv": {
+        "open": 21.72,
+        "high": 25.13,
+        "low": 21.05,
+        "close": 25.13,
+        "volume": 67524205.0
+      },
+      "preclose": 20.94,
+      "change_pct": 20.0095510983763,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "301208",
+      "name": "中亦科技",
+      "price_date": "2026-12-31",
+      "upper": 33.0,
+      "ohlcv": {
+        "open": 27.63,
+        "high": 33.0,
+        "low": 27.57,
+        "close": 31.0,
+        "volume": 13800757.0
+      },
+      "preclose": 27.5,
+      "change_pct": 12.72727272727272,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true
+    },
+    {
+      "code": "301231",
+      "name": "荣信文化",
+      "price_date": "2026-12-31",
+      "upper": 31.3,
+      "ohlcv": {
+        "open": 26.95,
+        "high": 31.3,
+        "low": 26.95,
+        "close": 31.3,
+        "volume": 10494620.0
+      },
+      "preclose": 26.08,
+      "change_pct": 20.015337423312896,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    },
+    {
+      "code": "301557",
+      "name": "常友科技",
+      "price_date": "2026-12-31",
+      "upper": 64.63,
+      "ohlcv": {
+        "open": 54.0,
+        "high": 64.63,
+        "low": 53.01,
+        "close": 64.63,
+        "volume": 2518539.0
+      },
+      "preclose": 53.86,
+      "change_pct": 19.996286669142215,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false
+    }
+  ],
+  "conflicting_provider_row": {
+    "c": "688607",
+    "m": 1,
+    "n": "康众科技",
+    "p": 42230,
+    "ztp": 42230,
+    "zdp": 20.00568389892578,
+    "amount": 224308619,
+    "ltsz": 3721688810.2099996,
+    "tshare": 3721688810.2099996,
+    "hs": 6.385168552398682,
+    "fbt": 141727,
+    "zbc": 3,
+    "zf": 20.289854049682617,
+    "zs": 0.0,
+    "zttj": {
+      "days": 0,
+      "ct": 0
+    },
+    "hybk": "医疗器械"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "market_date": "2026-12-31",
+  "maintenance_day": "2027-01-02",
+  "client_commit": "48bccc8a11f7618e0beff815119645887e081f99",
+  "android_run": 53273942212,
+  "release": {
+    "url": "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/releases/download/v0.8.20/Robin-Stock-Assistant-0.8.20.apk",
+    "sha256": "sha256:fe0e1a329bdbf0b0bfa4da8dee8294cb2513c1f593dcd907428673b9466ec2b0",
+    "size": 3133935
+  },
+  "verified_release": true,
+  "actual_handset_verified": false,
+  "scope": "ui reliability only"
+}

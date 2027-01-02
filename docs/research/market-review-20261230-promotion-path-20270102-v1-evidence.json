@@ -1,0 +1,885 @@
+{
+  "origin_date": "2026-12-30",
+  "observed_date": "2026-12-31",
+  "denominator": 41,
+  "groups": {
+    "sealed": {
+      "n": 7,
+      "down": 0,
+      "median_pct": 9.985935302391002
+    },
+    "touched_unsealed": {
+      "n": 6,
+      "down": 0,
+      "median_pct": 7.338742710019708
+    },
+    "not_touched": {
+      "n": 28,
+      "down": 12,
+      "median_pct": 0.5605711085163279
+    }
+  },
+  "rows": [
+    {
+      "code": "600241",
+      "name": "时代万恒",
+      "price_date": "2026-12-31",
+      "upper": 8.39,
+      "ohlcv": {
+        "open": 7.98,
+        "high": 8.39,
+        "low": 7.92,
+        "close": 8.15,
+        "volume": 95481360.0
+      },
+      "preclose": 7.63,
+      "change_pct": 6.815203145478388,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true,
+      "prior_ladder": 1,
+      "prior_industry": "电池"
+    },
+    {
+      "code": "600654",
+      "name": "中安科",
+      "price_date": "2026-12-31",
+      "upper": 3.55,
+      "ohlcv": {
+        "open": 3.23,
+        "high": 3.55,
+        "low": 3.09,
+        "close": 3.33,
+        "volume": 406065574.0
+      },
+      "preclose": 3.23,
+      "change_pct": 3.095975232198156,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "专业服务"
+    },
+    {
+      "code": "600665",
+      "name": "天地源",
+      "price_date": "2026-12-31",
+      "upper": 3.38,
+      "ohlcv": {
+        "open": 3.29,
+        "high": 3.38,
+        "low": 3.15,
+        "close": 3.3,
+        "volume": 93547060.0
+      },
+      "preclose": 3.07,
+      "change_pct": 7.491856677524433,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true,
+      "prior_ladder": 3,
+      "prior_industry": "房地产开"
+    },
+    {
+      "code": "600850",
+      "name": "电科数字",
+      "price_date": "2026-12-31",
+      "upper": 18.65,
+      "ohlcv": {
+        "open": 18.63,
+        "high": 18.65,
+        "low": 18.21,
+        "close": 18.65,
+        "volume": 34050299.0
+      },
+      "preclose": 16.95,
+      "change_pct": 10.029498525073732,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "IT服务Ⅱ"
+    },
+    {
+      "code": "600881",
+      "name": "亚泰集团",
+      "price_date": "2026-12-31",
+      "upper": 1.43,
+      "ohlcv": {
+        "open": 1.33,
+        "high": 1.35,
+        "low": 1.25,
+        "close": 1.27,
+        "volume": 97119631.0
+      },
+      "preclose": 1.3,
+      "change_pct": -2.3076923076923106,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "综合Ⅱ"
+    },
+    {
+      "code": "601068",
+      "name": "中铝国际",
+      "price_date": "2026-12-31",
+      "upper": 4.32,
+      "ohlcv": {
+        "open": 4.32,
+        "high": 4.32,
+        "low": 4.32,
+        "close": 4.32,
+        "volume": 10266249.0
+      },
+      "preclose": 3.93,
+      "change_pct": 9.92366412213741,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "专业工程"
+    },
+    {
+      "code": "601106",
+      "name": "中国一重",
+      "price_date": "2026-12-31",
+      "upper": 3.16,
+      "ohlcv": {
+        "open": 2.82,
+        "high": 2.83,
+        "low": 2.73,
+        "close": 2.77,
+        "volume": 191593000.0
+      },
+      "preclose": 2.87,
+      "change_pct": -3.484320557491294,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "专用设备"
+    },
+    {
+      "code": "603026",
+      "name": "石大胜华",
+      "price_date": "2026-12-31",
+      "upper": 53.19,
+      "ohlcv": {
+        "open": 48.68,
+        "high": 49.78,
+        "low": 48.0,
+        "close": 48.94,
+        "volume": 26325730.0
+      },
+      "preclose": 48.35,
+      "change_pct": 1.2202688728024658,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "电池"
+    },
+    {
+      "code": "603103",
+      "name": "横店影视",
+      "price_date": "2026-12-31",
+      "upper": 21.45,
+      "ohlcv": {
+        "open": 19.23,
+        "high": 20.29,
+        "low": 19.16,
+        "close": 20.0,
+        "volume": 27229332.0
+      },
+      "preclose": 19.5,
+      "change_pct": 2.564102564102555,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "影视院线"
+    },
+    {
+      "code": "603458",
+      "name": "勘设股份",
+      "price_date": "2026-12-31",
+      "upper": 7.74,
+      "ohlcv": {
+        "open": 7.04,
+        "high": 7.74,
+        "low": 7.04,
+        "close": 7.74,
+        "volume": 19359365.0
+      },
+      "preclose": 7.04,
+      "change_pct": 9.943181818181813,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "工程咨询"
+    },
+    {
+      "code": "603876",
+      "name": "鼎胜新材",
+      "price_date": "2026-12-31",
+      "upper": 13.5,
+      "ohlcv": {
+        "open": 12.5,
+        "high": 12.6,
+        "low": 12.19,
+        "close": 12.45,
+        "volume": 92240291.0
+      },
+      "preclose": 12.27,
+      "change_pct": 1.4669926650366705,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "工业金属"
+    },
+    {
+      "code": "603906",
+      "name": "龙蟠科技",
+      "price_date": "2026-12-31",
+      "upper": 18.76,
+      "ohlcv": {
+        "open": 17.38,
+        "high": 18.37,
+        "low": 17.0,
+        "close": 17.26,
+        "volume": 154763480.0
+      },
+      "preclose": 17.05,
+      "change_pct": 1.2316715542522116,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "电池"
+    },
+    {
+      "code": "605255",
+      "name": "天普股份",
+      "price_date": "2026-12-31",
+      "upper": 32.79,
+      "ohlcv": {
+        "open": 29.31,
+        "high": 32.79,
+        "low": 29.2,
+        "close": 32.79,
+        "volume": 7084190.0
+      },
+      "preclose": 29.81,
+      "change_pct": 9.996645420999673,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false,
+      "prior_ladder": 2,
+      "prior_industry": "汽车零部"
+    },
+    {
+      "code": "605318",
+      "name": "法狮龙",
+      "price_date": "2026-12-31",
+      "upper": 103.62,
+      "ohlcv": {
+        "open": 95.06,
+        "high": 103.62,
+        "low": 95.06,
+        "close": 103.2,
+        "volume": 6083220.0
+      },
+      "preclose": 94.2,
+      "change_pct": 9.554140127388532,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true,
+      "prior_ladder": 1,
+      "prior_industry": "装修建材"
+    },
+    {
+      "code": "605366",
+      "name": "宏柏新材",
+      "price_date": "2026-12-31",
+      "upper": 8.79,
+      "ohlcv": {
+        "open": 8.5,
+        "high": 8.53,
+        "low": 7.79,
+        "close": 8.39,
+        "volume": 55095149.0
+      },
+      "preclose": 7.99,
+      "change_pct": 5.00625782227786,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "化学制品"
+    },
+    {
+      "code": "000020",
+      "name": "深华发Ａ",
+      "price_date": "2026-12-31",
+      "upper": 10.62,
+      "ohlcv": {
+        "open": 10.6,
+        "high": 10.62,
+        "low": 9.8,
+        "close": 10.54,
+        "volume": 30345965.0
+      },
+      "preclose": 9.65,
+      "change_pct": 9.222797927461123,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true,
+      "prior_ladder": 1,
+      "prior_industry": "光学光电"
+    },
+    {
+      "code": "000151",
+      "name": "中成股份",
+      "price_date": "2026-12-31",
+      "upper": 10.04,
+      "ohlcv": {
+        "open": 9.02,
+        "high": 9.59,
+        "low": 8.87,
+        "close": 9.43,
+        "volume": 32032792.0
+      },
+      "preclose": 9.13,
+      "change_pct": 3.285870755750264,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "贸易Ⅱ"
+    },
+    {
+      "code": "000402",
+      "name": "金 融 街",
+      "price_date": "2026-12-31",
+      "upper": 2.04,
+      "ohlcv": {
+        "open": 1.74,
+        "high": 1.78,
+        "low": 1.67,
+        "close": 1.68,
+        "volume": 216324767.0
+      },
+      "preclose": 1.85,
+      "change_pct": -9.189189189189195,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 2,
+      "prior_industry": "房地产开"
+    },
+    {
+      "code": "000590",
+      "name": "古汉医药",
+      "price_date": "2026-12-31",
+      "upper": 8.88,
+      "ohlcv": {
+        "open": 7.26,
+        "high": 7.4,
+        "low": 7.26,
+        "close": 7.26,
+        "volume": 21626321.0
+      },
+      "preclose": 8.07,
+      "change_pct": -10.0371747211896,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 2,
+      "prior_industry": "中药Ⅱ"
+    },
+    {
+      "code": "000688",
+      "name": "国城矿业",
+      "price_date": "2026-12-31",
+      "upper": 21.67,
+      "ohlcv": {
+        "open": 19.3,
+        "high": 20.3,
+        "low": 18.73,
+        "close": 19.95,
+        "volume": 55572126.0
+      },
+      "preclose": 19.7,
+      "change_pct": 1.2690355329949332,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "小金属"
+    },
+    {
+      "code": "000695",
+      "name": "滨海能源",
+      "price_date": "2026-12-31",
+      "upper": 12.54,
+      "ohlcv": {
+        "open": 10.95,
+        "high": 11.55,
+        "low": 10.63,
+        "close": 11.15,
+        "volume": 26788108.0
+      },
+      "preclose": 11.4,
+      "change_pct": -2.1929824561403466,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "电池"
+    },
+    {
+      "code": "000717",
+      "name": "中南股份",
+      "price_date": "2026-12-31",
+      "upper": 2.06,
+      "ohlcv": {
+        "open": 1.79,
+        "high": 1.81,
+        "low": 1.74,
+        "close": 1.77,
+        "volume": 65025144.0
+      },
+      "preclose": 1.87,
+      "change_pct": -5.3475935828877,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "普钢"
+    },
+    {
+      "code": "000839",
+      "name": "国安股份",
+      "price_date": "2026-12-31",
+      "upper": 2.86,
+      "ohlcv": {
+        "open": 2.56,
+        "high": 2.76,
+        "low": 2.51,
+        "close": 2.6,
+        "volume": 319455462.0
+      },
+      "preclose": 2.6,
+      "change_pct": 0.0,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "通信服务"
+    },
+    {
+      "code": "001257",
+      "name": "盛龙股份",
+      "price_date": "2026-12-31",
+      "upper": 20.82,
+      "ohlcv": {
+        "open": 19.22,
+        "high": 20.82,
+        "low": 18.7,
+        "close": 20.82,
+        "volume": 41188279.0
+      },
+      "preclose": 18.93,
+      "change_pct": 9.984152139461177,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "小金属"
+    },
+    {
+      "code": "001306",
+      "name": "夏厦精密",
+      "price_date": "2026-12-31",
+      "upper": 78.41,
+      "ohlcv": {
+        "open": 70.72,
+        "high": 78.3,
+        "low": 67.79,
+        "close": 74.8,
+        "volume": 4427763.0
+      },
+      "preclose": 71.28,
+      "change_pct": 4.938271604938271,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "通用设备"
+    },
+    {
+      "code": "002105",
+      "name": "信隆健康",
+      "price_date": "2026-12-31",
+      "upper": 5.56,
+      "ohlcv": {
+        "open": 4.81,
+        "high": 4.93,
+        "low": 4.55,
+        "close": 4.68,
+        "volume": 42463754.0
+      },
+      "preclose": 5.05,
+      "change_pct": -7.326732673267333,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "摩托车及"
+    },
+    {
+      "code": "002116",
+      "name": "中国海诚",
+      "price_date": "2026-12-31",
+      "upper": 7.35,
+      "ohlcv": {
+        "open": 7.34,
+        "high": 7.35,
+        "low": 7.03,
+        "close": 7.16,
+        "volume": 48558764.0
+      },
+      "preclose": 6.68,
+      "change_pct": 7.185628742514982,
+      "two_source_ohlcv": true,
+      "state": "touched_unsealed",
+      "event_contains_sealed": false,
+      "event_contains_broken": true,
+      "prior_ladder": 1,
+      "prior_industry": "专业工程"
+    },
+    {
+      "code": "002221",
+      "name": "东华能源",
+      "price_date": "2026-12-31",
+      "upper": 3.25,
+      "ohlcv": {
+        "open": 2.99,
+        "high": 2.99,
+        "low": 2.66,
+        "close": 2.69,
+        "volume": 129180675.0
+      },
+      "preclose": 2.95,
+      "change_pct": -8.813559322033903,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "炼化及贸"
+    },
+    {
+      "code": "002378",
+      "name": "章源钨业",
+      "price_date": "2026-12-31",
+      "upper": 18.37,
+      "ohlcv": {
+        "open": 16.89,
+        "high": 17.26,
+        "low": 16.25,
+        "close": 17.16,
+        "volume": 71919810.0
+      },
+      "preclose": 16.7,
+      "change_pct": 2.754491017964078,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "小金属"
+    },
+    {
+      "code": "002439",
+      "name": "启明星辰",
+      "price_date": "2026-12-31",
+      "upper": 23.43,
+      "ohlcv": {
+        "open": 21.06,
+        "high": 23.35,
+        "low": 20.8,
+        "close": 22.82,
+        "volume": 299754843.0
+      },
+      "preclose": 21.3,
+      "change_pct": 7.136150234741789,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 2,
+      "prior_industry": "软件开发"
+    },
+    {
+      "code": "002474",
+      "name": "榕基软件",
+      "price_date": "2026-12-31",
+      "upper": 8.36,
+      "ohlcv": {
+        "open": 7.6,
+        "high": 8.28,
+        "low": 7.2,
+        "close": 7.84,
+        "volume": 219424391.0
+      },
+      "preclose": 7.6,
+      "change_pct": 3.157894736842115,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "IT服务Ⅱ"
+    },
+    {
+      "code": "002482",
+      "name": "广田集团",
+      "price_date": "2026-12-31",
+      "upper": 1.4,
+      "ohlcv": {
+        "open": 1.23,
+        "high": 1.31,
+        "low": 1.21,
+        "close": 1.22,
+        "volume": 250635065.0
+      },
+      "preclose": 1.27,
+      "change_pct": -3.937007874015752,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "装修装饰"
+    },
+    {
+      "code": "002543",
+      "name": "万和电气",
+      "price_date": "2026-12-31",
+      "upper": 7.23,
+      "ohlcv": {
+        "open": 6.27,
+        "high": 6.3,
+        "low": 6.06,
+        "close": 6.21,
+        "volume": 25811535.0
+      },
+      "preclose": 6.57,
+      "change_pct": -5.47945205479452,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "厨卫电器"
+    },
+    {
+      "code": "002805",
+      "name": "丰元股份",
+      "price_date": "2026-12-31",
+      "upper": 14.8,
+      "ohlcv": {
+        "open": 13.48,
+        "high": 13.76,
+        "low": 13.25,
+        "close": 13.63,
+        "volume": 47323827.0
+      },
+      "preclose": 13.45,
+      "change_pct": 1.3382899628253009,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "电池"
+    },
+    {
+      "code": "002812",
+      "name": "恩捷股份",
+      "price_date": "2026-12-31",
+      "upper": 47.62,
+      "ohlcv": {
+        "open": 42.8,
+        "high": 43.48,
+        "low": 42.24,
+        "close": 43.38,
+        "volume": 32360531.0
+      },
+      "preclose": 43.29,
+      "change_pct": 0.20790020790022457,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "电池"
+    },
+    {
+      "code": "002912",
+      "name": "中新赛克",
+      "price_date": "2026-12-31",
+      "upper": 31.28,
+      "ohlcv": {
+        "open": 31.28,
+        "high": 31.28,
+        "low": 31.28,
+        "close": 31.28,
+        "volume": 4599716.0
+      },
+      "preclose": 28.44,
+      "change_pct": 9.985935302391002,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false,
+      "prior_ladder": 2,
+      "prior_industry": "计算机设"
+    },
+    {
+      "code": "002972",
+      "name": "科安达",
+      "price_date": "2026-12-31",
+      "upper": 12.05,
+      "ohlcv": {
+        "open": 11.47,
+        "high": 11.75,
+        "low": 10.36,
+        "close": 11.05,
+        "volume": 24980792.0
+      },
+      "preclose": 10.95,
+      "change_pct": 0.9132420091324311,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "轨交设备"
+    },
+    {
+      "code": "003029",
+      "name": "吉大正元",
+      "price_date": "2026-12-31",
+      "upper": 31.42,
+      "ohlcv": {
+        "open": 31.4,
+        "high": 31.42,
+        "low": 29.78,
+        "close": 31.42,
+        "volume": 30150567.0
+      },
+      "preclose": 28.56,
+      "change_pct": 10.014005602240905,
+      "two_source_ohlcv": true,
+      "state": "sealed",
+      "event_contains_sealed": true,
+      "event_contains_broken": false,
+      "prior_ladder": 2,
+      "prior_industry": "软件开发"
+    },
+    {
+      "code": "300374",
+      "name": "中铁装配",
+      "price_date": "2026-12-31",
+      "upper": 10.9,
+      "ohlcv": {
+        "open": 9.0,
+        "high": 9.56,
+        "low": 8.73,
+        "close": 9.51,
+        "volume": 32645940.0
+      },
+      "preclose": 9.08,
+      "change_pct": 4.735682819383258,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "装修建材"
+    },
+    {
+      "code": "300779",
+      "name": "惠城环保",
+      "price_date": "2026-12-31",
+      "upper": 38.87,
+      "ohlcv": {
+        "open": 37.0,
+        "high": 37.39,
+        "low": 29.29,
+        "close": 30.51,
+        "volume": 54552408.0
+      },
+      "preclose": 32.39,
+      "change_pct": -5.804260574251307,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 2,
+      "prior_industry": "环境治理"
+    },
+    {
+      "code": "301292",
+      "name": "海科新源",
+      "price_date": "2026-12-31",
+      "upper": 54.38,
+      "ohlcv": {
+        "open": 45.32,
+        "high": 45.88,
+        "low": 43.74,
+        "close": 44.1,
+        "volume": 28397852.0
+      },
+      "preclose": 45.32,
+      "change_pct": -2.6919682259488042,
+      "two_source_ohlcv": true,
+      "state": "not_touched",
+      "event_contains_sealed": false,
+      "event_contains_broken": false,
+      "prior_ladder": 1,
+      "prior_industry": "电池"
+    }
+  ]
+}
