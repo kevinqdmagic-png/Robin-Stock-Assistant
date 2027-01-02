@@ -178236,6 +178236,107 @@
         "base_day": "2026-12-25",
         "as_of_date": "2026-12-31"
       }
+    },
+    {
+      "task_id": "market_review",
+      "date": "2026-12-31",
+      "run_id": "market-review-20261231-event-membership-20270102-v1",
+      "summary": "12月31日沪深复盘补证｜封板与触板未封的全名单对账",
+      "sources": [
+        "docs/research/market-review-20261231-event-membership-20270102-v1.md",
+        "docs/research/market-review-20261231-event-membership-20270102-v1-evidence.json",
+        "docs/research/market-review-20261231-evidence.json",
+        "docs/research/market-review-20261230-evidence.json",
+        "docs/research/market-review-20261231-holiday-evidence-20270101-v1-evidence.json",
+        "backend/data/baostock/2026-12-31.json",
+        "docs/research/market-review-20261231-sina-full-compact.json.gz",
+        "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20261224_10842072.shtml"
+      ],
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "recommendation_ids": [],
+      "recorded_at": "2027-01-02T16:48:47+08:00",
+      "id": "market-review-20261231-event-membership-20270102-v1",
+      "market_date": "2026-12-31",
+      "track": "market_review",
+      "title": "12月31日沪深复盘补证｜封板与触板未封的全名单对账",
+      "body": "研究交易日：2026-12-31｜发布时间：北京时间 2027-01-02 16:48（UTC+8）\n\n周六休市。原完整复盘、1月1日补证和原冻结条件继续有效；本次不重选观察、不新增盘中推荐或正式买点。T为12月31日，D为1月4日。\n\n- 沪深不含北交所。已归档BaoStock 5219/5230、独立新浪 5218/5229；共5218只未复权OHLC、成交量（股）一致。成交额口径为人民币元；此次仅核对OHLCV，不据成交额判定事件。未请求新登录。\n- 按原价限幅与0.01元取整，复算非ST收盘封板77只、触板未封22只。东财已归档沪深封板76只、触板未封18只；代码交集分别76只及17只。日线口径独有的封板代码：688607；东财独有：无。触板未封名单差异、两源OHLCV和分类逐股保留在证据。\n- 康众科技（688607）是分类反例：12月31日15:00收42.23元，与推算上限同价，BaoStock/新浪一致；东财把它列在触板未封池，但该行内部现价和上限字段同为42230（每股乘1000），且记录zbc=3。保留该矛盾，不自行推断供应商分类规则或收盘前成交顺序。这是数据对账反例，不是新增观察或买点。\n- 日高达到推算上限仅是触板代理，不证明真实开板顺序、封单或排队成交；东财也是供应商事件池。未有逐笔或官方事件证据，不强判差异原因，不用两源互相填缺。\n- 下个交易日仍需同时看指数、宽度和软件/有色持续性。12月31日的放量宽度不能替代节后承接。\n",
+      "source_urls": [
+        "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20261224_10842072.shtml"
+      ],
+      "published_at": "2027-01-02T16:48:47+08:00",
+      "report_type": "evidence_supplement"
+    },
+    {
+      "task_id": "market_review",
+      "date": "2026-12-30",
+      "run_id": "market-review-20261230-promotion-path-20270102-v1",
+      "summary": "12月30日冻结41只｜12月31日晋级失败的逐股复核",
+      "sources": [
+        "docs/research/market-review-20261230-promotion-path-20270102-v1.md",
+        "docs/research/market-review-20261230-promotion-path-20270102-v1-evidence.json",
+        "docs/research/market-review-20261231-evidence.json",
+        "docs/research/market-review-20261230-evidence.json",
+        "docs/research/market-review-20261231-holiday-evidence-20270101-v1-evidence.json",
+        "backend/data/baostock/2026-12-31.json",
+        "docs/research/market-review-20261231-sina-full-compact.json.gz",
+        "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20261224_10842072.shtml"
+      ],
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "recommendation_ids": [],
+      "recorded_at": "2027-01-02T16:48:47+08:00",
+      "id": "market-review-20261230-promotion-path-20270102-v1",
+      "market_date": "2026-12-31",
+      "track": "market_review",
+      "title": "12月30日冻结41只｜12月31日晋级失败的逐股复核",
+      "body": "研究交易日：2026-12-30｜发布时间：北京时间 2027-01-02 16:48（UTC+8）\n\n历史欠项：此前只验证7/41晋级，本次保留12月30日东财封板原分母，补齐余下34只的失败路径。12月31日BaoStock与新浪OHLCV逐股一致41/41。续封代码与原报告一致。\n\n续封7只，其中下跌0只，收盘变化中位+9.99%；触板未封6只，其中下跌0只，收盘变化中位+7.34%；未触板28只，其中下跌12只，收盘变化中位+0.56%。触板未封是在原限价公式下观察到日高触及、但收盘不在上沿；未触板不可写成“炸板”。保留旧梯队、原事件标签和全部41条代码，不以当日赢家重选分母。收盘涨跌不是实际交易收益；没有订单、成交或排队信息。\n",
+      "source_urls": [
+        "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20261224_10842072.shtml"
+      ],
+      "published_at": "2027-01-02T16:48:47+08:00",
+      "report_type": "historical_validation"
+    },
+    {
+      "task_id": "apk_polish",
+      "date": "2027-01-02",
+      "run_id": "apk-polish-20270102-daily-report-0820",
+      "summary": "0.8.20｜刷新保留正在阅读的报告",
+      "sources": [
+        "docs/research/apk-polish-20270102-daily-report-0820.md",
+        "docs/research/apk-polish-20270102-daily-report-0820-evidence.json",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/commit/48bccc8a11f7618e0beff815119645887e081f99",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/53273942212",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/53273942224",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/releases/tag/v0.8.20",
+        "https://robin-stock-api-production.up.railway.app/health"
+      ],
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "recommendation_ids": [],
+      "recorded_at": "2027-01-02T16:48:47+08:00",
+      "id": "apk-polish-20270102-daily-report-0820",
+      "market_date": "2026-12-31",
+      "track": "app_development",
+      "title": "0.8.20｜刷新保留正在阅读的报告",
+      "body": "研究交易日：2026-12-31｜发布时间：北京时间 2027-01-02 16:48（UTC+8）\n\n北京时间1月2日周六客户端维护，无新盘中推荐。修复研究页在线刷新成功时收起正文的问题：同日同ID的报告保留展开和加载状态，换日/换ID不沿用旧正文；离线不以较旧缓存覆盖在看的成果。报告链接、响应ID及非空正文同时符合才显示和缓存。\n\n沿用原固定签名、明暗主题、首页/自选/研究/验证四底栏与设置、个股分时入口。固定证书签名、构建和明暗主题模拟器已验证；公开资产 SHA-256 为 sha256:fe0e1a329bdbf0b0bfa4da8dee8294cb2513c1f593dcd907428673b9466ec2b0。 未在实体手机实装。普通数据更新不需要重装，此改动是客户端更新。\n",
+      "source_urls": [
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/commit/48bccc8a11f7618e0beff815119645887e081f99",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/53273942212",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/53273942224",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/releases/tag/v0.8.20",
+        "https://robin-stock-api-production.up.railway.app/health"
+      ],
+      "published_at": "2027-01-02T16:48:47+08:00",
+      "report_type": "app_polish_release",
+      "app_version": "0.8.20",
+      "version_code": 39,
+      "code_commit": "48bccc8a11f7618e0beff815119645887e081f99",
+      "secure_release_published": true,
+      "handset_verified": false
     }
   ]
 }

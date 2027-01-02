@@ -26338,6 +26338,89 @@
         "learning-review-20261225-four-session-path-v1"
       ],
       "recommendation_ids": []
+    },
+    {
+      "task_id": "market_review",
+      "date": "2026-12-31",
+      "run_id": "market-review-20261231-event-membership-20270102-v1",
+      "summary": "12月31日沪深复盘补证｜封板与触板未封的全名单对账",
+      "sources": [
+        "docs/research/market-review-20261231-event-membership-20270102-v1.md",
+        "docs/research/market-review-20261231-event-membership-20270102-v1-evidence.json",
+        "docs/research/market-review-20261231-evidence.json",
+        "docs/research/market-review-20261230-evidence.json",
+        "docs/research/market-review-20261231-holiday-evidence-20270101-v1-evidence.json",
+        "backend/data/baostock/2026-12-31.json",
+        "docs/research/market-review-20261231-sina-full-compact.json.gz",
+        "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20261224_10842072.shtml"
+      ],
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "recommendation_ids": [],
+      "recorded_at": "2027-01-02T16:48:47+08:00",
+      "id": "market-review-20261231-event-membership-20270102-v1-receipt",
+      "trigger": "manual_backfill",
+      "report_ids": [
+        "market-review-20261231-event-membership-20270102-v1"
+      ],
+      "started_at": "2027-01-02T16:48:47+08:00",
+      "completed_at": "2027-01-02T16:48:47+08:00"
+    },
+    {
+      "task_id": "market_review",
+      "date": "2026-12-30",
+      "run_id": "market-review-20261230-promotion-path-20270102-v1",
+      "summary": "12月30日冻结41只｜12月31日晋级失败的逐股复核",
+      "sources": [
+        "docs/research/market-review-20261230-promotion-path-20270102-v1.md",
+        "docs/research/market-review-20261230-promotion-path-20270102-v1-evidence.json",
+        "docs/research/market-review-20261231-evidence.json",
+        "docs/research/market-review-20261230-evidence.json",
+        "docs/research/market-review-20261231-holiday-evidence-20270101-v1-evidence.json",
+        "backend/data/baostock/2026-12-31.json",
+        "docs/research/market-review-20261231-sina-full-compact.json.gz",
+        "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20261224_10842072.shtml"
+      ],
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "recommendation_ids": [],
+      "recorded_at": "2027-01-02T16:48:47+08:00",
+      "id": "market-review-20261230-promotion-path-20270102-v1-receipt",
+      "trigger": "manual_backfill",
+      "report_ids": [
+        "market-review-20261230-promotion-path-20270102-v1"
+      ],
+      "started_at": "2027-01-02T16:48:47+08:00",
+      "completed_at": "2027-01-02T16:48:47+08:00"
+    },
+    {
+      "task_id": "apk_polish",
+      "date": "2027-01-02",
+      "run_id": "apk-polish-20270102-daily-report-0820",
+      "summary": "0.8.20｜刷新保留正在阅读的报告",
+      "sources": [
+        "docs/research/apk-polish-20270102-daily-report-0820.md",
+        "docs/research/apk-polish-20270102-daily-report-0820-evidence.json",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/commit/48bccc8a11f7618e0beff815119645887e081f99",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/53273942212",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/actions/runs/53273942224",
+        "https://github.com/kevinqdmagic-png/Robin-Stock-Assistant/releases/tag/v0.8.20",
+        "https://robin-stock-api-production.up.railway.app/health"
+      ],
+      "status": "completed",
+      "analysis_completed": true,
+      "eligible_for_integrated_research": false,
+      "recommendation_ids": [],
+      "recorded_at": "2027-01-02T16:48:47+08:00",
+      "id": "apk-polish-20270102-daily-report-0820-receipt",
+      "trigger": "manual_backfill",
+      "report_ids": [
+        "apk-polish-20270102-daily-report-0820"
+      ],
+      "started_at": "2027-01-02T16:48:47+08:00",
+      "completed_at": "2027-01-02T16:48:47+08:00"
     }
   ]
 }
