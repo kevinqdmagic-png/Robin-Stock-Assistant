@@ -1673,6 +1673,47 @@ class MainActivity : AppCompatActivity() {
         panel.addView(rows)
         val refresh = action("刷新每日成果") { }
         var displayedDate: String? = null
+        // Reattach only a panel belonging to the same immutable report on the
+        // same date. The panel retains both its contents and any in-flight click.
+        val reportPanels = mutableMapOf<String, LinearLayout>()
+        fun reportPanel(reportId: String, path: String): LinearLayout {
+            val wrapper = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+            val details = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+            val toggle = action("阅读全文") { }
+            var loaded = false
+            toggle.setOnClickListener {
+                if (loaded) {
+                    details.visibility = if (details.visibility == View.VISIBLE) View.GONE else View.VISIBLE
+                    toggle.text = if (details.visibility == View.VISIBLE) "收起全文" else "阅读全文"
+                } else {
+                    toggle.isEnabled = false
+                    fetch(path, accept = { data ->
+                        val report = data.optJSONObject("report")
+                        DailyResearchPresentation.validReport(data.optBoolean("ok"), reportId,
+                            report?.optString("id").orEmpty(), report?.optString("body").orEmpty())
+                    }) { result, _ ->
+                        toggle.isEnabled = true
+                        val report = result?.optJSONObject("report")
+                        details.removeAllViews()
+                        if (report == null) {
+                            details.addView(label("报告暂时无法读取，点击重试。", 12f))
+                        } else {
+                            loaded = true
+                            if (result?.optBoolean("_offline") == true) details.addView(label("在线读取失败 · 离线报告正文", 11f))
+                            details.addView(label(report.optString("title"), 16f, true))
+                            details.addView(label("发布于 " + report.optString("published_at"), 11f))
+                            details.addView(label(report.optString("body").replace("\\n", "\n"), 14f).apply {
+                                setTextColor(ink); setTextIsSelectable(true)
+                            })
+                            toggle.text = "收起全文"
+                        }
+                    }
+                }
+            }
+            wrapper.addView(toggle)
+            wrapper.addView(details)
+            return wrapper
+        }
         fun load() {
             refresh.isEnabled = false
             status.text = displayedDate?.let { "正在刷新… 暂保留 $it 成果。" } ?: "正在读取最近交易日成果…"
@@ -1687,14 +1728,18 @@ class MainActivity : AppCompatActivity() {
                 }
                 val date = data.optString("date_cn")
                 val offline = data.optBoolean("_offline")
+                if (DailyResearchPresentation.keepDisplayedList(displayedDate, date, offline)) {
+                    status.text = "在线刷新失败 · 保留 $displayedDate 已显示的成果。请重试。"
+                    return@fetch
+                }
                 status.text = (if (offline) "在线刷新失败 · 离线缓存\n" else "") +
                     date + " · 已发布 " + data.optInt("published_count") +
                     "/" + data.optInt("total") + " 项 · 完整完成 " + data.optInt("completed_count") + " 项\n" +
                     "沪深股票研究；部分成果和待补做项目分别保留。"
-                // Cached copies of the currently displayed date should not close an open report.
-                if (offline && date == displayedDate) return@fetch
+                if (date != displayedDate) reportPanels.clear()
                 displayedDate = date
                 rows.removeAllViews()
+                val visibleReportIds = mutableSetOf<String>()
                 val items = data.optJSONArray("items") ?: JSONArray()
                 for (i in 0 until items.length()) {
                     val row = items.optJSONObject(i) ?: continue
@@ -1755,38 +1800,16 @@ class MainActivity : AppCompatActivity() {
                         candidateCard.addView(action("查看个股详情") { openStock(code) })
                     }
                     if (row.optBoolean("published")) {
-                        val details = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-                        val toggle = action("阅读全文") { }
-                        var loaded = false
-                        toggle.setOnClickListener {
-                            if (loaded) {
-                                details.visibility = if (details.visibility == View.VISIBLE) View.GONE else View.VISIBLE
-                                toggle.text = if (details.visibility == View.VISIBLE) "收起全文" else "阅读全文"
-                            } else {
-                                toggle.isEnabled = false
-                                fetch(row.optString("detail_path"), accept = { it.optBoolean("ok") && it.optJSONObject("report") != null }) { result, _ ->
-                                    toggle.isEnabled = true
-                                    val report = result?.optJSONObject("report")
-                                    details.removeAllViews()
-                                    if (report == null) {
-                                        details.addView(label("报告暂时无法读取，点击重试。", 12f))
-                                    } else {
-                                        loaded = true
-                                        if (result?.optBoolean("_offline") == true) details.addView(label("在线读取失败 · 离线报告正文", 11f))
-                                        details.addView(label(report.optString("title"), 16f, true))
-                                        details.addView(label("发布于 " + report.optString("published_at"), 11f))
-                                        details.addView(label(report.optString("body").replace("\\n", "\n"), 14f).apply {
-                                            setTextColor(ink); setTextIsSelectable(true)
-                                        })
-                                        toggle.text = "收起全文"
-                                    }
-                                }
-                            }
+                        val reportId = row.optString("report_id")
+                        val path = DailyResearchPresentation.reportPath(reportId, row.optString("detail_path"))
+                        if (path == null) {
+                            rows.addView(label("报告链接暂不可核对，可到历史报告查询。", 12f))
+                        } else if (visibleReportIds.add(reportId)) {
+                            rows.addView(reportPanels.getOrPut(reportId) { reportPanel(reportId, path) })
                         }
-                        rows.addView(toggle)
-                        rows.addView(details)
                     }
                 }
+                reportPanels.keys.retainAll(visibleReportIds)
             }
         }
         refresh.setOnClickListener { load() }

@@ -4,6 +4,27 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class DailyResearchPresentationTest {
+    @Test fun staleFallbackDoesNotReplaceNewerOrSameDayVisibleReport() {
+        assertTrue(DailyResearchPresentation.keepDisplayedList("2026-12-31", "2026-12-30", true))
+        assertTrue(DailyResearchPresentation.keepDisplayedList("2026-12-31", "2026-12-31", true))
+        assertFalse(DailyResearchPresentation.keepDisplayedList("2026-12-31", "2026-12-31", false))
+        assertFalse(DailyResearchPresentation.keepDisplayedList(null, "2026-12-31", true))
+        assertFalse(DailyResearchPresentation.keepDisplayedList("2026-12-30", "2026-12-31", true))
+    }
+
+    @Test fun detailedReportRequiresExactPathIdentityAndNonemptyBody() {
+        val id = "market-review-20261231-close-v1"
+        val path = "/api/research/$id"
+        assertEquals(path, DailyResearchPresentation.reportPath(id, path))
+        assertNull(DailyResearchPresentation.reportPath(id, "/api/research/another-report"))
+        assertNull(DailyResearchPresentation.reportPath("", "/api/research/"))
+        assertTrue(DailyResearchPresentation.validReport(true, id, id, "完整正文"))
+        assertFalse(DailyResearchPresentation.validReport(true, id, "another-report", "正文"))
+        assertFalse(DailyResearchPresentation.validReport(true, id, id, "   "))
+        assertFalse(DailyResearchPresentation.validReport(true, id, id, "null"))
+        assertFalse(DailyResearchPresentation.validReport(false, id, id, "正文"))
+    }
+
     @Test fun malformedResponseDoesNotReplaceLastGoodList() {
         assertTrue(DailyResearchPresentation.validList(true, "2026-12-25", true))
         assertFalse(DailyResearchPresentation.validList(false, "2026-12-25", true))

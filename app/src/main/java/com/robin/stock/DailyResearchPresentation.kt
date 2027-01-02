@@ -4,6 +4,18 @@ import java.time.LocalDate
 
 /** Keep display availability separate from the research completion gate. */
 object DailyResearchPresentation {
+    private val reportIdPattern = Regex("[A-Za-z0-9][A-Za-z0-9._-]{0,199}")
+
+    fun reportPath(id: String, path: String): String? =
+        path.takeIf { reportIdPattern.matches(id) && it == "/api/research/$id" }
+
+    fun validReport(ok: Boolean, requestedId: String, actualId: String, body: String): Boolean =
+        ok && reportIdPattern.matches(requestedId) && requestedId == actualId &&
+            body.isNotBlank() && body.trim() != "null"
+
+    fun keepDisplayedList(displayedDate: String?, incomingDate: String, offline: Boolean): Boolean =
+        offline && displayedDate != null && incomingDate <= displayedDate
+
     fun validList(ok: Boolean, date: String, hasItems: Boolean): Boolean =
         ok && hasItems && runCatching { LocalDate.parse(date).toString() == date }.getOrDefault(false)
 
